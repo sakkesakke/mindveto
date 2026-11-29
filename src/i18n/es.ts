@@ -3,12 +3,14 @@ import { DL } from './routes';
 import { COMPANY } from './company';
 import { P as PR } from './protect/es';
 import { LK } from './linkable/es';
+import { TR } from './trace/es';
+import { ASK, ASK_REGION } from './ask';
 
 // Internal links are written with the English paths; localize.ts rewrites them to /es/ paths at build time.
 export const home: Home = {
   title: 'Mindveto: bloquea ChatGPT y más de 150 IA con un interruptor',
   desc: 'Bloquea ChatGPT, Gemini, Copilot y más de 150 herramientas de IA en navegadores, Android, Windows, Mac y redes. PIN, botón de examen. Gratis, sin rastreo.',
-  h1: 'Apaga ChatGPT y más de 150 herramientas de IA.',
+  h1: 'Bloquea ChatGPT y más de 150 herramientas de IA.',
   motto: 'Tu mente tiene la última palabra.', trust: 'Gratis. Sin cuenta, sin rastreo. Hecho por Amghar Said.', mockOn: 'El chat de IA está abierto', mockOff: 'Bloqueado por Mindveto',
   lead: 'Para padres, escuelas y oficinas. Mindveto funciona en un navegador, un teléfono, un ordenador o toda una red, y un PIN decide quién puede volver a encender la IA.',
   switchOn: 'IA', switchOff: 'Veto', switchLabel: 'Pruébalo: apaga la IA en esta página',
@@ -27,7 +29,7 @@ export const home: Home = {
   ledger: [
     ['Nada', 'Las páginas que visitas, lo que escribes, lo que pegas.', true],
     ['Nada', 'Tu nombre, tu correo o una cuenta. No hay cuenta.', true],
-    ['Una vez al día', 'La extensión descarga la lista pública de direcciones de IA. No envía nada con ella.', false],
+    ['Una vez al día', 'La extensión descarga la lista pública de direcciones de IA. No envía ajustes ni datos de navegación. Como en cualquier descarga, el servidor ve tu dirección IP.', false],
     ['Solo si te unes', 'En modo examen, el código de clase se envía una vez por minuto para saber si el examen está activo. Sin nombres.', false],
   ],
   limitsH: 'Límites honestos',
@@ -66,7 +68,7 @@ export const pages: Record<string, Page> = {
       ]},
       { h: 'Configúralo en 10 minutos', steps: [
         L('En el ordenador familiar: instala la <a href="/browser-extension/">extensión de navegador</a>, o bloquea la IA en todas las apps con la descarga para <a href="/windows/">Windows</a> o <a href="/mac-linux/">Mac</a>.'),
-        L('En el móvil Android de tu hijo: instala la <a href="/android/">app para Android</a> y activa “VPN siempre activada” para que no se pueda saltar.'),
+        L('En el móvil Android de tu hijo: instala la <a href="/android/">app para Android</a> y activa “VPN siempre activada” para que sea mucho más difícil de saltar.'),
         'Pon el mismo PIN en todas partes y guárdalo para ti.',
         'Da a tu hijo una cuenta normal (sin administrador) en el ordenador. Así no puede quitarlo.',
       ]},
@@ -113,13 +115,13 @@ export const pages: Record<string, Page> = {
       { q: '¿Bloquea los móviles en el aula?', a: 'El modo examen funciona en los navegadores de los ordenadores del centro. Para los móviles en el wifi del centro, usa los archivos DNS para la red escolar.' },
       { q: '¿Cuánto costará después?', a: L('El plan es 1 € por alumno al año, mínimo 149 € por centro. Mira los <a href="/pricing/">precios</a>.') },
     ],
-    related: ['exam', 'network', 'browser'],
+    related: ['exam', 'trace', 'network'],
   },
 
   offices: {
     title: 'Evita que tu equipo pegue datos de clientes en ChatGPT',
     desc: 'Guardia de pegado para oficinas: un aviso antes de que IBAN, números de identidad, listas de clientes o textos confidenciales lleguen a chats de IA.',
-    h1: 'Los datos de clientes se quedan fuera de los chatbots públicos.',
+    h1: 'Un aviso antes de que los datos de clientes acaben en un chatbot.',
     lead: 'Un contable pega un extracto bancario en un chatbot para “resumirlo”. Mindveto detiene ese momento en la pantalla, antes de que los datos salgan de la oficina.',
     actions: [{ label: 'Proteger datos privados en ChatGPT', to: 'paste', solid: true }, { label: 'Precios para equipos', to: 'pricing' }],
     blocks: [
@@ -132,7 +134,7 @@ export const pages: Record<string, Page> = {
       { h: 'Por qué lo eligen las empresas', p: [
         'Las grandes herramientas contra fugas de datos envían tus datos a su nube para revisarlos, y cuestan miles. Mindveto comprueba en el propio PC, así que el texto nunca sale de la oficina.',
         'Encaja en gestorías, despachos de abogados, notarías, corredurías de seguros, RR. HH. y consultas médicas: equipos pequeños con expedientes confidenciales y sin departamento de IT.',
-      ], note: 'En muchos países hay que informar al comité de empresa o a la plantilla antes de introducir una herramienta así. Mindveto no lee nada ni envía nada, y eso facilita esa conversación.', human: true },
+      ], note: 'En muchos países hay que informar al comité de empresa o a la plantilla antes de introducir una herramienta así. Mindveto revisa el texto pegado solo en el dispositivo y no nos envía nada, y eso facilita esa conversación.', human: true },
       { h: 'Despliégalo', steps: [
         L('Instala la <a href="/browser-extension/">extensión de navegador</a> en cada ordenador de trabajo, o instálala de forma obligatoria con políticas de Edge o Chrome.'),
         'Marca la IA que permite tu empresa y añade tus palabras privadas.',
@@ -178,7 +180,7 @@ export const pages: Record<string, Page> = {
       ], note: 'Para padres y escuelas: en la página “Detalles” de la extensión, activa “Permitir en modo incógnito”. Si no, las ventanas privadas no se bloquean.' },
       { h: 'Datos', facts: [
         ['Versión', '1.8.1 (Manifest V3)'], ['Tamaño', '738 KB'], ['Navegadores', 'Chrome, Edge, Brave, Opera. Firefox y las tiendas oficiales: pronto'],
-        ['Permisos', 'Reglas de bloqueo, almacenamiento local, un temporizador diario'], ['Datos enviados', 'Ninguno. Solo se descarga la lista pública una vez al día'], ['Precio', 'Gratis'],
+        ['Permisos', 'Reglas de bloqueo, almacenamiento local, un temporizador diario y acceso a todos los sitios: necesario para enviar cualquier dirección de IA a la página de Mindveto. La guardia de pegado solo funciona en sitios de IA'], ['Datos enviados', 'Ningún dato de navegación. La lista pública se descarga una vez al día; el modo examen solo envía un código de clase, una vez por minuto'], ['Precio', 'Gratis'],
       ]},
     ],
     faq: [
@@ -204,12 +206,12 @@ export const pages: Record<string, Page> = {
         'Abre el enlace de descarga en el móvil.',
         'Cuando Android pregunte, permite “instalar apps desconocidas” para tu navegador.',
         'Abre la app y toca el botón grande.',
-        'Activa “VPN siempre activada” y “Bloquear conexiones sin VPN” (la app te muestra cómo). Así no se puede saltar.',
+        'Activa “VPN siempre activada” y “Bloquear conexiones sin VPN” (la app te muestra cómo). Así es mucho más difícil de saltar.',
         'Pon un PIN.',
       ], note: 'Beta: para actualizar, desinstala primero la versión antigua. Pronto habrá una versión en Google Play. La app está en inglés, neerlandés y francés por ahora.' },
       { h: 'Datos', facts: [
         ['Versión', 'Beta, Android 16 (SDK 36)'], ['Tamaño', '389 KB'], ['Requiere', 'Android 8 o posterior'],
-        ['Alertas de manipulación', 'Sí, un aviso si la protección se detiene'], ['Datos enviados', 'Ninguno'], ['Precio', 'Gratis durante la beta'],
+        ['Alertas de manipulación', 'Sí, un aviso si la protección se detiene'], ['Datos enviados', 'Nada a nosotros. Las consultas no bloqueadas van a un servidor DNS, como siempre'], ['Precio', 'Gratis durante la beta'],
       ]},
     ],
     faq: [
@@ -303,7 +305,7 @@ export const pages: Record<string, Page> = {
     ],
     faq: [
       { q: '¿Qué necesitan los alumnos?', a: L('La <a href="/browser-extension/">extensión Mindveto</a> en su navegador, unida a tu clase con el código. En los ordenadores del centro, el centro la instala una vez.') },
-      { q: '¿Qué guarda vuestro servidor?', a: 'Un código de clase cifrado (hash), una clave de docente cifrada y la hora de fin del examen. Sin nombres, sin correos, sin direcciones IP.' },
+      { q: '¿Qué guarda vuestro servidor?', a: 'Un código de clase cifrado (hash), una clave de docente cifrada y la hora de fin del examen. Sin nombres, sin correos. Para evitar abusos se guarda una IP cifrada (hash) durante una hora.' },
     ],
     related: ['schools', 'browser', 'network'],
   },
@@ -425,10 +427,13 @@ export const pages: Record<string, Page> = {
         'Sin cookies, sin analítica, sin rastreadores, sin publicidad, sin fuentes ni scripts de otras empresas.',
         'La web está alojada en GitHub Pages (GitHub, Inc., EE. UU.). Como cualquier alojamiento, GitHub trata brevemente tu dirección IP en registros del servidor para servir y proteger la web. Nosotros no recibimos esos registros.',
         'La página del botón de examen guarda tu código de clase y tu clave de docente en tu propio navegador (almacenamiento local), solo para que la página funcione. Puedes borrarlos con “Olvidar esta clase”.',
-        "La página de prueba «¿Funciona?» solo contacta con sitios de IA cuando pulsas su botón. Esos sitios ven entonces tu dirección IP, como en una visita normal. El resultado se queda en tu navegador.",
+        'La página de rastro de escritura guarda el borrador del alumno y su rastro en tu propio navegador (almacenamiento local), solo para no perder trabajo al recargar. No se envía nada. «Empezar un texto nuevo» lo borra.',
+        `La página «Pregunta al alumno» envía el texto que pegas al servidor propio de Mindveto (${ASK_REGION.es}), solo para crear las preguntas. El texto se borra justo después: no se guarda, no se registra, no se usa para entrenar un modelo y ningún servicio de IA externo lo ve. El servidor guarda tu código de acceso solo de forma ilegible (hash), con un contador mensual. El código también se guarda en tu navegador (almacenamiento local) para no tener que escribirlo otra vez. Marruecos está fuera de la UE: se aplica el acuerdo de tratamiento de datos de Oracle con las cláusulas contractuales tipo de la UE. Quita primero los nombres del texto.`,
+        "La página de prueba «¿Funciona?» solo contacta con sitios de IA, y con Wikipedia como control, cuando pulsas su botón. Esos sitios ven entonces tu dirección IP, como en una visita normal. El resultado se queda en tu navegador.",
       ]},
       { h: 'Las apps y los scripts', list: [
         'El bloqueo, la guardia de pegado y todos los ajustes funcionan en tu dispositivo. El texto pegado nunca se guarda ni se envía.',
+        'La extensión pide acceso a todos los sitios solo para que sus reglas de bloqueo puedan enviar cualquier dirección de IA a la página de Mindveto. La guardia de pegado solo funciona en los sitios de IA listados en la extensión y no envía lo que lee.',
         'La extensión descarga la lista pública de bloqueo una vez al día. No envía datos personales con esa petición.',
         'La app de Android solo filtra consultas de nombres de internet en el móvil. No nos envía nada.',
         'Para buscar nombres de sitios, la app de Android pasa las consultas no bloqueadas al servidor DNS que tu teléfono ya usa. Si no responde, usa Cloudflare (1.1.1.1) o Quad9 (9.9.9.9). Esos servicios ven el nombre del sitio y tu dirección IP, como en cualquier consulta DNS.',
@@ -513,7 +518,7 @@ export const pages: Record<string, Page> = {
         'Quien es administrador del dispositivo puede quitar un bloqueo. Da a niños y personal una cuenta normal (sin administrador).',
         'Las extensiones de navegador no cubren otros navegadores ni apps. Para eso, bloquea en el ordenador, el móvil o la red.',
         'Las listas que bloquean dominios completos no pueden bloquear una sola página. Algunos bloqueos a nivel de página, como Bing Chat, solo funcionan en la extensión.',
-      ], note: 'El bloqueo funciona mejor junto a una norma clara: cuándo se permite la IA, y por qué ahora no. Mindveto no lee nada ni envía nada; solo impide que se abran direcciones de IA.', human: true },
+      ], note: 'El bloqueo funciona mejor junto a una norma clara: cuándo se permite la IA, y por qué ahora no. Mindveto lo revisa todo en el dispositivo y no nos envía nada; solo impide que se abran direcciones de IA.', human: true },
     ],
     faq: [
       { q: '¿Cómo bloqueo ChatGPT en el móvil de mi hijo?', a: L('En Android, instala la <a href="/android/">app Mindveto</a>, activa “VPN siempre activada” y pon un PIN. En un iPhone, usa un servicio DNS con nuestra lista gratuita, o Tiempo de uso de Apple para bloquear chatgpt.com. Mira <a href="/parents/">para padres</a>.') },
@@ -549,4 +554,6 @@ export const pages: Record<string, Page> = {
   aiact: {"title": "Ley de IA, artículo 4: qué deben hacer los colegios", "desc": "¿Se aplica la Ley europea de IA a los colegios? Lo que pide en 2026 el artículo 4 sobre alfabetización en IA tras el Digital Omnibus, con un plan de 6 pasos.", "h1": "Ley de IA, artículo 4: qué deben hacer los colegios.", "lead": "Respuesta corta: sí, se aplica a tu colegio si el personal usa herramientas de IA. El artículo 4 pide al colegio que tome medidas para desarrollar la alfabetización en IA de su personal. No hay examen ni certificado, pero debes poder mostrar lo que hiciste.", "blocks": [{"h": "¿Se aplica la Ley de IA a mi colegio?", "p": ["La Ley de IA (AI Act) llama «responsable del despliegue» a la organización que usa un sistema de IA bajo su propia autoridad. Un colegio cuyos docentes usan ChatGPT o Copilot, una herramienta de corrección con IA o la función de IA de una plataforma de aprendizaje es responsable del despliegue.", "El artículo 4 trata del personal y de otras personas que usan la IA en nombre del colegio. Los alumnos no están cubiertos por el artículo 4 en sí, pero enseñarles sobre IA es el siguiente paso lógico."]}, {"h": "Qué dice el artículo 4 en 2026", "list": ["Se aplica desde el 2 de febrero de 2025, en todos los países de la UE.", "La modificación «Digital Omnibus» de 2026, en vigor desde el 27 de julio de 2026, lo reescribió: el colegio debe tomar medidas para apoyar la alfabetización en IA de su personal, sin tener que garantizar un nivel fijo para cada persona.", "Las autoridades nacionales de vigilancia del mercado supervisan la ley desde agosto de 2026.", "La ley no fija una multa propia solo para el artículo 4. Pero si algo sale mal, por ejemplo datos de alumnos pegados en un chatbot gratuito, la falta de formación puede jugar en contra del colegio, también ante el RGPD.", "Algunos usos de la IA en el colegio son de «alto riesgo» (anexo III): IA que decide la admisión, califica trabajos, asigna un nivel o vigila a los alumnos en los exámenes. Para ellos hay reglas más estrictas, en una fecha posterior tras el aplazamiento de 2026."]}, {"h": "Un plan de 6 pasos para este curso", "steps": ["Haz una lista de las herramientas de IA en uso: también las gratuitas que los docentes usan por su cuenta y las funciones de IA dentro de herramientas que ya tenéis.", "Decide qué herramientas se permiten y escribe una política de IA breve. Empieza con nuestra <a href=\"/es/plantilla-politica-ia/\">plantilla de política de IA</a> gratuita.", "Da una formación corta por función: para todo el personal, qué es la IA, por qué se equivoca y por qué los datos de alumnos nunca van a un chatbot gratuito; más para informática, orientación y dirección.", "Explica las normas a familias y alumnos, por ejemplo con una carta al inicio del trimestre.", "Fija normas para pruebas y exámenes. El <a href=\"/es/boton-examen/\">botón de examen</a> gratuito apaga la IA para toda una clase durante una prueba.", "Lleva un registro sencillo: fecha, participantes y contenido. Esa es tu prueba."]}, {"h": "Qué puedes mostrar a una inspección", "list": ["Tu política de IA y la lista de herramientas aprobadas.", "Fechas de formación, temas y participantes.", "La carta a las familias y las normas para las pruebas.", "La configuración usada en los dispositivos del colegio."]}, {"h": "Dónde ayuda Mindveto, y dónde no", "list": ["IA aprobada: permite solo las herramientas de tu política y mantén el resto bloqueado.", "La <a href=\"/es/guardia-pegado/\">guardia de pegado</a> avisa antes de que datos de alumnos, números de identidad o textos confidenciales lleguen a un sitio de IA.", "El botón de examen bloquea la IA para toda una clase durante una prueba.", "Mindveto no es un curso de formación y no hace que un colegio cumpla por sí solo. La formación y la política son tu parte."], "note": "Esta página es información general, no asesoramiento legal. Consulta el texto oficial en EUR-Lex y las orientaciones de tu ministerio de educación."}], "faq": [{"q": "¿Los docentes necesitan un certificado de alfabetización en IA?", "a": "No. El artículo 4 no pide certificado ni prueba. Pide que el colegio tome medidas adecuadas, como formación, y conviene anotar lo que hiciste."}, {"q": "¿Hay multa por ignorar el artículo 4?", "a": "La ley no fija una multa propia solo para el artículo 4. Las autoridades nacionales lo supervisan, y la falta de formación puede jugar en contra de un colegio si se incumple otra norma, por ejemplo el RGPD."}, {"q": "¿También cubre a los alumnos?", "a": "El artículo 4 trata del personal y de otras personas que usan la IA en nombre del colegio. No nombra a los alumnos, pero la mayoría de los colegios también les enseña sobre IA."}, {"q": "¿Se aplica la Ley de IA fuera de la UE?", "a": "Se aplica a los colegios de la UE que usan IA y a las empresas que ofrecen IA en la UE, estén donde estén."}], "related": ["schools", "policy", "exam"], "article": {"date": "2026-11-18", "sources": [["EUR-Lex: AI Act, Regulation (EU) 2024/1689", "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"], ["European Commission: AI talent, skills and literacy", "https://digital-strategy.ec.europa.eu/en/policies/ai-talent-skills-and-literacy"], ["KI-Campus: AI Omnibus recalibrates Article 4, AI literacy remains mandatory", "https://ki-campus.org/en/blog/eu-ai-act-ai-omnibus-recalibrates-article-4-ai-literacy-remains-mandatory"], ["CMS: Compulsory or optional? AI literacy and the AI Act", "https://cms.law/en/bel/legal-updates/compulsory-or-optional-ai-literacy-a-central-component-of-compliance-with-ai-act"]]}},
   ...PR.pages,
   ...LK.pages,
+  ...TR.pages,
+  ...ASK.es.pages,
 };

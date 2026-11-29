@@ -3,12 +3,14 @@ import { DL } from './routes';
 import { COMPANY } from './company';
 import { P as PR } from './protect/de';
 import { LK } from './linkable/de';
+import { TR } from './trace/de';
+import { ASK, ASK_REGION } from './ask';
 
 // Internal links use the English paths; localize.ts rewrites them to /de/ paths at build time.
 export const home: Home = {
   title: 'Mindveto: ChatGPT und 150+ KI-Tools per Schalter sperren',
   desc: 'Sperrt ChatGPT, Gemini, Copilot und über 150 KI-Tools in Browsern, auf Android, Windows, Mac und im Netzwerk. PIN, Prüfungsknopf. Kostenlos, ohne Tracking.',
-  h1: 'Schalte ChatGPT und 150+ KI-Tools ab.',
+  h1: 'Sperre ChatGPT und 150+ KI-Tools.',
   motto: 'Dein Kopf hat das letzte Wort.', trust: 'Kostenlos. Kein Konto, kein Tracking. Entwickelt von Amghar Said.', mockOn: 'KI-Chat ist offen', mockOff: 'Von Mindveto gesperrt',
   lead: 'Für Eltern, Schulen und Büros. Mindveto läuft im Browser, auf dem Handy, dem Computer oder im ganzen Netzwerk, und eine PIN entscheidet, wer KI wieder einschalten darf.',
   switchOn: 'KI', switchOff: 'Veto', switchLabel: 'Ausprobieren: KI auf dieser Seite abschalten',
@@ -27,7 +29,7 @@ export const home: Home = {
   ledger: [
     ['Nichts', 'Die Seiten, die Sie besuchen, was Sie tippen, was Sie einfügen.', true],
     ['Nichts', 'Ihr Name, Ihre E-Mail-Adresse oder ein Konto. Es gibt kein Konto.', true],
-    ['Einmal am Tag', 'Die Erweiterung lädt die öffentliche Liste der KI-Adressen. Sie sendet nichts mit.', false],
+    ['Einmal am Tag', 'Die Erweiterung lädt die öffentliche Liste der KI-Adressen. Sie sendet keine Einstellungen oder Surfdaten mit. Wie bei jedem Download sieht der Server Ihre IP-Adresse.', false],
     ['Nur wenn Sie beitreten', 'Im Prüfungsmodus wird der Klassencode einmal pro Minute gesendet, um zu fragen, ob die Prüfung läuft. Keine Namen.', false],
   ],
   limitsH: 'Ehrliche Grenzen',
@@ -66,7 +68,7 @@ export const pages: Record<string, Page> = {
       ]},
       { h: 'In 10 Minuten eingerichtet', steps: [
         L('Auf dem Familien-PC: Installieren Sie die <a href="/browser-extension/">Browser-Erweiterung</a>, oder sperren Sie KI in jeder App mit dem Download für <a href="/windows/">Windows</a> oder <a href="/mac-linux/">Mac</a>.'),
-        L('Auf dem Android-Handy Ihres Kindes: Installieren Sie die <a href="/android/">Android-App</a> und schalten Sie „Durchgehend aktives VPN“ ein, damit sie nicht umgangen werden kann.'),
+        L('Auf dem Android-Handy Ihres Kindes: Installieren Sie die <a href="/android/">Android-App</a> und schalten Sie „Durchgehend aktives VPN“ ein, damit sie viel schwerer zu umgehen ist.'),
         'Setzen Sie überall dieselbe PIN und behalten Sie sie für sich.',
         'Geben Sie Ihrem Kind ein normales Konto (ohne Admin-Rechte) auf dem Computer. Dann kann es Mindveto nicht entfernen.',
       ]},
@@ -113,13 +115,13 @@ export const pages: Record<string, Page> = {
       { q: 'Sperrt es Handys im Klassenraum?', a: 'Der Prüfungsmodus wirkt in den Browsern der Schulrechner. Für Handys im Schul-WLAN nutzen Sie die DNS-Dateien für das Schulnetz.' },
       { q: 'Was kostet es später?', a: L('Geplant ist 1 € pro Schüler und Jahr, mindestens 149 € pro Schule. Siehe <a href="/pricing/">Preise</a>.') },
     ],
-    related: ['exam', 'network', 'browser'],
+    related: ['exam', 'trace', 'network'],
   },
 
   offices: {
     title: 'Mandantendaten nicht mehr in ChatGPT einfügen',
     desc: 'Einfüge-Schutz für Büros: eine Warnung, bevor IBANs, Ausweisnummern, Kundenlisten oder vertrauliche Texte in KI-Chats landen. Nur freigegebene KI.',
-    h1: 'Mandantendaten bleiben aus öffentlichen Chatbots.',
+    h1: 'Eine Warnung, bevor Mandantendaten in einem Chatbot landen.',
     lead: 'Eine Steuerfachangestellte fügt einen Kontoauszug in einen Chatbot ein, um ihn „zusammenzufassen“. Mindveto stoppt diesen Moment auf dem Bildschirm, bevor die Daten das Büro verlassen.',
     actions: [{ label: 'Private Daten in ChatGPT schützen', to: 'paste', solid: true }, { label: 'Preise für Teams', to: 'pricing' }],
     blocks: [
@@ -132,7 +134,7 @@ export const pages: Record<string, Page> = {
       { h: 'Warum Büros es wählen', p: [
         'Große Data-Loss-Tools schicken Ihre Daten zur Prüfung in ihre Cloud und kosten Tausende. Mindveto prüft auf dem PC selbst, der Text verlässt das Büro nie.',
         'Es passt zu Steuerberatern, Kanzleien, Notariaten, Versicherungsmaklern, Personalabteilungen und Arztpraxen: kleine Teams mit vertraulichen Akten und ohne IT-Abteilung.',
-      ], note: 'In Deutschland, Österreich und vielen anderen Ländern muss der Betriebsrat oder das Personal informiert werden, bevor Sie ein solches Werkzeug einführen. Mindveto liest nichts und sendet nichts, das macht dieses Gespräch leichter.', human: true },
+      ], note: 'In Deutschland, Österreich und vielen anderen Ländern muss der Betriebsrat oder das Personal informiert werden, bevor Sie ein solches Werkzeug einführen. Mindveto prüft eingefügten Text nur auf dem Gerät und sendet nichts an uns, das macht dieses Gespräch leichter.', human: true },
       { h: 'Ausrollen', steps: [
         L('Installieren Sie die <a href="/browser-extension/">Browser-Erweiterung</a> auf jedem Arbeitsrechner, oder zwangsinstallieren Sie sie per Edge- oder Chrome-Richtlinie.'),
         'Haken Sie die KI an, die Ihr Büro erlaubt, und fügen Sie Ihre privaten Wörter hinzu.',
@@ -178,7 +180,7 @@ export const pages: Record<string, Page> = {
       ], note: 'Für Eltern und Schulen: Schalten Sie auf der Seite „Details“ der Erweiterung „Im Inkognitomodus zulassen“ ein. Sonst werden private Fenster nicht gesperrt.' },
       { h: 'Fakten', facts: [
         ['Version', '1.8.1 (Manifest V3)'], ['Größe', '738 KB'], ['Browser', 'Chrome, Edge, Brave, Opera. Firefox und die offiziellen Stores: bald'],
-        ['Berechtigungen', 'Sperrregeln, lokaler Speicher, ein täglicher Timer'], ['Gesendete Daten', 'Keine. Nur die öffentliche Liste wird einmal täglich geladen'], ['Preis', 'Kostenlos'],
+        ['Berechtigungen', 'Sperrregeln, lokaler Speicher, ein täglicher Timer und Zugriff auf alle Seiten: nötig, um jede KI-Adresse auf die Mindveto-Seite umzuleiten. Der Einfüge-Schutz läuft nur auf KI-Seiten'], ['Gesendete Daten', 'Keine Surfdaten. Die öffentliche Liste wird einmal täglich geladen; der Prüfungsmodus sendet nur einen Klassencode, einmal pro Minute'], ['Preis', 'Kostenlos'],
       ]},
     ],
     faq: [
@@ -204,12 +206,12 @@ export const pages: Record<string, Page> = {
         'Öffnen Sie den Download-Link auf dem Handy.',
         'Wenn Android fragt, erlauben Sie „Unbekannte Apps installieren“ für Ihren Browser.',
         'Öffnen Sie die App und tippen Sie auf den großen Knopf.',
-        'Schalten Sie „Durchgehend aktives VPN“ und „Verbindungen ohne VPN blockieren“ ein (die App zeigt, wie). Dann lässt es sich nicht umgehen.',
+        'Schalten Sie „Durchgehend aktives VPN“ und „Verbindungen ohne VPN blockieren“ ein (die App zeigt, wie). Dann ist es viel schwerer zu umgehen.',
         'Setzen Sie eine PIN.',
       ], note: 'Beta: Deinstallieren Sie zum Aktualisieren zuerst die alte Version. Eine Google-Play-Version kommt bald. Die App ist vorerst auf Englisch, Niederländisch und Französisch.' },
       { h: 'Fakten', facts: [
         ['Version', 'Beta, Ziel Android 16 (SDK 36)'], ['Größe', '389 KB'], ['Voraussetzung', 'Android 8 oder neuer'],
-        ['Manipulationswarnungen', 'Ja, eine Meldung, wenn der Schutz stoppt'], ['Gesendete Daten', 'Keine'], ['Preis', 'Kostenlos während der Beta'],
+        ['Manipulationswarnungen', 'Ja, eine Meldung, wenn der Schutz stoppt'], ['Gesendete Daten', 'Nichts an uns. Nicht gesperrte Anfragen gehen wie üblich an einen DNS-Server'], ['Preis', 'Kostenlos während der Beta'],
       ]},
     ],
     faq: [
@@ -303,7 +305,7 @@ export const pages: Record<string, Page> = {
     ],
     faq: [
       { q: 'Was brauchen die Schüler?', a: L('Die <a href="/browser-extension/">Mindveto-Erweiterung</a> im Browser, mit dem Code Ihrer Klasse beigetreten. Auf Schulrechnern installiert die Schule sie einmal.') },
-      { q: 'Was speichert Ihr Server?', a: 'Einen gehashten Klassencode, einen gehashten Lehrkraft-Schlüssel und das Prüfungsende. Keine Namen, keine E-Mail-Adressen, keine IP-Adressen.' },
+      { q: 'Was speichert Ihr Server?', a: 'Einen gehashten Klassencode, einen gehashten Lehrkraft-Schlüssel und das Prüfungsende. Keine Namen, keine E-Mail-Adressen. Gegen Missbrauch wird eine gehashte IP-Adresse eine Stunde lang gespeichert.' },
     ],
     related: ['schools', 'browser', 'network'],
   },
@@ -425,10 +427,13 @@ export const pages: Record<string, Page> = {
         'Keine Cookies, keine Analyse, keine Tracker, keine Werbung, keine Schriften oder Skripte anderer Firmen.',
         'Die Website liegt bei GitHub Pages (GitHub, Inc., USA). Wie jeder Webhoster verarbeitet GitHub Ihre IP-Adresse kurz in Server-Logs, um die Seite auszuliefern und zu schützen. Wir erhalten diese Logs nicht.',
         'Die Seite des Prüfungsknopfs speichert Ihren Klassencode und Lehrkraft-Schlüssel in Ihrem eigenen Browser (lokaler Speicher), nur damit die Seite funktioniert. Sie können sie mit „Diese Klasse vergessen“ löschen.',
-        "Die Testseite „Funktioniert es?“ kontaktiert KI-Seiten nur, wenn du ihren Knopf drückst. Diese Seiten sehen dann deine IP-Adresse, wie bei einem normalen Besuch. Das Ergebnis bleibt in deinem Browser.",
+        'Die Schreibspur-Seite speichert den Entwurf und seine Spur in Ihrem eigenen Browser (lokaler Speicher), nur damit beim Neuladen nichts verloren geht. Es wird nichts gesendet. „Neuen Text beginnen“ löscht ihn.',
+        `Die Seite „Fragen an Schüler“ sendet den eingefügten Text an den eigenen Server von Mindveto (${ASK_REGION.de}), nur um die Fragen zu erstellen. Der Text wird gleich danach gelöscht: nicht gespeichert, nicht protokolliert, nicht zum Training eines Modells genutzt, und kein externer KI-Dienst sieht ihn. Der Server speichert Ihren Zugangscode nur unlesbar (als Hash), mit einem Monatszähler. Der Code bleibt außerdem in Ihrem Browser (lokaler Speicher), damit Sie ihn nicht erneut eingeben müssen. Marokko liegt außerhalb der EU: Es gilt der Auftragsverarbeitungsvertrag von Oracle mit den EU-Standardvertragsklauseln. Entfernen Sie zuerst Namen aus dem Text.`,
+        "Die Testseite „Funktioniert es?“ kontaktiert KI-Seiten, und Wikipedia als Kontrolle, nur, wenn du ihren Knopf drückst. Diese Seiten sehen dann deine IP-Adresse, wie bei einem normalen Besuch. Das Ergebnis bleibt in deinem Browser.",
       ]},
       { h: 'Apps und Skripte', list: [
         'Sperren, Einfüge-Schutz und alle Einstellungen laufen auf Ihrem Gerät. Eingefügter Text wird nie gespeichert oder gesendet.',
+        'Die Erweiterung fragt nur deshalb nach Zugriff auf alle Seiten, damit ihre Sperrregeln jede KI-Adresse auf die Mindveto-Seite umleiten können. Der Einfüge-Schutz läuft nur auf den KI-Seiten, die in der Erweiterung stehen, und sendet nicht, was er liest.',
         'Die Browser-Erweiterung lädt einmal täglich die öffentliche Sperrliste. Sie sendet dabei keine personenbezogenen Daten.',
         'Die Android-App filtert nur Namensabfragen auf dem Handy. Sie sendet uns nichts.',
         'Um Website-Namen aufzulösen, gibt die Android-App nicht gesperrte Anfragen an den DNS-Server weiter, den dein Handy ohnehin nutzt. Antwortet er nicht, nutzt sie Cloudflare (1.1.1.1) oder Quad9 (9.9.9.9). Diese Dienste sehen den Website-Namen und deine IP-Adresse, wie bei jeder DNS-Anfrage.',
@@ -513,7 +518,7 @@ export const pages: Record<string, Page> = {
         'Wer Administrator des Geräts ist, kann eine Sperre entfernen. Geben Sie Kindern und Personal ein normales Konto.',
         'Browser-Erweiterungen decken keine anderen Browser oder Apps ab. Dafür sperren Sie auf dem Computer, dem Handy oder im Netzwerk.',
         'Listen, die ganze Domains sperren, können keine einzelne Seite sperren. Einige Sperren auf Seitenebene, etwa Bing Chat, wirken nur in der Browser-Erweiterung.',
-      ], note: 'Sperren wirkt am besten mit einer klaren Regel: Wann ist KI erlaubt, und warum gerade nicht. Mindveto liest nichts und sendet nichts; es verhindert nur, dass KI-Adressen geöffnet werden.', human: true },
+      ], note: 'Sperren wirkt am besten mit einer klaren Regel: Wann ist KI erlaubt, und warum gerade nicht. Mindveto prüft alles auf dem Gerät und sendet nichts an uns; es verhindert nur, dass KI-Adressen geöffnet werden.', human: true },
     ],
     faq: [
       { q: 'Wie blockiere ich ChatGPT auf dem Handy meines Kindes?', a: L('Auf Android: Installieren Sie die <a href="/android/">Mindveto-App</a>, schalten Sie „Durchgehend aktives VPN“ ein und setzen Sie eine PIN. Auf dem iPhone: Nutzen Sie einen DNS-Dienst mit unserer kostenlosen Liste, oder Apples Bildschirmzeit, um chatgpt.com zu sperren. Siehe <a href="/parents/">für Eltern</a>.') },
@@ -549,4 +554,6 @@ export const pages: Record<string, Page> = {
   aiact: {"title": "KI-Verordnung Artikel 4: Was Schulen tun müssen (2026)", "desc": "Gilt die EU-KI-Verordnung für Schulen? Was Artikel 4 zur KI-Kompetenz 2026 nach dem Digital Omnibus verlangt, mit einem 6-Schritte-Plan für Ihre Schule.", "h1": "KI-Verordnung Artikel 4: Was Schulen tun müssen.", "lead": "Kurze Antwort: Ja, sie gilt für Ihre Schule, wenn das Personal KI-Tools nutzt. Artikel 4 verlangt, dass die Schule Maßnahmen ergreift, um die KI-Kompetenz ihres Personals aufzubauen. Es gibt keine Prüfung und kein Zertifikat, aber Sie sollten zeigen können, was Sie getan haben.", "blocks": [{"h": "Gilt die KI-Verordnung für meine Schule?", "p": ["Die KI-Verordnung (AI Act) nennt eine Organisation, die ein KI-System in eigener Verantwortung nutzt, „Betreiber“. Eine Schule, deren Lehrkräfte ChatGPT oder Copilot, ein KI-Korrekturtool oder die KI-Funktion einer Lernplattform nutzen, ist Betreiber.", "Artikel 4 betrifft das Personal und andere Personen, die KI im Auftrag der Schule nutzen. Schülerinnen und Schüler fallen nicht unter Artikel 4 selbst, aber ihnen KI beizubringen ist der logische nächste Schritt."]}, {"h": "Was Artikel 4 im Jahr 2026 sagt", "list": ["Er gilt seit dem 2. Februar 2025 in jedem EU-Land.", "Die „Digital Omnibus“-Änderung von 2026, in Kraft seit dem 27. Juli 2026, hat ihn neu gefasst: Die Schule muss Maßnahmen ergreifen, um die KI-Kompetenz ihres Personals zu fördern, muss aber kein festes Niveau für jede Person garantieren.", "Die nationalen Marktüberwachungsbehörden beaufsichtigen die Verordnung ab August 2026.", "Die Verordnung sieht kein eigenes Bußgeld nur für Artikel 4 vor. Geht aber etwas schief, etwa Schülerdaten in einem kostenlosen Chatbot, kann fehlende Schulung gegen die Schule sprechen, auch nach der DSGVO.", "Manche KI-Anwendungen in Schulen sind „hochriskant“ (Anhang III): KI, die über die Zulassung entscheidet, Arbeiten bewertet, Schüler einem Niveau zuordnet oder sie bei Prüfungen überwacht. Dafür gelten strengere Regeln, zu einem späteren Termin nach der Verschiebung von 2026."]}, {"h": "Ein 6-Schritte-Plan für dieses Schuljahr", "steps": ["Listen Sie die genutzten KI-Tools auf: auch die kostenlosen, die Lehrkräfte selbst nutzen, und KI-Funktionen in Tools, die Sie schon haben.", "Entscheiden Sie, welche Tools erlaubt sind, und schreiben Sie eine kurze KI-Richtlinie. Starten Sie mit unserer kostenlosen <a href=\"/de/ki-richtlinie-vorlage/\">Vorlage für eine KI-Richtlinie</a>.", "Bieten Sie kurze Schulungen je Rolle an: für alle, was KI ist, warum sie Fehler macht und warum Schülerdaten nie in einen kostenlosen Chatbot gehören; mehr für IT, Beratung und Schulleitung.", "Erklären Sie Eltern und Schülern die Regeln, zum Beispiel mit einem Brief zu Beginn des Halbjahres.", "Legen Sie Regeln für Tests und Prüfungen fest. Der kostenlose <a href=\"/de/pruefungsknopf/\">Prüfungsknopf</a> schaltet KI für eine ganze Klasse während eines Tests ab.", "Führen Sie eine einfache Liste: Datum, Teilnehmende, Inhalt. Das ist Ihr Nachweis."]}, {"h": "Was Sie einer Aufsicht zeigen können", "list": ["Ihre KI-Richtlinie und die Liste der freigegebenen Tools.", "Schulungstermine, Themen und Teilnehmende.", "Den Elternbrief und die Regeln für Tests.", "Die Einstellungen auf den Schulgeräten."]}, {"h": "Wo Mindveto hilft und wo nicht", "list": ["Freigegebene KI: Erlauben Sie nur die Tools aus Ihrer Richtlinie, der Rest bleibt gesperrt.", "Der <a href=\"/de/einfuege-schutz/\">Einfüge-Schutz</a> warnt, bevor Schülerdaten, Ausweisnummern oder vertrauliche Texte in eine KI-Seite gelangen.", "Der Prüfungsknopf sperrt KI für eine ganze Klasse während eines Tests.", "Mindveto ist keine Schulung und macht eine Schule nicht allein regelkonform. Schulung und Richtlinie sind Ihr Teil."], "note": "Diese Seite ist eine allgemeine Information, keine Rechtsberatung. Prüfen Sie den amtlichen Text auf EUR-Lex und die Hinweise Ihres Bildungsministeriums."}], "faq": [{"q": "Brauchen Lehrkräfte ein Zertifikat für KI-Kompetenz?", "a": "Nein. Artikel 4 verlangt kein Zertifikat und keinen Test. Er verlangt geeignete Maßnahmen der Schule, etwa Schulungen, und es hilft, aufzuschreiben, was Sie getan haben."}, {"q": "Gibt es ein Bußgeld, wenn man Artikel 4 ignoriert?", "a": "Die Verordnung sieht kein eigenes Bußgeld nur für Artikel 4 vor. Nationale Behörden beaufsichtigen ihn, und fehlende Schulung kann gegen eine Schule sprechen, wenn eine andere Regel verletzt wird, etwa die DSGVO."}, {"q": "Gilt das auch für Schüler?", "a": "Artikel 4 betrifft Personal und andere, die KI im Auftrag der Schule nutzen. Schüler werden nicht genannt, aber die meisten Schulen unterrichten sie auch über KI."}, {"q": "Gilt die KI-Verordnung außerhalb der EU?", "a": "Sie gilt für Schulen in der EU, die KI nutzen, und für Unternehmen, die KI in der EU anbieten, egal wo sie sitzen."}], "related": ["schools", "policy", "exam"], "article": {"date": "2026-11-18", "sources": [["EUR-Lex: AI Act, Regulation (EU) 2024/1689", "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"], ["European Commission: AI talent, skills and literacy", "https://digital-strategy.ec.europa.eu/en/policies/ai-talent-skills-and-literacy"], ["KI-Campus: AI Omnibus recalibrates Article 4, AI literacy remains mandatory", "https://ki-campus.org/en/blog/eu-ai-act-ai-omnibus-recalibrates-article-4-ai-literacy-remains-mandatory"], ["CMS: Compulsory or optional? AI literacy and the AI Act", "https://cms.law/en/bel/legal-updates/compulsory-or-optional-ai-literacy-a-central-component-of-compliance-with-ai-act"]]}},
   ...PR.pages,
   ...LK.pages,
+  ...TR.pages,
+  ...ASK.de.pages,
 };

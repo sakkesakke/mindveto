@@ -1,11 +1,15 @@
 # Mindveto — mindveto.app
 
-The website of Mindveto, "the human override for AI" (formerly Human Override).
+**[mindveto.app](https://mindveto.app/)**: block ChatGPT, Gemini, Copilot and 150+ AI tools with one switch, on browsers, Android, Windows, Mac, Linux and whole networks. Free, with a PIN, an exam button for schools and a paste guard for offices. Everything runs on the device: no account, no cookies, no trackers.
+
+For parents: [mindveto.app/parents](https://mindveto.app/parents/) · Schools: [mindveto.app/schools](https://mindveto.app/schools/) · Offices: [mindveto.app/offices](https://mindveto.app/offices/) · Download: [mindveto.app/download](https://mindveto.app/download/)
+
+This repository holds the source of the website of Mindveto, "the human override for AI" (formerly Human Override).
 © 2026 Amghar Said. All rights reserved.
 
 ## How it is built
-- [Astro](https://astro.build), fully static: 54 pages (18 pages × EN/NL/FR) + 404. No server, no database for the site.
-- All text lives in `src/i18n/en.ts`, `nl.ts`, `fr.ts` (pages), `ui.ts` (menu/footer), `products.ts`, `extra.ts` (pricing, exam tool, AI names). Routes per language: `src/i18n/routes.ts`.
+- [Astro](https://astro.build), fully static: 256 pages in 8 languages (EN, NL, FR, ES, DE, PT, IT and AR, right-to-left) + 404. No server, no database for the site.
+- All text lives in `src/i18n/<lang>.ts` for each of the 8 languages (pages), `ui.ts` (menu/footer), `products.ts`, `extra.ts` (pricing, exam tool, AI names). Routes per language: `src/i18n/routes.ts`.
 - One template: `src/pages/[...path].astro`. Layout and SEO tags: `src/layouts/Base.astro`. Styles: `src/styles/site.css`.
 - Downloads and block lists: `public/downloads/`, copied daily from `sakkesakke/geopolcoins/human-override/` by `.github/workflows/sync-lists.yml`.
 
@@ -28,4 +32,6 @@ The website of Mindveto, "the human override for AI" (formerly Human Override).
 npm ci
 npm run build   # output in dist/
 npm run dev     # local preview
+python3 scripts/check.py   # SEO and content checks (must say 0 problems)
+sh scripts/lighthouse.sh   # every Lighthouse score must be 90 or higher
 ```

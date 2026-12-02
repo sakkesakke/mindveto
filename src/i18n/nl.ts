@@ -153,7 +153,7 @@ export const pages: Record<string, Page> = {
     desc: 'Gratis extensie die ChatGPT, Gemini, Claude en 150+ AI-sites blokkeert in Chrome, Edge, Brave en Opera. Pincode, rooster, plakbewaker.',
     h1: 'De AI-schakelaar voor je browser.',
     lead: 'Eén schakelaar blokkeert 150+ AI-chatbots en AI-tools. Een pincode zorgt dat niemand anders het wijzigt. Werkt in Chrome, Edge, Brave en Opera.',
-    actions: [{ label: 'Download v1.8.1 (738 KB)', url: DL + 'human-override-1.8.1.zip', solid: true, download: true }, { label: 'Installatiestappen', url: '#install' }],
+    actions: [{ label: 'Toevoegen aan Chrome', url: 'https://chromewebstore.google.com/detail/bonhflefahkoflmldfkgpkkaolgnapja', solid: true }, { label: 'Download v1.8.1 (738 KB)', url: DL + 'human-override-1.8.1.zip', download: true }, { label: 'Installatiestappen', url: '#install' }],
     blocks: [
       { h: 'Wat erin zit', list: [
         'Blokkeert AI-chat, AI-zoeken, AI-tools voor beeld, video, stem en muziek, AI voor schrijven en huiswerk, AI voor programmeren en AI-notulisten.',
@@ -169,7 +169,7 @@ export const pages: Record<string, Page> = {
         'Optioneel: blokkeer ook sociale media (TikTok, Instagram, Snapchat en meer). Uit tot je het aanzet.',
         'Gezinsfilter: blokkeert 60.000+ porno- en 18+-sites en zet SafeSearch vast in Google, Bing, DuckDuckGo en YouTube. Staat uit tot jij het aanzet; met een pincode kan alleen jij het uitzetten. Optioneel: blokkeer ook VPN-, proxy-, Tor- en secure-DNS-sites, zodat de filter niet zomaar te omzeilen is. Ook optioneel: gok- en wedsites, en datingapps en willekeurige videochat blokkeren.',
       ]},
-      { h: 'Installeren in één minuut', fold: 'Toon de installatiestappen', foldLead: 'De versies in de stores komen eraan. Tot dan installeer je het met de hand in één minuut.', steps: [
+      { h: 'Installeren in één minuut', fold: 'Toon de installatiestappen', foldLead: 'In de Chrome Web Store installeer je het met één klik. Liever de zip, of is de store geblokkeerd op je computer? Installeer het met de hand in één minuut.', steps: [
         'Download de zip hierboven en pak hem uit (rechtsklik, “Alles uitpakken”).',
         L('Open <code>chrome://extensions</code> (in Edge: <code>edge://extensions</code>).'),
         'Zet “Ontwikkelaarsmodus” aan (rechtsboven).',
@@ -177,12 +177,12 @@ export const pages: Record<string, Page> = {
         'Maak het icoon vast in je werkbalk, open het en stel een pincode in.',
       ], note: 'Voor ouders en scholen: zet op de pagina “Details” van de extensie “Toestaan in incognito” aan. Anders worden privévensters niet geblokkeerd.' },
       { h: 'Feiten', facts: [
-        ['Versie', '1.8.1 (Manifest V3)'], ['Grootte', '738 KB'], ['Browsers', 'Chrome, Edge, Brave, Opera. Firefox en de officiële stores: binnenkort'],
+        ['Versie', '1.8.1 (Manifest V3)'], ['Grootte', '738 KB'], ['Browsers', 'Chrome, Edge, Brave, Opera. Chrome Web Store: ja. Firefox: binnenkort'],
         ['Rechten', 'Blokkeerregels, lokale opslag, een dagelijkse timer, en toegang tot alle sites: nodig om elk AI-adres naar de Mindveto-pagina te sturen. De plakbewaker werkt alleen op AI-sites'], ['Verstuurde gegevens', 'Geen surfgegevens. De openbare lijst wordt dagelijks opgehaald; de examenmodus stuurt alleen een klascode, één keer per minuut'], ['Prijs', 'Gratis'],
       ]},
     ],
     faq: [
-      { q: 'Waarom staat het nog niet in de Chrome Web Store?', a: 'De store-versies komen eraan. Tot dan installeer je het met de hand in één minuut, met de stappen hierboven.' },
+      { q: 'Staat het in de Chrome Web Store?', a: 'Ja. Klik hierboven op “Toevoegen aan Chrome”. De zip blijft beschikbaar voor computers waar de store geblokkeerd is.' },
       { q: 'Waarom staat er “Human Override” in een oudere download?', a: 'Zo heette ze tot november 2026. Versie 1.3.0 en nieuwer tonen de naam Mindveto. Het is hetzelfde product.' },
     ],
     related: ['paste', 'exam', 'android'],
@@ -341,7 +341,7 @@ export const pages: Record<string, Page> = {
     h1: 'Mindveto downloaden.',
     lead: 'Kies het toestel dat je wilt beschermen. Alles is gratis en vraagt geen account.',
     blocks: [
-      { h: 'Browser op een laptop of pc', p: ['Browserextensie. Chrome, Edge, Brave en Opera. Versie 1.8.1, 738 KB.'], actions: [{ label: 'Downloaden', url: DL + 'human-override-1.8.1.zip', solid: true, download: true }, { label: 'Installatiestappen', to: 'browser' }] },
+      { h: 'Browser op een laptop of pc', p: ['Browserextensie. Chrome, Edge, Brave en Opera. Versie 1.8.1, 738 KB.'], actions: [{ label: 'Toevoegen aan Chrome', url: 'https://chromewebstore.google.com/detail/bonhflefahkoflmldfkgpkkaolgnapja', solid: true }, { label: 'Downloaden', url: DL + 'human-override-1.8.1.zip', download: true }, { label: 'Installatiestappen', to: 'browser' }] },
       { h: 'Android-telefoon of -tablet', p: ['Android-app (bèta). Blokkeert AI in elke app. 389 KB.'], actions: [{ label: 'Downloaden', url: DL + 'human-override-android.apk', solid: true, download: true }, { label: 'Installatiestappen', to: 'android' }] },
       { h: 'Windows-pc: elke app', p: ['Windows. Elke browser en app op de pc. 501 KB.'], actions: [{ label: 'Downloaden', url: DL + 'human-override-windows.zip', solid: true, download: true }, { label: 'Installatiestappen', to: 'windows' }] },
       { h: 'Mac- of Linux-computer', p: ['Mac en Linux. Eén commando, voor het hele systeem. 498 KB.'], actions: [{ label: 'Downloaden', url: DL + 'human-override-mac-linux.zip', solid: true, download: true }, { label: 'Installatiestappen', to: 'maclinux' }] },

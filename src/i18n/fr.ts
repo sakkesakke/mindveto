@@ -153,7 +153,7 @@ export const pages: Record<string, Page> = {
     desc: 'Extension gratuite qui bloque ChatGPT, Gemini, Claude et 150+ sites d’IA dans Chrome, Edge, Brave et Opera. PIN, horaire, garde-collage.',
     h1: 'L’interrupteur d’IA pour votre navigateur.',
     lead: 'Un interrupteur bloque 150+ chatbots et outils d’IA. Un PIN empêche quiconque de le modifier. Fonctionne dans Chrome, Edge, Brave et Opera.',
-    actions: [{ label: 'Télécharger v1.8.1 (738 Ko)', url: DL + 'human-override-1.8.1.zip', solid: true, download: true }, { label: 'Étapes d’installation', url: '#install' }],
+    actions: [{ label: 'Ajouter à Chrome', url: 'https://chromewebstore.google.com/detail/bonhflefahkoflmldfkgpkkaolgnapja', solid: true }, { label: 'Télécharger v1.8.1 (738 Ko)', url: DL + 'human-override-1.8.1.zip', download: true }, { label: 'Étapes d’installation', url: '#install' }],
     blocks: [
       { h: 'Ce qu’il contient', list: [
         'Bloque le chat IA, la recherche IA, les outils d’image, vidéo, voix et musique IA, l’IA de rédaction et de devoirs, l’IA de programmation et les preneurs de notes IA.',
@@ -169,7 +169,7 @@ export const pages: Record<string, Page> = {
         'En option : bloquez aussi les réseaux sociaux (TikTok, Instagram, Snapchat et plus). Désactivé tant que vous ne l’activez pas.',
         'Filtre famille : bloque plus de 60 000 sites porno et 18+ et impose SafeSearch dans Google, Bing, DuckDuckGo et YouTube. Désactivé tant que vous ne l’activez pas ; avec un PIN, vous seul pouvez le couper. En option : bloque aussi les sites de VPN, de proxy, Tor et DNS sécurisé, pour que le filtre ne soit pas simple à contourner. Aussi en option : bloquer les sites de jeux d’argent et de paris, et les applis de rencontre et le chat vidéo aléatoire.',
       ]},
-      { h: 'Installer en une minute', fold: 'Afficher les étapes d’installation', foldLead: 'Les versions des boutiques arrivent. D’ici là, vous l’installez à la main en une minute.', steps: [
+      { h: 'Installer en une minute', fold: 'Afficher les étapes d’installation', foldLead: 'Dans le Chrome Web Store, il s’installe en un clic. Vous préférez le zip, ou la boutique est bloquée sur votre ordinateur ? Installez-le à la main en une minute.', steps: [
         'Téléchargez le zip ci-dessus et décompressez-le (clic droit, « Extraire tout »).',
         L('Ouvrez <code>chrome://extensions</code> (dans Edge : <code>edge://extensions</code>).'),
         'Activez le « Mode développeur » (en haut à droite).',
@@ -177,12 +177,12 @@ export const pages: Record<string, Page> = {
         'Épinglez l’icône dans votre barre d’outils, ouvrez-la et définissez un PIN.',
       ], note: 'Pour les parents et les écoles : sur la page « Détails » de l’extension, activez « Autoriser en navigation privée ». Sinon, les fenêtres privées ne sont pas bloquées.' },
       { h: 'Fiche', facts: [
-        ['Version', '1.8.1 (Manifest V3)'], ['Taille', '738 Ko'], ['Navigateurs', 'Chrome, Edge, Brave, Opera. Firefox et les boutiques officielles : bientôt'],
+        ['Version', '1.8.1 (Manifest V3)'], ['Taille', '738 Ko'], ['Navigateurs', 'Chrome, Edge, Brave, Opera. Chrome Web Store : oui. Firefox : bientôt'],
         ['Autorisations', 'Règles de blocage, stockage local, un minuteur quotidien, et accès à tous les sites : nécessaire pour envoyer toute adresse d’IA vers la page Mindveto. Le garde-collage ne fonctionne que sur les sites d’IA'], ['Données envoyées', 'Aucune donnée de navigation. La liste publique est téléchargée chaque jour ; le mode examen n’envoie qu’un code de classe, une fois par minute'], ['Prix', 'Gratuit'],
       ]},
     ],
     faq: [
-      { q: 'Pourquoi n’est-il pas encore dans le Chrome Web Store ?', a: 'Les versions des boutiques arrivent. D’ici là, vous l’installez à la main en une minute, avec les étapes ci-dessus.' },
+      { q: 'Est-il dans le Chrome Web Store ?', a: 'Oui. Cliquez sur « Ajouter à Chrome » ci-dessus. Le zip reste disponible pour les ordinateurs où la boutique est bloquée.' },
       { q: 'Pourquoi un ancien téléchargement affiche-t-il « Human Override » ?', a: 'C’était son nom jusqu’en novembre 2026. La version 1.3.0 et les suivantes affichent Mindveto. C’est le même produit.' },
     ],
     related: ['paste', 'exam', 'android'],
@@ -341,7 +341,7 @@ export const pages: Record<string, Page> = {
     h1: 'Télécharger Mindveto.',
     lead: 'Choisissez l’appareil à protéger. Tout est gratuit et sans compte.',
     blocks: [
-      { h: 'Navigateur sur un portable ou un PC', p: ['Extension de navigateur. Chrome, Edge, Brave et Opera. Version 1.8.1, 738 Ko.'], actions: [{ label: 'Télécharger', url: DL + 'human-override-1.8.1.zip', solid: true, download: true }, { label: 'Étapes d’installation', to: 'browser' }] },
+      { h: 'Navigateur sur un portable ou un PC', p: ['Extension de navigateur. Chrome, Edge, Brave et Opera. Version 1.8.1, 738 Ko.'], actions: [{ label: 'Ajouter à Chrome', url: 'https://chromewebstore.google.com/detail/bonhflefahkoflmldfkgpkkaolgnapja', solid: true }, { label: 'Télécharger', url: DL + 'human-override-1.8.1.zip', download: true }, { label: 'Étapes d’installation', to: 'browser' }] },
       { h: 'Téléphone ou tablette Android', p: ['Appli Android (bêta). Bloque l’IA dans toutes les applis. 389 Ko.'], actions: [{ label: 'Télécharger', url: DL + 'human-override-android.apk', solid: true, download: true }, { label: 'Étapes d’installation', to: 'android' }] },
       { h: 'PC Windows : toutes les applis', p: ['Windows. Tous les navigateurs et applis du PC. 501 Ko.'], actions: [{ label: 'Télécharger', url: DL + 'human-override-windows.zip', solid: true, download: true }, { label: 'Étapes d’installation', to: 'windows' }] },
       { h: 'Ordinateur Mac ou Linux', p: ['Mac et Linux. Une commande, pour tout le système. 498 Ko.'], actions: [{ label: 'Télécharger', url: DL + 'human-override-mac-linux.zip', solid: true, download: true }, { label: 'Étapes d’installation', to: 'maclinux' }] },

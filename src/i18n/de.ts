@@ -154,7 +154,7 @@ export const pages: Record<string, Page> = {
     desc: 'Kostenlose Erweiterung: sperrt ChatGPT, Gemini, Claude und über 150 KI-Seiten in Chrome, Edge, Brave und Opera. PIN, Zeitplan, Einfüge-Schutz. Kein Tracking.',
     h1: 'Der KI-Schalter für Ihren Browser.',
     lead: 'Ein Schalter sperrt über 150 KI-Chatbots und KI-Tools. Eine PIN verhindert, dass jemand anderes ihn ändert. Funktioniert in Chrome, Edge, Brave und Opera.',
-    actions: [{ label: 'v1.8.1 herunterladen (738 KB)', url: DL + 'human-override-1.8.1.zip', solid: true, download: true }, { label: 'Installationsschritte', url: '#install' }],
+    actions: [{ label: 'Zu Chrome hinzufügen', url: 'https://chromewebstore.google.com/detail/bonhflefahkoflmldfkgpkkaolgnapja', solid: true }, { label: 'v1.8.1 herunterladen (738 KB)', url: DL + 'human-override-1.8.1.zip', download: true }, { label: 'Installationsschritte', url: '#install' }],
     blocks: [
       { h: 'Was drin ist', list: [
         'Sperrt KI-Chat, KI-Suche, KI-Bild-, Video-, Stimm- und Musiktools, KI-Schreib- und Hausaufgabentools, KI-Programmiertools und KI-Protokollanten.',
@@ -171,7 +171,7 @@ export const pages: Record<string, Page> = {
         'Die Erweiterung ist vorerst auf Englisch, Niederländisch und Französisch.',
         'Familienfilter: sperrt über 60.000 Porno- und Ab-18-Seiten und erzwingt SafeSearch in Google, Bing, DuckDuckGo und YouTube. Aus, bis du ihn einschaltest; mit PIN kannst nur du ihn ausschalten. Optional: sperrt auch VPN-, Proxy-, Tor- und Secure-DNS-Seiten, damit der Filter nicht einfach umgangen wird. Ebenfalls optional: Glücksspiel- und Wettseiten sowie Dating-Apps und Zufalls-Videochats sperren.',
       ]},
-      { h: 'In einer Minute installiert', fold: 'Installationsschritte zeigen', foldLead: 'Store-Versionen sind unterwegs. Bis dahin installieren Sie sie in einer Minute von Hand.', steps: [
+      { h: 'In einer Minute installiert', fold: 'Installationsschritte zeigen', foldLead: 'Im Chrome Web Store installieren Sie sie mit einem Klick. Lieber die ZIP-Datei, oder ist der Store auf Ihrem Computer gesperrt? Installieren Sie sie in einer Minute von Hand.', steps: [
         'Laden Sie das Zip oben herunter und entpacken Sie es (Rechtsklick, „Alle extrahieren“).',
         L('Öffnen Sie <code>chrome://extensions</code> (in Edge: <code>edge://extensions</code>).'),
         'Schalten Sie den „Entwicklermodus“ ein (oben rechts).',
@@ -179,12 +179,12 @@ export const pages: Record<string, Page> = {
         'Heften Sie das Symbol an die Leiste, öffnen Sie es und setzen Sie eine PIN.',
       ], note: 'Für Eltern und Schulen: Schalten Sie auf der Seite „Details“ der Erweiterung „Im Inkognitomodus zulassen“ ein. Sonst werden private Fenster nicht gesperrt.' },
       { h: 'Fakten', facts: [
-        ['Version', '1.8.1 (Manifest V3)'], ['Größe', '738 KB'], ['Browser', 'Chrome, Edge, Brave, Opera. Firefox und die offiziellen Stores: bald'],
+        ['Version', '1.8.1 (Manifest V3)'], ['Größe', '738 KB'], ['Browser', 'Chrome, Edge, Brave, Opera. Chrome Web Store: ja. Firefox: bald'],
         ['Berechtigungen', 'Sperrregeln, lokaler Speicher, ein täglicher Timer und Zugriff auf alle Seiten: nötig, um jede KI-Adresse auf die Mindveto-Seite umzuleiten. Der Einfüge-Schutz läuft nur auf KI-Seiten'], ['Gesendete Daten', 'Keine Surfdaten. Die öffentliche Liste wird einmal täglich geladen; der Prüfungsmodus sendet nur einen Klassencode, einmal pro Minute'], ['Preis', 'Kostenlos'],
       ]},
     ],
     faq: [
-      { q: 'Warum ist es noch nicht im Chrome Web Store?', a: 'Store-Versionen sind unterwegs. Bis dahin installieren Sie es in einer Minute von Hand, mit den Schritten oben.' },
+      { q: 'Ist es im Chrome Web Store?', a: 'Ja. Klicken Sie oben auf „Zu Chrome hinzufügen“. Die ZIP-Datei bleibt für Computer verfügbar, auf denen der Store gesperrt ist.' },
       { q: 'Warum zeigt ein älterer Download „Human Override“?', a: 'So hieß es bis November 2026. Ab Version 1.3.0 heißt es Mindveto. Es ist dasselbe Produkt.' },
     ],
     related: ['paste', 'exam', 'android'],
@@ -343,7 +343,7 @@ export const pages: Record<string, Page> = {
     h1: 'Mindveto herunterladen.',
     lead: 'Wählen Sie das Gerät, das Sie schützen möchten. Alles ist kostenlos und braucht kein Konto. Die Apps sind vorerst auf Englisch, Niederländisch und Französisch.',
     blocks: [
-      { h: 'Browser auf Laptop oder PC', p: ['Browser-Erweiterung. Chrome, Edge, Brave und Opera. Version 1.8.1, 738 KB.'], actions: [{ label: 'Herunterladen', url: DL + 'human-override-1.8.1.zip', solid: true, download: true }, { label: 'Installationsschritte', to: 'browser' }] },
+      { h: 'Browser auf Laptop oder PC', p: ['Browser-Erweiterung. Chrome, Edge, Brave und Opera. Version 1.8.1, 738 KB.'], actions: [{ label: 'Zu Chrome hinzufügen', url: 'https://chromewebstore.google.com/detail/bonhflefahkoflmldfkgpkkaolgnapja', solid: true }, { label: 'Herunterladen', url: DL + 'human-override-1.8.1.zip', download: true }, { label: 'Installationsschritte', to: 'browser' }] },
       { h: 'Android-Handy oder -Tablet', p: ['Android-App (Beta). Sperrt KI in jeder App. 389 KB.'], actions: [{ label: 'Herunterladen', url: DL + 'human-override-android.apk', solid: true, download: true }, { label: 'Installationsschritte', to: 'android' }] },
       { h: 'Windows-PC: jede App', p: ['Windows. Jeder Browser und jede App auf dem PC. 501 KB.'], actions: [{ label: 'Herunterladen', url: DL + 'human-override-windows.zip', solid: true, download: true }, { label: 'Installationsschritte', to: 'windows' }] },
       { h: 'Mac- oder Linux-Computer', p: ['Mac und Linux. Ein Befehl, systemweit. 498 KB.'], actions: [{ label: 'Herunterladen', url: DL + 'human-override-mac-linux.zip', solid: true, download: true }, { label: 'Installationsschritte', to: 'maclinux' }] },

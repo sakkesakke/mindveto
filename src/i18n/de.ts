@@ -391,7 +391,7 @@ export const pages: Record<string, Page> = {
   },
 
   about: {
-    title: 'Über Mindveto',
+    title: 'Über Mindveto: wer es macht und warum',
     desc: 'Mindveto entwickelt Amghar Said, ein unabhängiger Entwickler. Warum ein KI-Notschalter, wie wir ihn privat halten und was passiert, wenn wir aufhören.',
     h1: 'Menschen sollten entscheiden, wann KI Teil ihres Tages ist.',
     lead: 'Mindveto wird von Amghar Said entwickelt, einem unabhängigen Entwickler. Es begann 2026 als Human Override und bekam im November 2026 einen eigenen Namen.',

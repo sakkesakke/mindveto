@@ -391,7 +391,7 @@ export const pages: Record<string, Page> = {
   },
 
   about: {
-    title: 'Sobre o Mindveto',
+    title: 'Sobre o Mindveto: quem o faz e porquê',
     desc: 'O Mindveto é feito por Amghar Said, um criador independente. Por que um botão para desligar a IA, como o mantemos privado e o que acontece se pararmos.',
     h1: 'As pessoas devem decidir quando a IA faz parte do seu dia.',
     lead: 'O Mindveto é feito por Amghar Said, um criador independente. Começou como Human Override em 2026 e ganhou nome próprio em novembro de 2026.',

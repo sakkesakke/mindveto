@@ -8,8 +8,8 @@ import { COMPANY } from '../i18n/company';
 import { PROTECT } from '../i18n/protect';
 import { LINKABLE } from '../i18n/linkable';
 
-interface Props { lang: Lang; page: PageKey; title: string; desc: string; jsonld?: object[] }
-const { lang, page, title, desc, jsonld = [] } = Astro.props;
+interface Props { lang: Lang; page: PageKey; title: string; desc: string; jsonld?: object[]; notFound?: boolean }
+const { lang, page, title, desc, jsonld = [], notFound = false } = Astro.props;
 const t = UI[lang];
 const url = SITE + href(page, lang);
 const nav: PageKey[] = ['parents', 'schools', 'offices', 'download', 'pricing', 'help'];
@@ -22,7 +22,8 @@ const org = {
   email: 'hello@mindveto.app', contactPoint: { '@type': 'ContactPoint', contactType: 'customer support', email: 'hello@mindveto.app', availableLanguage: ['en', 'nl', 'fr'] },
   inLanguage: [...LANGS],
 };
-const fullTitle = page === 'home' || title.length > 48 ? title : `${title} | Mindveto`;
+// No second brand name when the title already says Mindveto ("About Mindveto | Mindveto").
+const fullTitle = page === 'home' || title.length > 48 || title.includes('Mindveto') ? title : `${title} | Mindveto`;
 ---
 <!doctype html>
 <html lang={lang} dir={RTL.includes(lang) ? 'rtl' : 'ltr'}>
@@ -34,9 +35,11 @@ const fullTitle = page === 'home' || title.length > 48 ? title : `${title} | Min
 {page === 'home' && lang === 'en' && <meta name="msvalidate.01" content="5362FF5C002484ACBDACAEB45CE456C3">}
 <title>{fullTitle}</title>
 <meta name="description" content={desc}>
+{notFound ? <meta name="robots" content="noindex"> : <>
 <link rel="canonical" href={url}>
 {LANGS.map((l) => <link rel="alternate" hreflang={l} href={SITE + href(page, l)} />)}
 <link rel="alternate" hreflang="x-default" href={SITE + href(page, 'en')}>
+</>}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mindveto">
 <meta property="og:title" content={title}>

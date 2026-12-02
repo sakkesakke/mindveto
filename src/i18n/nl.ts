@@ -389,7 +389,7 @@ export const pages: Record<string, Page> = {
   },
 
   about: {
-    title: 'Over Mindveto',
+    title: 'Over Mindveto: wie het maakt en waarom',
     desc: 'Mindveto wordt gemaakt door Amghar Said, een onafhankelijke maker. Waarom we een AI-noodknop bouwen, hoe we het privé houden en wat er gebeurt als we stoppen.',
     h1: 'Mensen beslissen zelf wanneer AI deel is van hun dag.',
     lead: 'Mindveto wordt gemaakt door Amghar Said, een onafhankelijke maker. Het begon in 2026 als Human Override en kreeg in november 2026 een eigen naam.',

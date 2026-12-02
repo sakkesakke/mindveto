@@ -389,7 +389,7 @@ export const pages: Record<string, Page> = {
   },
 
   about: {
-    title: 'À propos de Mindveto',
+    title: 'À propos de Mindveto : qui le fait et pourquoi',
     desc: 'Mindveto est créé par Amghar Said, créateur indépendant. Pourquoi un bouton d’arrêt de l’IA, comment nous protégeons votre vie privée.',
     h1: 'Chacun décide quand l’IA fait partie de sa journée.',
     lead: 'Mindveto est créé par Amghar Said, un créateur indépendant. Il a commencé en 2026 sous le nom Human Override et a reçu son propre nom en novembre 2026.',

@@ -24,7 +24,7 @@ export function GET() {
       '- Languages: English, Dutch (/nl/), French (/fr/), Spanish (/es/), German (/de/), Portuguese (/pt/), Italian (/it/), Arabic (/ar/). Apps in English, Dutch and French. Contact: hello@mindveto.app',
     ].join('\n'),
     'Honest limits:\n' + en.home.limits.map((l) => `- ${l}`).join('\n'),
-    group('Guides', ['guide', 'family', 'policy', 'help']),
+    group('Guides', ['guide', 'aibutton', 'family', 'policy', 'help']),
     group('Articles', ['gdpr', 'charai', 'aiact']),
     group('Data (every figure checked against its source; free to quote with a link)', ['stats']),
     group('Free safety tools (run in the browser, nothing is sent)', ['linkcheck', 'quiz', 'check', 'trace', 'ask']),

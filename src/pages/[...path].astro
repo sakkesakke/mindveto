@@ -52,6 +52,7 @@ const desc = isHome ? h.desc : pg!.desc;
 
 const BUILT = new Date().toISOString().slice(0, 10);
 const inBlog = ROUTES[key].en.startsWith('blog/');
+const BLOG_POSTS = (Object.keys(ROUTES) as PageKey[]).filter((k) => k !== 'blog' && ROUTES[k].en.startsWith('blog/'));
 const LKU = LINKABLE[lang].ui;
 const fmtDate = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString(lang === 'en' ? 'en-GB' : lang, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 // Statistics are numbered across all blocks of a page, so every figure has a stable anchor (#s1, #s2 …).
@@ -222,6 +223,7 @@ const LC_EX = [['https://www.ing.com/', PR.lc.exGood], ['https://paypa1-login.co
   <div class="pmain">
   <header class="pagehead">
       <div>
+        {inBlog && key !== 'blog' && <p class="crumbs"><a href={href('home', lang)}>Mindveto</a> / <a href={href('blog', lang)}>{t.blog}</a></p>}
         {isProduct && <p class="crumbs"><a href={href('home', lang)}>Mindveto</a> / <a href={href('download', lang)}>{t.products}</a></p>}
         <h1>{pg!.h1.replace(/\.$/, '')}</h1>
         <p class="lead">{pg!.lead}</p>
@@ -585,6 +587,16 @@ AI is allowed again.` : `! Title: Mindveto AI block list
       )}
 
 
+      {inBlog && key !== 'blog' && (
+        <section aria-labelledby="more-blog">
+          <h2 id="more-blog">{t.moreBlog}</h2>
+          <div class="rels">
+            {BLOG_POSTS.filter((k) => k !== key).map((k) => <a class="rel" href={href(k, lang)}><strong>{C.pages[k].h1.replace(/\.$/, '')}</strong></a>)}
+            <a class="rel" href={href('blog', lang)}><strong>{t.blog}</strong></a>
+          </div>
+        </section>
+      )}
+
       {(key === 'parents' || key === 'schools' || key === 'offices') && (
         <section aria-labelledby="pr-hub">
           <h2 id="pr-hub">{PR.hub.h}</h2>
@@ -592,6 +604,7 @@ AI is allowed again.` : `! Title: Mindveto AI block list
             <a class="rel" href={href('linkcheck', lang)}><strong>{PR.hub.lcT}</strong><span>{PR.hub.lcD}</span></a>
             <a class="rel" href={href('quiz', lang)}><strong>{PR.hub.qzT}</strong><span>{PR.hub.qzD}</span></a>
             <a class="rel" href={href('stats', lang)}><strong>{LKU.statsT}</strong><span>{LKU.statsD}</span></a>
+            {key === 'schools' && <a class="rel" href={href('ask', lang)}><strong>{t.ftAsk}</strong><span>{C.pages.ask.desc}</span></a>}
             {key === 'offices' && <a class="rel" href={href('gdpr', lang)}><strong>{LKU.gdprT}</strong><span>{LKU.gdprD}</span></a>}
           </div>
         </section>

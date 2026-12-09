@@ -155,7 +155,7 @@ export const pages: Record<string, Page> = {
     desc: 'Extensión gratuita que bloquea ChatGPT, Gemini, Claude y más de 150 sitios de IA en Chrome, Edge, Brave y Opera. PIN, horario, guardia de pegado. Sin rastreo.',
     h1: 'El interruptor de IA para tu navegador.',
     lead: 'Un interruptor bloquea más de 150 chatbots y herramientas de IA. Un PIN impide que otra persona lo cambie. Funciona en Chrome, Edge, Brave y Opera.',
-    actions: [{ label: 'Descargar v1.8.1 (738 KB)', url: DL + 'human-override-1.8.1.zip', solid: true, download: true }, { label: 'Pasos de instalación', url: '#install' }],
+    actions: [{ label: 'Añadir a Chrome', url: 'https://chromewebstore.google.com/detail/bonhflefahkoflmldfkgpkkaolgnapja', solid: true }, { label: 'Descargar v1.8.1 (738 KB)', url: DL + 'human-override-1.8.1.zip', download: true }, { label: 'Pasos de instalación', url: '#install' }],
     blocks: [
       { h: 'Qué incluye', list: [
         'Bloquea chat de IA, búsqueda con IA, herramientas de imagen, vídeo, voz y música con IA, herramientas de escritura y deberes, de programación y tomadores de notas con IA.',
@@ -172,7 +172,7 @@ export const pages: Record<string, Page> = {
         'La extensión está en inglés, neerlandés y francés por ahora.',
         'Filtro familiar: bloquea más de 60.000 sitios porno y +18 y fuerza SafeSearch en Google, Bing, DuckDuckGo y YouTube. Apagado hasta que tú lo enciendas; con un PIN, solo tú puedes apagarlo. Opcional: bloquea también sitios de VPN, proxy, Tor y DNS seguro, para que el filtro no se pueda saltar sin más. También opcional: bloquear sitios de apuestas y juego, y apps de citas y videochat aleatorio.',
       ]},
-      { h: 'Instálala en un minuto', fold: 'Mostrar los pasos de instalación', foldLead: 'Las versiones de las tiendas están en camino. Mientras tanto la instalas a mano en un minuto.', steps: [
+      { h: 'Instálala en un minuto', fold: 'Mostrar los pasos de instalación', foldLead: 'En Chrome Web Store se instala con un clic. ¿Prefieres el zip o la tienda está bloqueada en tu ordenador? Instálala a mano en un minuto.', steps: [
         'Descarga el zip de arriba y descomprímelo (clic derecho, “Extraer todo”).',
         L('Abre <code>chrome://extensions</code> (en Edge: <code>edge://extensions</code>).'),
         'Activa el “Modo de desarrollador” (arriba a la derecha).',
@@ -180,12 +180,12 @@ export const pages: Record<string, Page> = {
         'Fija el icono en la barra, ábrelo y pon un PIN.',
       ], note: 'Para padres y escuelas: en la página “Detalles” de la extensión, activa “Permitir en modo incógnito”. Si no, las ventanas privadas no se bloquean.' },
       { h: 'Datos', facts: [
-        ['Versión', '1.8.1 (Manifest V3)'], ['Tamaño', '738 KB'], ['Navegadores', 'Chrome, Edge, Brave, Opera. Firefox y las tiendas oficiales: pronto'],
+        ['Versión', '1.8.1 (Manifest V3)'], ['Tamaño', '738 KB'], ['Navegadores', 'Chrome, Edge, Brave, Opera. Chrome Web Store: sí. Firefox: pronto'],
         ['Permisos', 'Reglas de bloqueo, almacenamiento local, un temporizador diario y acceso a todos los sitios: necesario para enviar cualquier dirección de IA a la página de Mindveto. La guardia de pegado solo funciona en sitios de IA'], ['Datos enviados', 'Ningún dato de navegación. La lista pública se descarga una vez al día; el modo examen solo envía un código de clase, una vez por minuto'], ['Precio', 'Gratis'],
       ]},
     ],
     faq: [
-      { q: '¿Por qué aún no está en Chrome Web Store?', a: 'Las versiones de las tiendas están en camino. Mientras tanto la instalas a mano en un minuto, con los pasos de arriba.' },
+      { q: '¿Está en Chrome Web Store?', a: 'Sí. Haz clic en “Añadir a Chrome” arriba. El zip sigue disponible para ordenadores donde la tienda está bloqueada.' },
       { q: '¿Por qué una descarga antigua dice “Human Override”?', a: 'Ese era su nombre hasta noviembre de 2026. La versión 1.3.0 y posteriores muestran el nombre Mindveto. Es el mismo producto.' },
       { q: '¿Puede quitar el botón de IA de Edge, Chrome u Opera?', a: L('No. Ese botón es parte del navegador, así que se desactiva en la configuración del propio navegador: <a href="/remove-ai-button/">quitar el botón de IA en Opera, Edge y Chrome</a>. La extensión bloquea sitios de IA como gemini.google.com y copilot.microsoft.com en todas las pestañas.') },
     ],
@@ -350,7 +350,7 @@ export const pages: Record<string, Page> = {
     h1: 'Descargar Mindveto.',
     lead: 'Elige el dispositivo que quieres proteger. Todo es gratis y no necesita cuenta. Las apps están en inglés, neerlandés y francés por ahora.',
     blocks: [
-      { h: 'Navegador en un portátil o PC', p: ['Extensión de navegador. Chrome, Edge, Brave y Opera. Versión 1.8.1, 738 KB.'], actions: [{ label: 'Descargar', url: DL + 'human-override-1.8.1.zip', solid: true, download: true }, { label: 'Pasos de instalación', to: 'browser' }] },
+      { h: 'Navegador en un portátil o PC', p: ['Extensión de navegador. Chrome, Edge, Brave y Opera. Versión 1.8.1, 738 KB.'], actions: [{ label: 'Añadir a Chrome', url: 'https://chromewebstore.google.com/detail/bonhflefahkoflmldfkgpkkaolgnapja', solid: true }, { label: 'Descargar', url: DL + 'human-override-1.8.1.zip', download: true }, { label: 'Pasos de instalación', to: 'browser' }] },
       { h: 'Teléfono o tableta Android', p: ['App para Android (beta). Bloquea la IA en todas las apps. 389 KB.'], actions: [{ label: 'Descargar', url: DL + 'human-override-android.apk', solid: true, download: true }, { label: 'Pasos de instalación', to: 'android' }] },
       { h: 'PC con Windows: todas las apps', p: ['Windows. Todos los navegadores y apps del PC. 501 KB.'], actions: [{ label: 'Descargar', url: DL + 'human-override-windows.zip', solid: true, download: true }, { label: 'Pasos de instalación', to: 'windows' }] },
       { h: 'Ordenador Mac o Linux', p: ['Mac y Linux. Un comando, en todo el sistema. 498 KB.'], actions: [{ label: 'Descargar', url: DL + 'human-override-mac-linux.zip', solid: true, download: true }, { label: 'Pasos de instalación', to: 'maclinux' }] },

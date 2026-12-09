@@ -154,7 +154,7 @@ export const pages: Record<string, Page> = {
     desc: 'Free extension that blocks ChatGPT, Gemini, Claude and 150+ AI sites in Chrome, Edge, Brave and Opera. PIN, schedule, paste guard. No tracking.',
     h1: 'The AI switch for your browser.',
     lead: 'One switch blocks 150+ AI chatbots and AI tools. A PIN stops anyone else from changing it. Works in Chrome, Edge, Brave and Opera.',
-    actions: [{ label: 'Download v1.8.1 (738 KB)', url: DL + 'human-override-1.8.1.zip', solid: true, download: true }, { label: 'Install steps', url: '#install' }],
+    actions: [{ label: 'Add to Chrome', url: 'https://chromewebstore.google.com/detail/bonhflefahkoflmldfkgpkkaolgnapja', solid: true }, { label: 'Download v1.8.1 (738 KB)', url: DL + 'human-override-1.8.1.zip', download: true }, { label: 'Install steps', url: '#install' }],
     blocks: [
       { h: 'What is inside', list: [
         'Blocks AI chat, AI search, AI image, video, voice and music tools, AI writing and homework tools, AI coding tools and AI note-takers.',
@@ -170,7 +170,7 @@ export const pages: Record<string, Page> = {
         'Optional: block social media too (TikTok, Instagram, Snapchat and more). Off until you switch it on.',
         'Family filter: block 60,000+ porn and 18+ sites and force SafeSearch in Google, Bing, DuckDuckGo and YouTube. Off until you switch it on; with a PIN, only you can switch it off. Optional: also block VPN, proxy, Tor and secure-DNS sites, so the filter cannot simply be skipped. Also optional: block gambling and betting sites, and dating apps and random video chat.',
       ]},
-      { h: 'Install in one minute', fold: 'Show the install steps', foldLead: 'Store versions are on the way. Until then you install it by hand in one minute.', steps: [
+      { h: 'Install in one minute', fold: 'Show the install steps', foldLead: 'In the Chrome Web Store it installs with one click. Prefer the zip, or is the store blocked on your computer? Install it by hand in one minute.', steps: [
         'Download the zip above and unzip it (right click, “Extract all”).',
         L('Open <code>chrome://extensions</code> (in Edge: <code>edge://extensions</code>).'),
         'Switch on “Developer mode” (top right).',
@@ -178,12 +178,12 @@ export const pages: Record<string, Page> = {
         'Pin the icon to your toolbar, open it and set a PIN.',
       ], note: 'For parents and schools: on the extension’s “Details” page, switch on “Allow in Incognito”. Otherwise private windows are not blocked.' },
       { h: 'Facts', facts: [
-        ['Version', '1.8.1 (Manifest V3)'], ['Size', '738 KB'], ['Browsers', 'Chrome, Edge, Brave, Opera. Firefox and the official stores: coming soon'],
+        ['Version', '1.8.1 (Manifest V3)'], ['Size', '738 KB'], ['Browsers', 'Chrome, Edge, Brave, Opera. Chrome Web Store: yes. Firefox: coming soon'],
         ['Permissions', 'Blocking rules, local storage, a daily timer, and access to all sites: needed to send any AI address to the Mindveto page. The paste guard runs only on AI sites'], ['Data sent', 'No browsing data. The public list is downloaded once a day; exam mode sends only a class code, once a minute'], ['Price', 'Free'],
       ]},
     ],
     faq: [
-      { q: 'Why is it not in the Chrome Web Store yet?', a: 'Store versions are on the way. Until then you install it by hand in one minute, with the steps above.' },
+      { q: 'Is it in the Chrome Web Store?', a: 'Yes. Click “Add to Chrome” above. The zip stays available for computers where the store is blocked.' },
       { q: 'Why does an older download say “Human Override”?', a: 'That was its name until November 2026. Version 1.3.0 and newer show the name Mindveto. It is the same product.' },
       { q: 'Can it remove the AI button in Edge, Chrome or Opera?', a: L('No. That button is part of the browser, so you switch it off in the browser’s own settings: <a href="/remove-ai-button/">remove the AI button in Opera, Edge and Chrome</a>. The extension blocks AI websites such as gemini.google.com and copilot.microsoft.com in every tab.') },
     ],
@@ -348,7 +348,7 @@ export const pages: Record<string, Page> = {
     h1: 'Download Mindveto.',
     lead: 'Pick the device you want to protect. Everything is free and needs no account.',
     blocks: [
-      { h: 'Browser on a laptop or PC', p: ['Browser extension. Chrome, Edge, Brave and Opera. Version 1.8.1, 738 KB.'], actions: [{ label: 'Download', url: DL + 'human-override-1.8.1.zip', solid: true, download: true }, { label: 'Install steps', to: 'browser' }] },
+      { h: 'Browser on a laptop or PC', p: ['Browser extension. Chrome, Edge, Brave and Opera. Version 1.8.1, 738 KB.'], actions: [{ label: 'Add to Chrome', url: 'https://chromewebstore.google.com/detail/bonhflefahkoflmldfkgpkkaolgnapja', solid: true }, { label: 'Download', url: DL + 'human-override-1.8.1.zip', download: true }, { label: 'Install steps', to: 'browser' }] },
       { h: 'Android phone or tablet', p: ['Android app (beta). Blocks AI in every app. 389 KB.'], actions: [{ label: 'Download', url: DL + 'human-override-android.apk', solid: true, download: true }, { label: 'Install steps', to: 'android' }] },
       { h: 'Windows PC: every app', p: ['Windows. Every browser and app on the PC. 501 KB.'], actions: [{ label: 'Download', url: DL + 'human-override-windows.zip', solid: true, download: true }, { label: 'Install steps', to: 'windows' }] },
       { h: 'Mac or Linux computer', p: ['Mac and Linux. One command, system-wide. 498 KB.'], actions: [{ label: 'Download', url: DL + 'human-override-mac-linux.zip', solid: true, download: true }, { label: 'Install steps', to: 'maclinux' }] },

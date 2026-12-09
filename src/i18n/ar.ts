@@ -155,7 +155,7 @@ export const pages: Record<string, Page> = {
     desc: 'إضافة مجانية تحظر ChatGPT وGemini وClaude وأكثر من 150 موقع ذكاء اصطناعي في Chrome وEdge وBrave وOpera. رمز PIN وجدول وحارس لصق. بلا تتبّع.',
     h1: 'مفتاح الذكاء الاصطناعي لمتصفحك.',
     lead: 'مفتاح واحد يحظر أكثر من 150 روبوت محادثة وأداة ذكاء اصطناعي. ورمز PIN يمنع غيرك من تغييره. يعمل في Chrome وEdge وBrave وOpera.',
-    actions: [{ label: 'نزّل الإصدار 1.8.1 (738 KB)', url: DL + 'human-override-1.8.1.zip', solid: true, download: true }, { label: 'خطوات التثبيت', url: '#install' }],
+    actions: [{ label: 'أضِف إلى Chrome', url: 'https://chromewebstore.google.com/detail/bonhflefahkoflmldfkgpkkaolgnapja', solid: true }, { label: 'نزّل الإصدار 1.8.1 (738 KB)', url: DL + 'human-override-1.8.1.zip', download: true }, { label: 'خطوات التثبيت', url: '#install' }],
     blocks: [
       { h: 'ما الذي بداخله', list: [
         'يحظر محادثة الذكاء الاصطناعي وبحثه، وأدوات الصور والفيديو والصوت والموسيقى، وأدوات الكتابة والواجبات، وأدوات البرمجة، وأدوات تدوين الملاحظات بالذكاء الاصطناعي.',
@@ -172,7 +172,7 @@ export const pages: Record<string, Page> = {
         'الإضافة حاليًا بالإنجليزية والهولندية والفرنسية.',
         'فلتر العائلة: يحجب أكثر من 60,000 موقع إباحي وموقع +18 ويفرض البحث الآمن (SafeSearch) في Google وBing وDuckDuckGo وYouTube. يبقى مطفأً حتى تشغّله؛ ومع رمز PIN لا يطفئه أحد غيرك. اختياريًا: يحجب أيضًا مواقع VPN والبروكسي وTor وDNS الآمن، حتى لا يمكن تجاوز الفلتر بسهولة. اختياري أيضًا: حجب مواقع القمار والمراهنات، وتطبيقات المواعدة والدردشة المرئية العشوائية.',
       ]},
-      { h: 'ثبّتها في دقيقة', fold: 'اعرض خطوات التثبيت', foldLead: 'نسخ المتاجر في الطريق. حتى ذلك الحين تثبّتها يدويًا في دقيقة.', steps: [
+      { h: 'ثبّتها في دقيقة', fold: 'اعرض خطوات التثبيت', foldLead: 'في Chrome Web Store تُثبَّت بنقرة واحدة. تفضّل ملف zip، أو المتجر محظور على حاسوبك؟ ثبّتها يدويًا في دقيقة.', steps: [
         'نزّل ملف zip أعلاه وفكّ ضغطه (نقرة يمنى، “استخراج الكل”).',
         L('افتح <code>chrome://extensions</code> (في Edge: <code>edge://extensions</code>).'),
         'فعّل “وضع المطوّر” (أعلى الصفحة).',
@@ -180,12 +180,12 @@ export const pages: Record<string, Page> = {
         'ثبّت الأيقونة في الشريط، وافتحها، واضبط رمز PIN.',
       ], note: 'للآباء والمدارس: في صفحة “التفاصيل” للإضافة، فعّل “السماح في وضع التصفح المتخفي”. وإلا فلن تُحظر النوافذ الخاصة.' },
       { h: 'حقائق', facts: [
-        ['الإصدار', '1.8.1 (Manifest V3)'], ['الحجم', '738 KB'], ['المتصفحات', 'Chrome وEdge وBrave وOpera. Firefox والمتاجر الرسمية: قريبًا'],
+        ['الإصدار', '1.8.1 (Manifest V3)'], ['الحجم', '738 KB'], ['المتصفحات', 'Chrome وEdge وBrave وOpera. Chrome Web Store: نعم. Firefox: قريبًا'],
         ['الأذونات', 'قواعد حظر، تخزين محلي، مؤقّت يومي، وإذن الوصول إلى كل المواقع: ضروري لتحويل أي عنوان ذكاء اصطناعي إلى صفحة Mindveto. حارس اللصق يعمل على مواقع الذكاء الاصطناعي فقط'], ['البيانات المرسلة', 'لا بيانات تصفح. تُنزَّل القائمة العامة مرة يوميًا؛ وضع الامتحان يرسل رمز الفصل فقط، مرة كل دقيقة'], ['السعر', 'مجاني'],
       ]},
     ],
     faq: [
-      { q: 'لماذا ليست في Chrome Web Store بعد؟', a: 'نسخ المتاجر في الطريق. حتى ذلك الحين تثبّتها يدويًا في دقيقة بالخطوات أعلاه.' },
+      { q: 'هل هي في Chrome Web Store؟', a: 'نعم. انقر على “أضِف إلى Chrome” أعلاه. يبقى ملف zip متاحًا للحواسيب التي يُحظر فيها المتجر.' },
       { q: 'لماذا يظهر في تنزيل قديم اسم “Human Override”؟', a: 'كان ذلك اسمها حتى نوفمبر 2026. الإصدار 1.3.0 وما بعده يحمل اسم Mindveto. إنه المنتج نفسه.' },
       { q: 'هل تستطيع الإضافة إزالة زر الذكاء الاصطناعي من Edge أو Chrome أو Opera؟', a: L('لا. هذا الزر جزء من المتصفح، لذلك تُوقفه من إعدادات المتصفح نفسه: <a href="/remove-ai-button/">إزالة زر الذكاء الاصطناعي في Opera وEdge وChrome</a>. أما الإضافة فتحظر مواقع الذكاء الاصطناعي مثل gemini.google.com وcopilot.microsoft.com في كل علامة تبويب.') },
     ],
@@ -350,7 +350,7 @@ export const pages: Record<string, Page> = {
     h1: 'نزّل Mindveto.',
     lead: 'اختر الجهاز الذي تريد حمايته. كل شيء مجاني ولا يحتاج حسابًا. التطبيقات حاليًا بالإنجليزية والهولندية والفرنسية.',
     blocks: [
-      { h: 'متصفح على حاسوب محمول أو مكتبي', p: ['إضافة المتصفح. Chrome وEdge وBrave وOpera. الإصدار 1.8.1، 738 KB.'], actions: [{ label: 'تنزيل', url: DL + 'human-override-1.8.1.zip', solid: true, download: true }, { label: 'خطوات التثبيت', to: 'browser' }] },
+      { h: 'متصفح على حاسوب محمول أو مكتبي', p: ['إضافة المتصفح. Chrome وEdge وBrave وOpera. الإصدار 1.8.1، 738 KB.'], actions: [{ label: 'أضِف إلى Chrome', url: 'https://chromewebstore.google.com/detail/bonhflefahkoflmldfkgpkkaolgnapja', solid: true }, { label: 'تنزيل', url: DL + 'human-override-1.8.1.zip', download: true }, { label: 'خطوات التثبيت', to: 'browser' }] },
       { h: 'هاتف أو جهاز لوحي أندرويد', p: ['تطبيق أندرويد (تجريبي). يحظر الذكاء الاصطناعي في كل التطبيقات. 389 KB.'], actions: [{ label: 'تنزيل', url: DL + 'human-override-android.apk', solid: true, download: true }, { label: 'خطوات التثبيت', to: 'android' }] },
       { h: 'حاسوب ويندوز: كل التطبيقات', p: ['ويندوز. كل المتصفحات والتطبيقات على الحاسوب. 501 KB.'], actions: [{ label: 'تنزيل', url: DL + 'human-override-windows.zip', solid: true, download: true }, { label: 'خطوات التثبيت', to: 'windows' }] },
       { h: 'حاسوب ماك أو لينكس', p: ['ماك ولينكس. أمر واحد، على النظام كله. 498 KB.'], actions: [{ label: 'تنزيل', url: DL + 'human-override-mac-linux.zip', solid: true, download: true }, { label: 'خطوات التثبيت', to: 'maclinux' }] },

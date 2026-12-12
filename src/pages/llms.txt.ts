@@ -30,7 +30,7 @@ export function GET() {
     group('Free safety tools (run in the browser, nothing is sent)', ['linkcheck', 'quiz', 'check', 'trace', 'ask']),
     group('Who it is for', ['parents', 'schools', 'offices']),
     group('Products', ['browser', 'android', 'windows', 'maclinux', 'network', 'exam', 'paste']),
-    group('Company', ['download', 'pricing', 'about', 'privacy', 'terms']),
+    group('Company', ['download', 'pricing', 'about', 'vision', 'privacy', 'terms']),
     `## Key figures (each checked against its source on ${en.pages.stats.checked}; details: ${SITE}/${ROUTES.stats.en})\n\n` +
       en.pages.stats.blocks.flatMap((b) => b.stats ?? []).map(([n, t, src, yr, u]) => `- ${n} ${t} (${src}, ${yr}: ${u})`).join('\n'),
     '## Common questions\n\n' + faqs.join('\n'),

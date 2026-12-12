@@ -36,6 +36,7 @@ export const ROUTES = {
   trace: { en: 'writing-trace/', nl: 'nl/schrijfspoor/', fr: 'fr/trace-ecriture/', es: 'es/rastro-escritura/', de: 'de/schreibspur/', pt: 'pt/rasto-escrita/', it: 'it/traccia-scrittura/', ar: 'ar/writing-trace/' },
   ask: { en: 'ask-the-student/', nl: 'nl/vraag-de-leerling/', fr: 'fr/questions-eleve/', es: 'es/pregunta-al-alumno/', de: 'de/fragen-an-schueler/', pt: 'pt/pergunte-ao-aluno/', it: 'it/chiedi-allo-studente/', ar: 'ar/ask-the-student/' },
   aibutton: { en: 'remove-ai-button/', nl: 'nl/ai-knop-verwijderen/', fr: 'fr/supprimer-bouton-ia/', es: 'es/quitar-boton-ia/', de: 'de/ki-button-entfernen/', pt: 'pt/remover-botao-ia/', it: 'it/rimuovere-pulsante-ia/', ar: 'ar/remove-ai-button/' },
+  vision: { en: 'vision/', nl: 'nl/visie/', fr: 'fr/vision/', es: 'es/vision/', de: 'de/vision/', pt: 'pt/visao/', it: 'it/visione/', ar: 'ar/vision/' },
   gdpr: { en: 'blog/chatgpt-customer-data-gdpr/', nl: 'nl/blog/chatgpt-klantgegevens-avg/', fr: 'fr/blog/chatgpt-donnees-clients-rgpd/', es: 'es/blog/chatgpt-datos-clientes-rgpd/', de: 'de/blog/chatgpt-kundendaten-dsgvo/', pt: 'pt/blog/chatgpt-dados-clientes-rgpd/', it: 'it/blog/chatgpt-dati-clienti-gdpr/', ar: 'ar/blog/chatgpt-customer-data-gdpr/' },
 } as const;
 

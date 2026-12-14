@@ -9,6 +9,7 @@ permissions:
   contents: write
 jobs:
   sync:
+    timeout-minutes: 10
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -42,3 +43,8 @@ jobs:
           git diff --cached --quiet && echo "No changes" && exit 0
           git commit -m "Sync block lists and downloads"
           git push
+
+# Cancel superseded runs so repeated pushes cannot accumulate jobs.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true

@@ -82,7 +82,7 @@ async function askModel(text, lang, model) {
       method: 'POST', signal: ctl.signal, headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         model, stream: false, format: 'json', keep_alive: '30m',
-        options: { temperature: 0.3, num_ctx: 4096 },
+        options: { temperature: 0.3, num_ctx: 4096, num_predict: 768 },
         messages: [{ role: 'system', content: prompt(lang) }, { role: 'user', content: '<student_text>\n' + text + '\n</student_text>' }],
       }),
     });
@@ -130,6 +130,7 @@ const server = http.createServer(async (req, res) => {
     const ip = String(req.headers['x-forwarded-for'] || req.socket.remoteAddress || '').split(',')[0].trim();
     if (tooMany(ip)) return send(res, 429, { error: 'too_many' }, origin);
 
+    if (process.env.QUESTIONS_ENABLED === 'false') return send(res, 503, { error: 'busy' }, origin);
     const body = await readJson(req);
     const codes = await loadCodes();
     const rec = account(codes, body.code);
@@ -143,10 +144,18 @@ const server = http.createServer(async (req, res) => {
     if (text.length > MAX_CHARS) return send(res, 413, { error: 'too_long', max: MAX_CHARS }, origin);
     if (rec.used >= limit) return send(res, 402, { error: 'limit', used: rec.used, limit }, origin);
 
-    const questions = await slot(() => askModel(text, lang, rec.plan === 'paid' ? MODEL_PAID : MODEL));
-    // Count only a successful answer. Reload first, so two requests do not overwrite each other's counter.
-    const fresh = await loadCodes(); const r2 = account(fresh, body.code); r2.used += 1; await saveCodes(fresh);
-    return send(res, 200, { questions, used: r2.used, limit }, origin);
+    return await slot(async () => {
+      // Check again after queuing: another request may have used the final slot.
+      if (res.destroyed) return;
+      const fresh = await loadCodes(); const r2 = account(fresh, body.code);
+      if (!r2) return send(res, 401, { error: 'bad_code' }, origin);
+      const currentLimit = LIMITS[r2.plan] ?? LIMITS.free;
+      if (r2.used >= currentLimit) return send(res, 402, { error: 'limit', used: r2.used, limit: currentLimit }, origin);
+      const questions = await askModel(text, lang, r2.plan === 'paid' ? MODEL_PAID : MODEL);
+      // The single inference slot also serializes the successful usage update.
+      r2.used += 1; await saveCodes(fresh);
+      return send(res, 200, { questions, used: r2.used, limit: currentLimit }, origin);
+    });
   } catch (e) {
     const status = e.status || 500;
     if (status >= 500) console.error(new Date().toISOString(), req.method, req.url, e.message); // never logs the text or the code

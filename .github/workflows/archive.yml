@@ -10,6 +10,7 @@ permissions:
   contents: read
 jobs:
   snapshot:
+    timeout-minutes: 10
     runs-on: ubuntu-latest
     steps:
       - name: Save pages in the Wayback Machine
@@ -25,3 +26,8 @@ jobs:
             sleep 20
           done
           echo "Saved $ok of $n pages."
+
+# Cancel superseded runs so repeated pushes cannot accumulate jobs.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true

@@ -114,7 +114,7 @@ export const pages: Record<string, Page> = {
     faq: [
       { q: 'Kann ein Schüler die Klasse verlassen oder es abschalten?', a: 'Nicht, wenn die Schule die PIN setzt und die Erweiterung per Browser-Richtlinie installiert. Auf einem Rechner, auf dem der Schüler Administrator ist, kann er sie entfernen.' },
       { q: 'Sperrt es Handys im Klassenraum?', a: 'Der Prüfungsmodus wirkt in den Browsern der Schulrechner. Für Handys im Schul-WLAN nutzen Sie die DNS-Dateien für das Schulnetz.' },
-      { q: 'Was kostet es später?', a: L('Geplant ist 1 € pro Schüler und Jahr, mindestens 149 € pro Schule. Siehe <a href="/pricing/">Preise</a>.') },
+      { q: 'Was kostet es später?', a: L('Sperren ist kostenlos und bleibt kostenlos. Bezahlte Extras für Schulen, Familien und Büros kommen später und sind freiwillig. Siehe <a href="/pricing/">Preise</a>.') },
     ],
     related: ['exam', 'trace', 'network'],
   },
@@ -145,7 +145,7 @@ export const pages: Record<string, Page> = {
     faq: [
       { q: 'Kann es KI in Word oder Outlook sperren?', a: L('Die Erweiterung wirkt im Browser. Unter Windows kann der <a href="/windows/">Windows-Download</a> auch das in Windows eingebaute Copilot und Recall abschalten.') },
       { q: 'Sehen Sie, was mein Personal einfügt?', a: 'Nein. Die Prüfung läuft auf dem Computer. Eingefügter Text wird nie gespeichert oder gesendet.' },
-      { q: 'Was kostet es?', a: L('Der Plan für Teams kostet 2,50 € pro Nutzer und Monat. Während des Starts ist er kostenlos. Siehe <a href="/pricing/">Preise</a>.') },
+      { q: 'Was kostet es?', a: L('Sperren ist kostenlos und bleibt kostenlos. Bezahlte Extras für Schulen, Familien und Büros kommen später und sind freiwillig. Siehe <a href="/pricing/">Preise</a>.') },
     ],
     related: ['paste', 'policy', 'browser'],
   },
@@ -362,13 +362,13 @@ export const pages: Record<string, Page> = {
 
   pricing: {
     title: 'Mindveto Preise: Kostenlos, Plus, Schule und Business',
-    desc: 'Sperren ist kostenlos. Plus 14,99 € pro Jahr für Familien, 1 € pro Schüler für Schulen, 2,50 € pro Nutzer und Monat für Büros. Kostenlos während des Starts.',
+    desc: 'Sperren ist kostenlos und bleibt kostenlos. Bezahlte Extras für Schulen, Familien und Büros kommen später und sind freiwillig.',
     h1: 'Sperren ist kostenlos. Extras bezahlen die Arbeit.',
     lead: 'Heute ist jede Funktion kostenlos, während wir starten. Bezahlte Pläne kommen später; wir kündigen sie zuerst hier an.',
     blocks: [],
     faq: [
       { q: 'Wann muss ich zahlen?', a: 'Jetzt nicht. Wenn bezahlte Pläne starten, entscheiden Sie selbst, ob Sie upgraden. Nichts wird automatisch abgebucht, und der kostenlose Plan bleibt.' },
-      { q: 'Sind die Preise inklusive MwSt.?', a: 'Ja, Preise für Privatkunden enthalten die belgische MwSt. Schulen und Unternehmen erhalten eine Rechnung.' },
+      { q: 'Was werden die Extras kosten?', a: 'Es gibt noch keine Preise. Wir veröffentlichen sie zuerst hier, bevor Sie etwas kaufen können.' },
     ],
     related: ['parents', 'schools', 'offices'],
   },

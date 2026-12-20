@@ -65,7 +65,7 @@ honest limits text, terms dialog on first start (`TERMS_VERSION = 1`).
 ## Related website pages (mindveto repo, 8 languages each)
 - `/android/` (key `android`): download button, install steps, facts, note "The Google Play version is coming, with a
   15-day free trial of Plus".
-- `/pricing/` (`src/i18n/extra.ts` → `PLANS`): Plus €14.99/yr or €1.99/month, "15 days free to try", "From the Google
+- `/pricing/` (`src/i18n/extra.ts` → `PLANS`): no amounts (decision 20-12-2026: prices come later), "15 days free to try", "From the Google
   Play launch"; Founder offer "first 250 people who install the Android app from Google Play get Plus free for one year".
 - `/privacy/`, `/terms/` (terms already mention Google Play purchases), `/download/`.
 Any text change there must be made in all 8 language files (`src/i18n/<lang>.ts`, `extra.ts`), see the repo CLAUDE.md.

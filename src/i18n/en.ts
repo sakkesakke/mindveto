@@ -113,7 +113,7 @@ export const pages: Record<string, Page> = {
     faq: [
       { q: 'Can a pupil leave the class or switch it off?', a: 'Not if the school sets the PIN and installs the extension with browser policy. On a computer where the pupil is administrator, they can remove it.' },
       { q: 'Does it block phones in the classroom?', a: 'Exam mode works in the browsers of school computers. For phones on the school Wi-Fi, use the DNS files for the school network.' },
-      { q: 'What does it cost later?', a: L('The plan is €1 per pupil per year, minimum €149 per school. See <a href="/pricing/">pricing</a>.') },
+      { q: 'What does it cost later?', a: L('Blocking is free and stays free. Paid extras for schools, families and offices will come later and are optional. See <a href="/pricing/">pricing</a>.') },
     ],
     related: ['exam', 'trace', 'network'],
   },
@@ -144,7 +144,7 @@ export const pages: Record<string, Page> = {
     faq: [
       { q: 'Can it block AI inside Word or Outlook?', a: L('The extension works in the browser. On Windows, the <a href="/windows/">Windows download</a> can also switch off Copilot and Recall built into Windows.') },
       { q: 'Do you see what my staff paste?', a: 'No. The check runs on the computer. Pasted text is never stored or sent.' },
-      { q: 'What does it cost?', a: L('The plan for teams is €2.50 per user per month. During the launch it is free. See <a href="/pricing/">pricing</a>.') },
+      { q: 'What does it cost?', a: L('Blocking is free and stays free. Paid extras for schools, families and offices will come later and are optional. See <a href="/pricing/">pricing</a>.') },
     ],
     related: ['paste', 'policy', 'browser'],
   },
@@ -360,13 +360,13 @@ export const pages: Record<string, Page> = {
 
   pricing: {
     title: 'Mindveto pricing: Free, Plus, School and Business',
-    desc: 'Blocking is free. Plus €14.99 a year for families, €1 per pupil for schools, €2.50 per user a month for offices. Free during the launch.',
+    desc: 'Blocking is free and stays free. Paid extras for schools, families and offices will come later and are optional.',
     h1: 'Blocking is free. Extras pay for the work.',
     lead: 'Today every feature is free while we launch. Paid plans come later; we will say so here first.',
     blocks: [],
     faq: [
       { q: 'When do I have to pay?', a: 'Not now. When paid plans start, you choose yourself whether to upgrade. Nothing is charged automatically and the free plan stays.' },
-      { q: 'Do prices include VAT?', a: 'Yes, prices for consumers include Belgian VAT. Schools and companies get an invoice.' },
+      { q: 'What will the extras cost?', a: 'There are no prices yet. We will put them here first, before anything can be bought.' },
     ],
     related: ['parents', 'schools', 'offices'],
   },

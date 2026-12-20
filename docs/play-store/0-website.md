@@ -57,7 +57,7 @@ In nl and fr write the Dutch or French path (`/nl/android/`, `/fr/android/`).
   + `.sha256`), install steps, facts table, and the note "The Google Play version is coming, with a 15-day free trial
   of Plus". Change this note at launch, in all 8 languages.
 - `/download/` (key `download`): "Android phone or tablet" block. Add the Play link here too.
-- `/pricing/` (`PLANS` in `extra.ts`, 8 languages): Plus €14.99/yr or €1.99/month, "15 days free to try", "From the
+- `/pricing/` (`PLANS` in `extra.ts`, 8 languages): no amounts (decision 20-12-2026: prices come later), "15 days free to try", "From the
   Google Play launch"; Founder offer on the pricing page (first 250 Play installs get Plus free for a year).
   Keep it true: no promise the app cannot keep (see `2-fix-before-upload.md`, item 3).
 - `/privacy/`: already describes the Android app (DNS lookups, Cloudflare/Quad9 fallback, nothing sent to Mindveto).

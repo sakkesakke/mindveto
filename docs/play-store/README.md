@@ -41,7 +41,7 @@ in Google Play te zetten, en alles over de website mindveto.app zelf. Er staan g
    eerst de oude versie verwijderen" (beta), dus bestaande gebruikers moeten toch al opnieuw installeren.
 2. **Doneerknop.** De app opent nu `ko-fi.com/geopolcoins`. Voorstel: weghalen in de Play-versie
    (merkregel: geen links naar geopolcoins).
-3. **Gratis of betaald bij de start.** De site belooft "Plus" (€14,99/jaar of €1,99/maand, 15 dagen gratis) en
+3. **Gratis of betaald bij de start.** De site belooft "Plus" (15 dagen gratis; bedragen weg sinds 20-12-2026, prijzen komen later) en
    "250 Founders" vanaf de Play-lancering. De app heeft nog **geen** betaalcode. Volgens je eigen notitie komt vóór verkopen eerst
    een KBO-inschrijving en een zakelijk adres (nu nog leeg in `src/i18n/company.ts`), en Google vraagt dan een betaalprofiel.
    Voorstel: eerst gratis lanceren, betaling later in een aparte stap. Dan past Claude de sitetekst in alle 8 talen aan.

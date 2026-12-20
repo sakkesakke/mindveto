@@ -113,7 +113,7 @@ export const pages: Record<string, Page> = {
     faq: [
       { q: 'Un élève peut-il quitter la classe ou le couper ?', a: 'Pas si l’école définit le PIN et installe l’extension par stratégie de navigateur. Sur un ordinateur où l’élève est administrateur, il peut la retirer.' },
       { q: 'Est-ce que ça bloque les téléphones en classe ?', a: 'Le mode examen fonctionne dans les navigateurs des ordinateurs de l’école. Pour les téléphones sur le Wi-Fi de l’école, utilisez les fichiers DNS du réseau.' },
-      { q: 'Combien cela coûtera-t-il ?', a: L('Le prix prévu est de 1 € par élève et par an, minimum 149 € par école. Voir les <a href="/fr/tarifs/">tarifs</a>.') },
+      { q: 'Combien cela coûtera-t-il ?', a: L('Le blocage est gratuit et le restera. Des extras payants pour les écoles, les familles et les bureaux arriveront plus tard et seront facultatifs. Voir les <a href="/fr/tarifs/">tarifs</a>.') },
     ],
     related: ['exam', 'trace', 'network'],
   },
@@ -144,7 +144,7 @@ export const pages: Record<string, Page> = {
     faq: [
       { q: 'Peut-il bloquer l’IA dans Word ou Outlook ?', a: L('L’extension fonctionne dans le navigateur. Sous Windows, le <a href="/fr/windows/">téléchargement Windows</a> peut aussi couper Copilot et Recall intégrés à Windows.') },
       { q: 'Voyez-vous ce que colle mon personnel ?', a: 'Non. La vérification se fait sur l’ordinateur. Le texte collé n’est jamais conservé ni envoyé.' },
-      { q: 'Combien ça coûte ?', a: L('La formule pour équipes est de 2,50 € par utilisateur et par mois. Pendant le lancement, c’est gratuit. Voir les <a href="/fr/tarifs/">tarifs</a>.') },
+      { q: 'Combien ça coûte ?', a: L('Le blocage est gratuit et le restera. Des extras payants pour les écoles, les familles et les bureaux arriveront plus tard et seront facultatifs. Voir les <a href="/fr/tarifs/">tarifs</a>.') },
     ],
     related: ['paste', 'policy', 'browser'],
   },
@@ -360,13 +360,13 @@ export const pages: Record<string, Page> = {
 
   pricing: {
     title: 'Tarifs Mindveto : Gratuit, Plus, École et Business',
-    desc: 'Le blocage est gratuit. Plus 14,99 € par an pour les familles, 1 € par élève pour les écoles, 2,50 € par utilisateur et par mois pour les bureaux.',
+    desc: 'Le blocage est gratuit et le restera. Des extras payants pour les écoles, les familles et les bureaux arriveront plus tard et seront facultatifs.',
     h1: 'Le blocage est gratuit. Les extras financent le travail.',
     lead: 'Aujourd’hui, toutes les fonctions sont gratuites pendant le lancement. Les formules payantes arriveront plus tard ; nous l’annoncerons d’abord ici.',
     blocks: [],
     faq: [
       { q: 'Quand dois-je payer ?', a: 'Pas maintenant. Quand les formules payantes démarrent, vous choisissez vous-même de passer à une formule payante. Rien n’est débité automatiquement et la formule gratuite reste.' },
-      { q: 'Les prix incluent-ils la TVA ?', a: 'Oui, les prix pour les particuliers incluent la TVA belge. Les écoles et entreprises reçoivent une facture.' },
+      { q: 'Combien coûteront les extras ?', a: 'Il n’y a pas encore de prix. Nous les publierons d’abord ici, avant que vous puissiez acheter quoi que ce soit.' },
     ],
     related: ['parents', 'schools', 'offices'],
   },

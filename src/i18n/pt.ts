@@ -114,7 +114,7 @@ export const pages: Record<string, Page> = {
     faq: [
       { q: 'Um aluno pode sair da turma ou desligar?', a: 'Não, se a escola define o PIN e instala a extensão por política do navegador. Num computador onde o aluno é administrador, ele pode removê-la.' },
       { q: 'Bloqueia celulares na sala de aula?', a: 'O modo prova funciona nos navegadores dos computadores da escola. Para celulares no Wi-Fi da escola, use os arquivos de DNS para a rede escolar.' },
-      { q: 'Quanto vai custar depois?', a: L('O plano é 1 € por aluno por ano, mínimo 149 € por escola. Veja os <a href="/pricing/">preços</a>.') },
+      { q: 'Quanto vai custar depois?', a: L('Bloquear é grátis e continua grátis. Os extras pagos para escolas, famílias e escritórios chegam mais tarde e são opcionais. Veja os <a href="/pricing/">preços</a>.') },
     ],
     related: ['exam', 'trace', 'network'],
   },
@@ -145,7 +145,7 @@ export const pages: Record<string, Page> = {
     faq: [
       { q: 'Pode bloquear a IA dentro do Word ou Outlook?', a: L('A extensão funciona no navegador. No Windows, o <a href="/windows/">download para Windows</a> também pode desligar o Copilot e o Recall integrados ao Windows.') },
       { q: 'Vocês veem o que minha equipe cola?', a: 'Não. A verificação acontece no computador. O texto colado nunca é guardado nem enviado.' },
-      { q: 'Quanto custa?', a: L('O plano para equipes é 2,50 € por usuário por mês. Durante o lançamento é grátis. Veja os <a href="/pricing/">preços</a>.') },
+      { q: 'Quanto custa?', a: L('Bloquear é grátis e continua grátis. Os extras pagos para escolas, famílias e escritórios chegam mais tarde e são opcionais. Veja os <a href="/pricing/">preços</a>.') },
     ],
     related: ['paste', 'policy', 'browser'],
   },
@@ -362,13 +362,13 @@ export const pages: Record<string, Page> = {
 
   pricing: {
     title: 'Preços do Mindveto: Grátis, Plus, Escola e Business',
-    desc: 'Bloquear é grátis. Plus 14,99 € por ano para famílias, 1 € por aluno para escolas, 2,50 € por usuário por mês para escritórios. Grátis durante o lançamento.',
+    desc: 'Bloquear é grátis e continua grátis. Os extras pagos para escolas, famílias e escritórios chegam mais tarde e são opcionais.',
     h1: 'Bloquear é grátis. Os extras pagam o trabalho.',
     lead: 'Hoje todas as funções são grátis enquanto lançamos. Os planos pagos chegam mais tarde; vamos avisar aqui primeiro.',
     blocks: [],
     faq: [
       { q: 'Quando eu tenho que pagar?', a: 'Agora não. Quando os planos pagos começarem, você decide se quer mudar. Nada é cobrado automaticamente e o plano grátis continua.' },
-      { q: 'Os preços incluem impostos?', a: 'Sim, os preços para consumidores incluem o IVA belga. Escolas e empresas recebem uma fatura.' },
+      { q: 'Quanto vão custar os extras?', a: 'Ainda não há preços. Vamos publicá-los primeiro aqui, antes de você poder comprar algo.' },
     ],
     related: ['parents', 'schools', 'offices'],
   },

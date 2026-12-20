@@ -113,7 +113,7 @@ export const pages: Record<string, Page> = {
     faq: [
       { q: 'Kan een leerling de klas verlaten of het uitzetten?', a: 'Niet als de school de pincode instelt en de extensie via browserbeleid installeert. Op een computer waar de leerling beheerder is, kan hij ze verwijderen.' },
       { q: 'Blokkeert het telefoons in de klas?', a: 'De examenmodus werkt in de browsers van schoolcomputers. Voor telefoons op de school-wifi gebruik je de DNS-bestanden voor het schoolnetwerk.' },
-      { q: 'Wat kost het later?', a: L('Het plan is €1 per leerling per jaar, minimum €149 per school. Zie <a href="/nl/prijzen/">prijzen</a>.') },
+      { q: 'Wat kost het later?', a: L('Blokkeren is gratis en blijft gratis. Betaalde extra’s voor scholen, gezinnen en kantoren komen later en zijn optioneel. Zie <a href="/nl/prijzen/">prijzen</a>.') },
     ],
     related: ['exam', 'trace', 'network'],
   },
@@ -144,7 +144,7 @@ export const pages: Record<string, Page> = {
     faq: [
       { q: 'Kan het AI in Word of Outlook blokkeren?', a: L('De extensie werkt in de browser. Op Windows kan de <a href="/nl/windows/">Windows-download</a> ook Copilot en Recall uitzetten die in Windows zitten.') },
       { q: 'Zien jullie wat mijn personeel plakt?', a: 'Nee. De controle gebeurt op de computer. Geplakte tekst wordt nooit bewaard of verstuurd.' },
-      { q: 'Wat kost het?', a: L('Het plan voor teams is €2,50 per gebruiker per maand. Tijdens de lancering is het gratis. Zie <a href="/nl/prijzen/">prijzen</a>.') },
+      { q: 'Wat kost het?', a: L('Blokkeren is gratis en blijft gratis. Betaalde extra’s voor scholen, gezinnen en kantoren komen later en zijn optioneel. Zie <a href="/nl/prijzen/">prijzen</a>.') },
     ],
     related: ['paste', 'policy', 'browser'],
   },
@@ -360,13 +360,13 @@ export const pages: Record<string, Page> = {
 
   pricing: {
     title: 'Mindveto prijzen: Gratis, Plus, School en Business',
-    desc: 'Blokkeren is gratis. Plus €14,99 per jaar voor gezinnen, €1 per leerling voor scholen, €2,50 per gebruiker per maand voor kantoren.',
+    desc: 'Blokkeren is gratis en blijft gratis. Betaalde extra’s voor scholen, gezinnen en kantoren komen later en zijn optioneel.',
     h1: 'Blokkeren is gratis. Extra’s betalen het werk.',
     lead: 'Vandaag is elke functie gratis terwijl we lanceren. Betaalde plannen komen later; dat melden we eerst hier.',
     blocks: [],
     faq: [
       { q: 'Wanneer moet ik betalen?', a: 'Nu niet. Als de betaalde plannen starten, kies je zelf of je overstapt. Er wordt niets automatisch aangerekend en het gratis plan blijft.' },
-      { q: 'Zijn de prijzen inclusief btw?', a: 'Ja, prijzen voor consumenten zijn inclusief Belgische btw. Scholen en bedrijven krijgen een factuur.' },
+      { q: 'Wat gaan de extra’s kosten?', a: 'Er zijn nog geen prijzen. We zetten ze eerst hier, voor je iets kunt kopen.' },
     ],
     related: ['parents', 'schools', 'offices'],
   },

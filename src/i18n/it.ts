@@ -114,7 +114,7 @@ export const pages: Record<string, Page> = {
     faq: [
       { q: 'Uno studente può uscire dalla classe o spegnerlo?', a: 'No, se la scuola imposta il PIN e installa l’estensione con i criteri del browser. Su un computer dove lo studente è amministratore, può rimuoverla.' },
       { q: 'Blocca i telefoni in classe?', a: 'La modalità esame funziona nei browser dei computer della scuola. Per i telefoni sul Wi-Fi della scuola, usa i file DNS per la rete scolastica.' },
-      { q: 'Quanto costerà dopo?', a: L('Il piano è 1 € per studente all’anno, minimo 149 € per scuola. Vedi i <a href="/pricing/">prezzi</a>.') },
+      { q: 'Quanto costerà dopo?', a: L('Bloccare è gratis e resta gratis. Gli extra a pagamento per scuole, famiglie e uffici arriveranno più avanti e saranno facoltativi. Vedi i <a href="/pricing/">prezzi</a>.') },
     ],
     related: ['exam', 'trace', 'network'],
   },
@@ -145,7 +145,7 @@ export const pages: Record<string, Page> = {
     faq: [
       { q: 'Può bloccare l’IA dentro Word o Outlook?', a: L('L’estensione funziona nel browser. Su Windows, il <a href="/windows/">download per Windows</a> può anche spegnere Copilot e Recall integrati in Windows.') },
       { q: 'Vedete cosa incolla il mio personale?', a: 'No. Il controllo avviene sul computer. Il testo incollato non viene mai salvato né inviato.' },
-      { q: 'Quanto costa?', a: L('Il piano per i team costa 2,50 € per utente al mese. Durante il lancio è gratis. Vedi i <a href="/pricing/">prezzi</a>.') },
+      { q: 'Quanto costa?', a: L('Bloccare è gratis e resta gratis. Gli extra a pagamento per scuole, famiglie e uffici arriveranno più avanti e saranno facoltativi. Vedi i <a href="/pricing/">prezzi</a>.') },
     ],
     related: ['paste', 'policy', 'browser'],
   },
@@ -362,13 +362,13 @@ export const pages: Record<string, Page> = {
 
   pricing: {
     title: 'Prezzi di Mindveto: Gratis, Plus, Scuola e Business',
-    desc: 'Bloccare è gratis. Plus 14,99 € all’anno per le famiglie, 1 € per studente per le scuole, 2,50 € per utente al mese per gli uffici. Gratis durante il lancio.',
+    desc: 'Bloccare è gratis e resta gratis. Gli extra a pagamento per scuole, famiglie e uffici arriveranno più avanti e saranno facoltativi.',
     h1: 'Bloccare è gratis. Gli extra pagano il lavoro.',
     lead: 'Oggi ogni funzione è gratis mentre lanciamo. I piani a pagamento arriveranno più avanti; lo annunceremo prima qui.',
     blocks: [],
     faq: [
       { q: 'Quando devo pagare?', a: 'Non ora. Quando partiranno i piani a pagamento, deciderai tu se passare. Nulla viene addebitato in automatico e il piano gratuito resta.' },
-      { q: 'I prezzi includono l’IVA?', a: 'Sì, i prezzi per i consumatori includono l’IVA belga. Scuole e aziende ricevono una fattura.' },
+      { q: 'Quanto costeranno gli extra?', a: 'Non ci sono ancora prezzi. Li pubblicheremo prima qui, prima che tu possa comprare qualcosa.' },
     ],
     related: ['parents', 'schools', 'offices'],
   },

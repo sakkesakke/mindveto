@@ -26,7 +26,7 @@ export const AS: Ask = {
           'Quita nombres y otros datos personales del texto antes de pegarlo.',
         ], note: 'Decide la conversación, no esta página.', human: true },
         { h: 'Privacidad', p: [
-          'El texto va solo al servidor propio de Mindveto ({region}) para crear las preguntas, y se borra justo después. No se guarda, no se registra y no se usa para entrenar ningún modelo. Ningún servicio de IA externo lo ve. Solo guardamos tu código, de forma ilegible, y cuántos textos usaste este mes.',
+          'El texto va solo al servidor propio de Mindveto ({region}) para crear las preguntas, y se borra justo después. No se guarda, no se registra y no se usa para entrenar ningún modelo. Ningún servicio de IA externo lo ve. Solo guardamos tu código (de forma ilegible), el plan, la fecha de creación, cuántos textos usaste este mes y una nota breve para saber de quién es el código.',
         ]},
       ],
       faq: [

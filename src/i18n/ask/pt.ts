@@ -26,7 +26,7 @@ export const AS: Ask = {
           'Retire nomes e outros dados pessoais do texto antes de o colar.',
         ], note: 'Decide a conversa, não esta página.', human: true },
         { h: 'Privacidade', p: [
-          'O texto vai apenas para o servidor próprio da Mindveto ({region}) para criar as perguntas, e é apagado logo a seguir. Não é guardado, não é registado e não é usado para treinar nenhum modelo. Nenhum serviço de IA externo o vê. Guardamos só o seu código, de forma ilegível, e quantos textos usou este mês.',
+          'O texto vai apenas para o servidor próprio da Mindveto ({region}) para criar as perguntas, e é apagado logo a seguir. Não é guardado, não é registado e não é usado para treinar nenhum modelo. Nenhum serviço de IA externo o vê. Guardamos só o seu código (de forma ilegível), o plano, a data de criação, quantos textos usou este mês e uma nota curta para sabermos de quem é o código.',
         ]},
       ],
       faq: [

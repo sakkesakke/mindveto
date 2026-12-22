@@ -26,7 +26,7 @@ export const AS: Ask = {
           'Togli nomi e altri dati personali dal testo prima di incollarlo.',
         ], note: 'Decide il colloquio, non questa pagina.', human: true },
         { h: 'Privacy', p: [
-          'Il testo va solo al server di Mindveto ({region}) per creare le domande, e viene cancellato subito dopo. Non viene conservato, né registrato, né usato per addestrare un modello. Nessun servizio di IA esterno lo vede. Conserviamo solo il tuo codice, reso illeggibile, e quanti testi hai usato questo mese.',
+          'Il testo va solo al server di Mindveto ({region}) per creare le domande, e viene cancellato subito dopo. Non viene conservato, né registrato, né usato per addestrare un modello. Nessun servizio di IA esterno lo vede. Conserviamo solo il tuo codice (reso illeggibile), il piano, la data di creazione, quanti testi hai usato questo mese e una breve nota per sapere a chi è destinato.',
         ]},
       ],
       faq: [

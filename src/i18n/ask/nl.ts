@@ -26,7 +26,7 @@ export const AS: Ask = {
           'Haal namen en andere persoonsgegevens uit de tekst voor je hem plakt.',
         ], note: 'Het gesprek beslist, niet deze pagina.', human: true },
         { h: 'Privacy', p: [
-          'De tekst gaat alleen naar de eigen server van Mindveto ({region}) om de vragen te maken, en wordt meteen daarna gewist. Hij wordt niet bewaard, niet gelogd en niet gebruikt om een model te trainen. Geen externe AI-dienst ziet hem. We houden alleen je code bij, onleesbaar gemaakt, en hoeveel teksten je deze maand gebruikte.',
+          'De tekst gaat alleen naar de eigen server van Mindveto ({region}) om de vragen te maken, en wordt meteen daarna gewist. Hij wordt niet bewaard, niet gelogd en niet gebruikt om een model te trainen. Geen externe AI-dienst ziet hem. We houden alleen je code bij (onleesbaar gemaakt), het plan, de aanmaakdatum, hoeveel teksten je deze maand gebruikte en een korte notitie zodat we weten voor wie de code is.',
         ]},
       ],
       faq: [

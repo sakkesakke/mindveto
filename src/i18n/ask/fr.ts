@@ -26,7 +26,7 @@ export const AS: Ask = {
           'Retirez les noms et autres données personnelles du texte avant de le coller.',
         ], note: 'C’est la discussion qui décide, pas cette page.', human: true },
         { h: 'Vie privée', p: [
-          'Le texte va uniquement au serveur de Mindveto ({region}) pour créer les questions, puis il est effacé aussitôt. Il n’est ni conservé, ni journalisé, ni utilisé pour entraîner un modèle. Aucun service d’IA externe ne le voit. Nous gardons seulement votre code, rendu illisible, et le nombre de textes utilisés ce mois-ci.',
+          'Le texte va uniquement au serveur de Mindveto ({region}) pour créer les questions, puis il est effacé aussitôt. Il n’est ni conservé, ni journalisé, ni utilisé pour entraîner un modèle. Aucun service d’IA externe ne le voit. Nous gardons seulement votre code (rendu illisible), la formule, la date de création, le nombre de textes utilisés ce mois-ci et une courte note indiquant à qui le code est destiné.',
         ]},
       ],
       faq: [

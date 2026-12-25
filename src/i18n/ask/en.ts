@@ -26,7 +26,7 @@ export const AS: Ask = {
           'Remove names and other personal data from the text before you paste it.',
         ], note: 'The conversation decides, not this page.', human: true },
         { h: 'Privacy', p: [
-          'The text goes only to Mindveto’s own server ({region}) to make the questions, and is deleted right after. It is not stored, not logged and not used to train any model. No outside AI service sees it. We keep only your code, as an unreadable hash, and how many texts you used this month.',
+          'The text goes only to Mindveto’s own server ({region}) to make the questions, and is deleted right after. It is not stored, not logged and not used to train any model. No outside AI service sees it. We keep only your code, as an unreadable hash, the plan, the creation date, how many texts you used this month and a short note so we know who the code is for.',
         ]},
       ],
       faq: [

@@ -26,7 +26,7 @@ export const AS: Ask = {
           'Entfernen Sie Namen und andere persönliche Daten aus dem Text, bevor Sie ihn einfügen.',
         ], note: 'Das Gespräch entscheidet, nicht diese Seite.', human: true },
         { h: 'Datenschutz', p: [
-          'Der Text geht nur an den eigenen Server von Mindveto ({region}), um die Fragen zu erstellen, und wird gleich danach gelöscht. Er wird nicht gespeichert, nicht protokolliert und nicht zum Training eines Modells verwendet. Kein externer KI-Dienst sieht ihn. Wir speichern nur Ihren Code, unlesbar gemacht, und wie viele Texte Sie diesen Monat genutzt haben.',
+          'Der Text geht nur an den eigenen Server von Mindveto ({region}), um die Fragen zu erstellen, und wird gleich danach gelöscht. Er wird nicht gespeichert, nicht protokolliert und nicht zum Training eines Modells verwendet. Kein externer KI-Dienst sieht ihn. Wir speichern nur Ihren Code (unlesbar gemacht), den Plan, das Erstellungsdatum, wie viele Texte Sie diesen Monat genutzt haben, und eine kurze Notiz, damit wir wissen, für wen der Code ist.',
         ]},
       ],
       faq: [

@@ -10,8 +10,8 @@ export const PLANS: Record<Lang, { plans: Plan[]; note: string }> = {
     plans: [
       { name: 'Free', price: '€0', per: 'always', who: 'Everyone', free: true, items: ['Blocks 150+ AI services', 'PIN lock and schedule', 'Your own block and allow lists', 'Browser, Android, Windows, Mac, Linux, network lists'], cta: 'Download free', to: 'download' },
       { name: 'Plus', price: '€14.99', per: 'per year, or €1.99 per month', who: 'Families and freelancers', items: ['Everything in Free', 'Paste guard with your own words', 'Approved AI', 'Tamper log and alerts on Android', 'School holidays in the schedule', '15 days free to try'], cta: 'Try Plus free', to: 'download', pick: true, sub: 'Coming later' },
-      { name: 'School', price: '€1', per: 'per pupil per year, minimum €149, excl. VAT', who: 'Schools', items: ['Exam button for every class', 'Roll-out help for IT', 'Data processing agreement', 'Invoice', 'Free pilot for one term'], cta: 'Ask for a pilot', mail: 'School pilot' },
-      { name: 'Business', price: '€2.50', per: 'per user per month, minimum 5, excl. VAT', who: 'Offices and companies', items: ['Paste guard for the whole team', 'Approved AI set centrally', 'Roll-out help and invoice', 'AI Act and GDPR report (coming)'], cta: 'Talk to us', mail: 'Mindveto for our office' },
+      { name: 'School', price: '€1', per: 'per pupil per year, minimum €149, excl. VAT', who: 'Schools', items: ['First 25 schools that start: free until 30 June 2027, while places last', 'Exam button for every class', 'Roll-out help for IT', 'Data processing agreement', 'Invoice', 'Free pilot for one term'], cta: 'Ask for a pilot', mail: 'School pilot' },
+      { name: 'Business', price: '€2.50', per: 'per user per month, minimum 5, excl. VAT', who: 'Offices and companies', items: ['Paste guard for the whole team', 'Approved AI (set per computer)', 'Roll-out help and invoice', 'AI Act and GDPR report (coming)'], cta: 'Talk to us', mail: 'Mindveto for our office' },
     ],
   },
   nl: {
@@ -19,8 +19,8 @@ export const PLANS: Record<Lang, { plans: Plan[]; note: string }> = {
     plans: [
       { name: 'Gratis', price: '€0', per: 'altijd', who: 'Iedereen', free: true, items: ['Blokkeert 150+ AI-diensten', 'Pincode en rooster', 'Eigen blokkeer- en toelaatlijsten', 'Browser, Android, Windows, Mac, Linux, netwerklijsten'], cta: 'Gratis downloaden', to: 'download' },
       { name: 'Plus', price: '€14,99', per: 'per jaar, of €1,99 per maand', who: 'Gezinnen en zelfstandigen', items: ['Alles uit Gratis', 'Plakbewaker met je eigen woorden', 'Goedgekeurde AI', 'Sabotagelog en meldingen op Android', 'Schoolvakanties in het rooster', '15 dagen gratis proberen'], cta: 'Probeer Plus gratis', to: 'download', pick: true, sub: 'Komt later' },
-      { name: 'School', price: '€1', per: 'per leerling per jaar, minimum €149, excl. btw', who: 'Scholen', items: ['Examenknop voor elke klas', 'Hulp bij de uitrol voor IT', 'Verwerkersovereenkomst', 'Factuur', 'Gratis proef van één trimester'], cta: 'Vraag een proef aan', mail: 'Proef voor onze school' },
-      { name: 'Business', price: '€2,50', per: 'per gebruiker per maand, minimum 5, excl. btw', who: 'Kantoren en bedrijven', items: ['Plakbewaker voor het hele team', 'Goedgekeurde AI centraal ingesteld', 'Hulp bij de uitrol en factuur', 'Rapport AI-wet en AVG (komt)'], cta: 'Neem contact op', mail: 'Mindveto voor ons kantoor' },
+      { name: 'School', price: '€1', per: 'per leerling per jaar, minimum €149, excl. btw', who: 'Scholen', items: ['Eerste 25 scholen die starten: gratis tot 30 juni 2027, zolang er plaatsen zijn', 'Examenknop voor elke klas', 'Hulp bij de uitrol voor IT', 'Verwerkersovereenkomst', 'Factuur', 'Gratis proef van één trimester'], cta: 'Vraag een proef aan', mail: 'Proef voor onze school' },
+      { name: 'Business', price: '€2,50', per: 'per gebruiker per maand, minimum 5, excl. btw', who: 'Kantoren en bedrijven', items: ['Plakbewaker voor het hele team', 'Goedgekeurde AI (per computer ingesteld)', 'Hulp bij de uitrol en factuur', 'Rapport AI-wet en AVG (komt)'], cta: 'Neem contact op', mail: 'Mindveto voor ons kantoor' },
     ],
   },
   fr: {
@@ -28,8 +28,8 @@ export const PLANS: Record<Lang, { plans: Plan[]; note: string }> = {
     plans: [
       { name: 'Gratuit', price: '0 €', per: 'toujours', who: 'Tout le monde', free: true, items: ['Bloque 150+ services d’IA', 'PIN et horaire', 'Vos listes de blocage et d’autorisation', 'Navigateur, Android, Windows, Mac, Linux, listes réseau'], cta: 'Télécharger gratuitement', to: 'download' },
       { name: 'Plus', price: '14,99 €', per: 'par an, ou 1,99 € par mois', who: 'Familles et indépendants', items: ['Tout le Gratuit', 'Garde-collage avec vos propres mots', 'IA approuvée', 'Journal et alertes anti-sabotage sur Android', 'Vacances scolaires dans l’horaire', '15 jours d’essai gratuit'], cta: 'Essayer Plus gratuitement', to: 'download', pick: true, sub: 'Arrive plus tard' },
-      { name: 'École', price: '1 €', per: 'par élève et par an, minimum 149 €, HTVA', who: 'Écoles', items: ['Bouton examen pour chaque classe', 'Aide au déploiement pour l’IT', 'Accord de traitement des données', 'Facture', 'Pilote gratuit d’un trimestre'], cta: 'Demander un pilote', mail: 'Pilote pour notre école' },
-      { name: 'Business', price: '2,50 €', per: 'par utilisateur et par mois, minimum 5, HTVA', who: 'Bureaux et entreprises', items: ['Garde-collage pour toute l’équipe', 'IA approuvée réglée de façon centrale', 'Aide au déploiement et facture', 'Rapport AI Act et RGPD (bientôt)'], cta: 'Nous contacter', mail: 'Mindveto pour notre bureau' },
+      { name: 'École', price: '1 €', per: 'par élève et par an, minimum 149 €, HTVA', who: 'Écoles', items: ['25 premières écoles qui démarrent : gratuit jusqu’au 30 juin 2027, dans la limite des places', 'Bouton examen pour chaque classe', 'Aide au déploiement pour l’IT', 'Accord de traitement des données', 'Facture', 'Pilote gratuit d’un trimestre'], cta: 'Demander un pilote', mail: 'Pilote pour notre école' },
+      { name: 'Business', price: '2,50 €', per: 'par utilisateur et par mois, minimum 5, HTVA', who: 'Bureaux et entreprises', items: ['Garde-collage pour toute l’équipe', 'IA approuvée (réglée par ordinateur)', 'Aide au déploiement et facture', 'Rapport AI Act et RGPD (bientôt)'], cta: 'Nous contacter', mail: 'Mindveto pour notre bureau' },
     ],
   },
   es: {
@@ -37,8 +37,8 @@ export const PLANS: Record<Lang, { plans: Plan[]; note: string }> = {
     plans: [
       { name: 'Gratis', price: '0 €', per: 'siempre', who: 'Todo el mundo', free: true, items: ['Bloquea más de 150 servicios de IA', 'PIN y horario', 'Tus propias listas de bloqueo y permiso', 'Navegador, Android, Windows, Mac, Linux, listas de red'], cta: 'Descargar gratis', to: 'download' },
       { name: 'Plus', price: '14,99 €', per: 'al año, o 1,99 € al mes', who: 'Familias y autónomos', items: ['Todo lo de Gratis', 'Guardia de pegado con tus propias palabras', 'IA aprobada', 'Registro de manipulación y alertas en Android', 'Vacaciones escolares en el horario', '15 días de prueba gratis'], cta: 'Prueba Plus gratis', to: 'download', pick: true, sub: 'Llegará más adelante' },
-      { name: 'Escuela', price: '1 €', per: 'por alumno al año, mínimo 149 €, IVA no incluido', who: 'Escuelas', items: ['Botón de examen para cada clase', 'Ayuda con la instalación para IT', 'Acuerdo de tratamiento de datos', 'Factura', 'Piloto gratis durante un trimestre'], cta: 'Pide un piloto', mail: 'Piloto para nuestra escuela' },
-      { name: 'Business', price: '2,50 €', per: 'por usuario al mes, mínimo 5, IVA no incluido', who: 'Oficinas y empresas', items: ['Guardia de pegado para todo el equipo', 'IA aprobada fijada de forma central', 'Ayuda con la instalación y factura', 'Informe AI Act y RGPD (próximamente)'], cta: 'Habla con nosotros', mail: 'Mindveto para nuestra oficina' },
+      { name: 'Escuela', price: '1 €', per: 'por alumno al año, mínimo 149 €, IVA no incluido', who: 'Escuelas', items: ['Primeras 25 escuelas que empiecen: gratis hasta el 30 de junio de 2027, mientras queden plazas', 'Botón de examen para cada clase', 'Ayuda con la instalación para IT', 'Acuerdo de tratamiento de datos', 'Factura', 'Piloto gratis durante un trimestre'], cta: 'Pide un piloto', mail: 'Piloto para nuestra escuela' },
+      { name: 'Business', price: '2,50 €', per: 'por usuario al mes, mínimo 5, IVA no incluido', who: 'Oficinas y empresas', items: ['Guardia de pegado para todo el equipo', 'IA aprobada (se ajusta en cada ordenador)', 'Ayuda con la instalación y factura', 'Informe AI Act y RGPD (próximamente)'], cta: 'Habla con nosotros', mail: 'Mindveto para nuestra oficina' },
     ],
   },
   de: {
@@ -46,8 +46,8 @@ export const PLANS: Record<Lang, { plans: Plan[]; note: string }> = {
     plans: [
       { name: 'Kostenlos', price: '0 €', per: 'immer', who: 'Alle', free: true, items: ['Blockiert über 150 KI-Dienste', 'PIN und Zeitplan', 'Eigene Sperr- und Erlaubt-Listen', 'Browser, Android, Windows, Mac, Linux, Netzwerklisten'], cta: 'Kostenlos herunterladen', to: 'download' },
       { name: 'Plus', price: '14,99 €', per: 'pro Jahr, oder 1,99 € pro Monat', who: 'Familien und Selbstständige', items: ['Alles aus Kostenlos', 'Einfüge-Schutz mit eigenen Wörtern', 'Freigegebene KI', 'Manipulationsprotokoll und Warnungen auf Android', 'Schulferien im Zeitplan', '15 Tage kostenlos testen'], cta: 'Plus kostenlos testen', to: 'download', pick: true, sub: 'Kommt später' },
-      { name: 'Schule', price: '1 €', per: 'pro Schüler und Jahr, mindestens 149 €, zzgl. MwSt.', who: 'Schulen', items: ['Prüfungsknopf für jede Klasse', 'Hilfe beim Ausrollen für die IT', 'Auftragsverarbeitungsvertrag', 'Rechnung', 'Kostenloser Pilot für ein Halbjahr'], cta: 'Pilot anfragen', mail: 'Pilot für unsere Schule' },
-      { name: 'Business', price: '2,50 €', per: 'pro Nutzer und Monat, mindestens 5, zzgl. MwSt.', who: 'Büros und Unternehmen', items: ['Einfüge-Schutz für das ganze Team', 'Freigegebene KI zentral festgelegt', 'Hilfe beim Ausrollen und Rechnung', 'Bericht zu AI Act und DSGVO (bald)'], cta: 'Sprechen Sie uns an', mail: 'Mindveto für unser Büro' },
+      { name: 'Schule', price: '1 €', per: 'pro Schüler und Jahr, mindestens 149 €, zzgl. MwSt.', who: 'Schulen', items: ['Die ersten 25 Schulen, die starten: kostenlos bis 30. Juni 2027, solange Plätze frei sind', 'Prüfungsknopf für jede Klasse', 'Hilfe beim Ausrollen für die IT', 'Auftragsverarbeitungsvertrag', 'Rechnung', 'Kostenloser Pilot für ein Halbjahr'], cta: 'Pilot anfragen', mail: 'Pilot für unsere Schule' },
+      { name: 'Business', price: '2,50 €', per: 'pro Nutzer und Monat, mindestens 5, zzgl. MwSt.', who: 'Büros und Unternehmen', items: ['Einfüge-Schutz für das ganze Team', 'Freigegebene KI (pro Computer eingestellt)', 'Hilfe beim Ausrollen und Rechnung', 'Bericht zu AI Act und DSGVO (bald)'], cta: 'Sprechen Sie uns an', mail: 'Mindveto für unser Büro' },
     ],
   },
   pt: {
@@ -55,8 +55,8 @@ export const PLANS: Record<Lang, { plans: Plan[]; note: string }> = {
     plans: [
       { name: 'Grátis', price: '0 €', per: 'sempre', who: 'Todos', free: true, items: ['Bloqueia mais de 150 serviços de IA', 'PIN e horário', 'Suas próprias listas de bloqueio e permissão', 'Navegador, Android, Windows, Mac, Linux, listas de rede'], cta: 'Baixar grátis', to: 'download' },
       { name: 'Plus', price: '14,99 €', per: 'por ano, ou 1,99 € por mês', who: 'Famílias e autônomos', items: ['Tudo do Grátis', 'Guarda de colagem com suas próprias palavras', 'IA aprovada', 'Registro de violação e alertas no Android', 'Férias escolares no horário', '15 dias de teste grátis'], cta: 'Teste o Plus grátis', to: 'download', pick: true, sub: 'Chega mais tarde' },
-      { name: 'Escola', price: '1 €', per: 'por aluno por ano, mínimo 149 €, sem IVA', who: 'Escolas', items: ['Botão de prova para cada turma', 'Ajuda na instalação para a TI', 'Acordo de tratamento de dados', 'Fatura', 'Piloto grátis por um trimestre'], cta: 'Peça um piloto', mail: 'Piloto para a nossa escola' },
-      { name: 'Business', price: '2,50 €', per: 'por usuário por mês, mínimo 5, sem IVA', who: 'Escritórios e empresas', items: ['Guarda de colagem para toda a equipe', 'IA aprovada definida centralmente', 'Ajuda na instalação e fatura', 'Relatório AI Act e RGPD/LGPD (em breve)'], cta: 'Fale conosco', mail: 'Mindveto para o nosso escritório' },
+      { name: 'Escola', price: '1 €', per: 'por aluno por ano, mínimo 149 €, sem IVA', who: 'Escolas', items: ['Primeiras 25 escolas que começarem: grátis até 30 de junho de 2027, enquanto houver vagas', 'Botão de prova para cada turma', 'Ajuda na instalação para a TI', 'Acordo de tratamento de dados', 'Fatura', 'Piloto grátis por um trimestre'], cta: 'Peça um piloto', mail: 'Piloto para a nossa escola' },
+      { name: 'Business', price: '2,50 €', per: 'por usuário por mês, mínimo 5, sem IVA', who: 'Escritórios e empresas', items: ['Guarda de colagem para toda a equipe', 'IA aprovada (definida em cada computador)', 'Ajuda na instalação e fatura', 'Relatório AI Act e RGPD/LGPD (em breve)'], cta: 'Fale conosco', mail: 'Mindveto para o nosso escritório' },
     ],
   },
   it: {
@@ -64,8 +64,8 @@ export const PLANS: Record<Lang, { plans: Plan[]; note: string }> = {
     plans: [
       { name: 'Gratis', price: '0 €', per: 'sempre', who: 'Tutti', free: true, items: ['Blocca oltre 150 servizi di IA', 'PIN e orario', 'Le tue liste di blocco e di permesso', 'Browser, Android, Windows, Mac, Linux, liste di rete'], cta: 'Scarica gratis', to: 'download' },
       { name: 'Plus', price: '14,99 €', per: 'all’anno, o 1,99 € al mese', who: 'Famiglie e liberi professionisti', items: ['Tutto di Gratis', 'Guardia incolla con le tue parole', 'IA approvata', 'Registro manomissioni e avvisi su Android', 'Vacanze scolastiche nell’orario', '15 giorni di prova gratis'], cta: 'Prova Plus gratis', to: 'download', pick: true, sub: 'Arriverà più avanti' },
-      { name: 'Scuola', price: '1 €', per: 'per studente all’anno, minimo 149 €, IVA esclusa', who: 'Scuole', items: ['Pulsante esame per ogni classe', 'Aiuto all’installazione per l’IT', 'Accordo sul trattamento dei dati', 'Fattura', 'Pilota gratuito per un quadrimestre'], cta: 'Chiedi un pilota', mail: 'Pilota per la nostra scuola' },
-      { name: 'Business', price: '2,50 €', per: 'per utente al mese, minimo 5, IVA esclusa', who: 'Uffici e aziende', items: ['Guardia incolla per tutto il team', 'IA approvata impostata centralmente', 'Aiuto all’installazione e fattura', 'Report AI Act e GDPR (in arrivo)'], cta: 'Parla con noi', mail: 'Mindveto per il nostro ufficio' },
+      { name: 'Scuola', price: '1 €', per: 'per studente all’anno, minimo 149 €, IVA esclusa', who: 'Scuole', items: ['Prime 25 scuole che iniziano: gratis fino al 30 giugno 2027, finché ci sono posti', 'Pulsante esame per ogni classe', 'Aiuto all’installazione per l’IT', 'Accordo sul trattamento dei dati', 'Fattura', 'Pilota gratuito per un quadrimestre'], cta: 'Chiedi un pilota', mail: 'Pilota per la nostra scuola' },
+      { name: 'Business', price: '2,50 €', per: 'per utente al mese, minimo 5, IVA esclusa', who: 'Uffici e aziende', items: ['Guardia incolla per tutto il team', 'IA approvata (impostata su ogni computer)', 'Aiuto all’installazione e fattura', 'Report AI Act e GDPR (in arrivo)'], cta: 'Parla con noi', mail: 'Mindveto per il nostro ufficio' },
     ],
   },
   ar: {
@@ -73,8 +73,8 @@ export const PLANS: Record<Lang, { plans: Plan[]; note: string }> = {
     plans: [
       { name: 'مجاني', price: '0 €', per: 'دائمًا', who: 'للجميع', free: true, items: ['يحظر أكثر من 150 خدمة ذكاء اصطناعي', 'رمز PIN وجدول زمني', 'قوائم الحظر والسماح الخاصة بك', 'المتصفح وأندرويد وويندوز وماك ولينكس وقوائم الشبكة'], cta: 'نزّل مجانًا', to: 'download' },
       { name: 'Plus', price: '14.99 €', per: 'سنويًا، أو 1.99 € شهريًا', who: 'العائلات والمستقلون', items: ['كل ما في المجاني', 'حارس اللصق بكلماتك الخاصة', 'ذكاء اصطناعي معتمد', 'سجل العبث وتنبيهات على أندرويد', 'العطل المدرسية في الجدول', 'تجربة مجانية لمدة 15 يومًا'], cta: 'جرّب Plus مجانًا', to: 'download', pick: true, sub: 'يأتي لاحقًا' },
-      { name: 'المدرسة', price: '1 €', per: 'لكل طالب سنويًا، بحد أدنى 149 €، دون ضريبة', who: 'المدارس', items: ['زر امتحان لكل فصل', 'مساعدة فريق تقنية المعلومات في التثبيت', 'اتفاقية معالجة البيانات', 'فاتورة', 'تجربة مجانية لفصل دراسي'], cta: 'اطلب تجربة', mail: 'تجربة لمدرستنا' },
-      { name: 'Business', price: '2.50 €', per: 'لكل مستخدم شهريًا، بحد أدنى 5، دون ضريبة', who: 'المكاتب والشركات', items: ['حارس اللصق للفريق كله', 'ذكاء اصطناعي معتمد يُضبط مركزيًا', 'مساعدة في التثبيت وفاتورة', 'تقرير قانون الذكاء الاصطناعي واللائحة العامة لحماية البيانات (قريبًا)'], cta: 'تواصل معنا', mail: 'Mindveto لمكتبنا' },
+      { name: 'المدرسة', price: '1 €', per: 'لكل طالب سنويًا، بحد أدنى 149 €، دون ضريبة', who: 'المدارس', items: ['أول 25 مدرسة تبدأ: مجانًا حتى 30 يونيو 2027، ما دامت الأماكن متاحة', 'زر امتحان لكل فصل', 'مساعدة فريق تقنية المعلومات في التثبيت', 'اتفاقية معالجة البيانات', 'فاتورة', 'تجربة مجانية لفصل دراسي'], cta: 'اطلب تجربة', mail: 'تجربة لمدرستنا' },
+      { name: 'Business', price: '2.50 €', per: 'لكل مستخدم شهريًا، بحد أدنى 5، دون ضريبة', who: 'المكاتب والشركات', items: ['حارس اللصق للفريق كله', 'ذكاء اصطناعي معتمد (يُضبط على كل حاسوب)', 'مساعدة في التثبيت وفاتورة', 'تقرير قانون الذكاء الاصطناعي واللائحة العامة لحماية البيانات (قريبًا)'], cta: 'تواصل معنا', mail: 'Mindveto لمكتبنا' },
     ],
   },
 };
@@ -214,7 +214,7 @@ export const STREAM_LABEL: Record<Lang, string> = { en: 'On the list', nl: 'Op d
 
 // Paste guard mock shown on the offices and paste guard pages (static picture of the real dialog).
 export const PASTE_MOCK: Partial<Record<Lang, { h: string; p: string; found: string[]; a: string; b: string; c: string }>> = {
-  en: { h: 'Private data in your paste', p: 'You are pasting into an AI chat. We found:', found: ['Bank account number (IBAN)', 'National ID number', 'Your word: “Dossier Peeters”'], a: 'Don’t paste', b: 'Paste without private parts', c: 'Paste anyway' },
+  en: { h: 'Private data in your paste', p: 'You are pasting into an AI chat. We found:', found: ['Bank account number (IBAN)', 'Belgian national number', 'Your word: “Dossier Peeters”'], a: 'Don’t paste', b: 'Paste without private parts', c: 'Paste anyway' },
   nl: { h: 'Privégegevens in je plakwerk', p: 'Je plakt in een AI-chat. We vonden:', found: ['Rekeningnummer (IBAN)', 'Rijksregisternummer', 'Jouw woord: “Dossier Peeters”'], a: 'Niet plakken', b: 'Plakken zonder privédelen', c: 'Toch plakken' },
   fr: { h: 'Données privées dans votre collage', p: 'Vous collez dans un chat IA. Nous avons trouvé :', found: ['Numéro de compte (IBAN)', 'Numéro de registre national', 'Votre mot : « Dossier Peeters »'], a: 'Ne pas coller', b: 'Coller sans les parties privées', c: 'Coller quand même' },
 };

@@ -1,0 +1,133 @@
+import { a, ART, EXT_ID, SITES, STORE, U, type Seo } from './shared';
+
+export const SEO: Seo = {
+  nav: { killswitch: 'AI kill switch', compare: 'AI-blokkers vergeleken', chromebooks: 'AI blokkeren op Chromebooks' },
+  pages: {
+    killswitch: {
+      title: 'AI kill switch: wat het is en hoe je er een krijgt',
+      desc: 'Een “AI kill switch” kan een Amerikaanse wet zijn, een noodstop voor AI-agents, of een schakelaar die AI op je eigen toestel uitzet. Dit heb je nodig.',
+      h1: 'AI kill switch: drie betekenissen, en die ene die je nu kunt gebruiken.',
+      lead: 'Een AI kill switch is een manier om AI te stoppen. Mensen bedoelen er een wetsvoorstel mee, een noodstop voor AI-agents, of een schakelaar die AI op je eigen computer blokkeert. Mindveto is die derde soort: één schakelaar en een pincode blokkeren meer dan 100 AI-sites in je browser. Een AI-model uitschakelen kan het niet.',
+      actions: [{ label: 'Gratis toevoegen aan Chrome', url: STORE, solid: true }, { label: 'Zo werkt de extensie', to: 'browser' }],
+      blocks: [
+        { h: 'Welke AI kill switch zoek je?', facts: [
+          ['De wet volgen', 'De AI Kill Switch Act in de Verenigde Staten, hieronder uitgelegd.'],
+          ['Een AI-agent op het werk stoppen', 'Een controle in de systemen van je eigen bedrijf. Dat doet Mindveto niet.'],
+          ['AI-functies in de browser uitzetten', 'De instellingen van de browser zelf. Firefox heeft er één schakelaar voor.'],
+          ['AI-sites blokkeren voor jezelf, een kind of een klas', 'Een blokker, zoals de <a href="/browser-extension/">Mindveto-extensie</a>.'],
+        ] },
+        { h: 'Een schakelaar die AI-sites blokkeert', p: ['De <a href="/browser-extension/">Mindveto-extensie</a> werkt in Chrome, Edge, Brave en Opera. Blokkeren, de pincode en het rooster zijn gratis, zonder account.'], steps: [
+          `Voeg ${a(STORE, 'Mindveto toe vanuit de Chrome Web Store')}.`,
+          'Zet de schakelaar aan. ChatGPT, Gemini, Copilot, Claude en andere AI-sites tonen nu een blokkeerpagina.',
+          'Stel een pincode in, zodat iemand anders hem niet zomaar uitzet.',
+          'Privévensters: zet op de pagina “Details” van de extensie “Toestaan in incognitomodus” aan.',
+          'Controleer het met <a href="/is-it-working/">Werkt Mindveto?</a>',
+        ] },
+        { h: 'AI uitzetten in Firefox, Chrome, Edge en Opera', list: [
+          `Firefox: open Instellingen, dan “AI Controls”, en zet “Block AI enhancements” aan (${a(U.firefox, 'stappen van Firefox zelf, in het Engels')}). In een Nederlandse Firefox kunnen de namen anders zijn. Dit gaat over AI-functies in Firefox, niet over sites zoals chatgpt.com.`,
+          'Chrome, Edge en Opera: elke browser heeft eigen instellingen. Zie <a href="/remove-ai-button/">de AI-knop verwijderen</a>.',
+        ], note: 'Een browserinstelling verbergt wat in de browser zit. Iedereen kan nog altijd het adres van een AI-site intypen.' },
+        { h: 'De AI Kill Switch Act (Verenigde Staten)', p: [
+          `De ${a(U.bill, 'AI Kill Switch Act, H.R. 9917')}, is op 23 juli 2026 ingediend in het Amerikaanse Huis van Afgevaardigden door Lieu en Moran. Bepaalde bedrijven zouden technisch in staat moeten blijven om hun AI uit te schakelen. Wij lazen de tekst zoals die is ingediend; de laatste stand staat op congress.gov.`,
+          `Niet iedereen is het ermee eens: de denktank ITIF schrijft dat ${a(U.itif, 'kill switches het probleem van ontspoorde AI niet oplossen')}. Mindveto heeft niets met dit wetsvoorstel te maken.`,
+        ] },
+        { h: 'Een kill switch voor AI-agents op het werk', p: ['Gebruikt je bedrijf AI-agents, dan betekent een kill switch meestal: afsluiten waar de agent bij kan, zoals sleutels, gegevens en programma’s. Dat hoort in je eigen systemen. Mindveto doet iets anders: het beperkt welke AI-sites medewerkers openen, en de <a href="/paste-guard/">plakbewaker</a> waarschuwt voordat een rekening- of kaartnummer in een AI-chat belandt. Zie <a href="/offices/">Mindveto voor kantoren</a>.'] },
+        { h: 'Wat onze schakelaar niet kan', list: [
+          'Hij werkt alleen waar je hem installeert. De telefoon van een vriend blijft open.',
+          'Wie de computer beheert, kan de extensie verwijderen. Geef kinderen een gewoon account, geen beheerdersaccount.',
+          'Andere browsers en programma’s vallen er niet onder. Zie daarvoor <a href="/windows/">Windows</a>, <a href="/mac-linux/">Mac en Linux</a> of <a href="/network/">een heel netwerk</a>.',
+          'Hij haalt de AI-overzichten niet uit de resultaten van Google.',
+          'Er komen steeds nieuwe AI-tools bij. Eentje kan erdoor glippen tot hij op de lijst staat.',
+        ] },
+      ],
+      faq: [
+        { q: 'Wat is een AI kill switch?', a: 'Een manier om AI te stoppen. Het hangt af van wie het zegt: een wettelijke plicht voor makers, een noodstop voor AI-agents, of een schakelaar die AI op een toestel uitzet.' },
+        { q: 'Bestaat er een kill switch voor ChatGPT?', a: 'Wij kennen er geen die ChatGPT voor iedereen uitzet. Op je eigen toestellen kun je het wel blokkeren: zie <a href="/block-chatgpt/">ChatGPT blokkeren</a>.' },
+        { q: 'Heeft Chrome een AI kill switch?', a: 'Wij vonden in Chrome geen enkele schakelaar zoals die van Firefox. Je kunt wel <a href="/remove-ai-button/">Gemini en de AI-modus verbergen</a> in de instellingen, en AI-sites blokkeren met een extensie.' },
+        { q: 'Kan ik AI weer aanzetten?', a: 'Ja. Zet de schakelaar uit en geef je pincode in.' },
+      ],
+      ...ART.killswitch,
+    },
+    compare: {
+      title: 'AI-blokkers vergeleken: welke past bij jou? (2026)',
+      desc: 'Een eerlijke vergelijking van manieren om AI te blokkeren: browser, Mindveto, andere extensies, Google Admin en ouderlijk toezicht, met hun grenzen.',
+      h1: 'AI-blokkers vergeleken: welke past bij jou?',
+      lead: 'Wij maken Mindveto, dus we zijn niet neutraal. Daarom staat hier ook wanneer iets anders beter bij je past. We lazen op 25 december 2026 de pagina’s van de andere makers en linken ernaar. We hebben hun producten niet getest, en dingen veranderen, dus kijk ook zelf bij de bron.',
+      blocks: [
+        { h: 'In één oogopslag', facts: [
+          ['Firefox AI Controls', 'Je gebruikt Firefox en wilt de ingebouwde AI-functies uit. Het gaat niet over AI-sites.'],
+          ['Adressen blokkeren in Google Admin', 'Je beheert Chromebooks of Chrome en een korte lijst volstaat. Je houdt de lijst zelf bij.'],
+          ['Mindveto', 'Je wilt één schakelaar met pincode, rooster en examenknop in Chrome, Edge, Brave of Opera. Geen Firefox, geen iPhone-app, geen centraal dashboard.'],
+          ['Nullgen', 'Je gebruikt Firefox of Safari, of wilt één dashboard voor alle toestellen. Het dashboard zit in de betaalde formules.'],
+          ['No AI', 'Je wilt chatbots blokkeren voor je eigen concentratie, ook met een timer. Chrome-extensie.'],
+          ['AI Block', 'Een school wil een blokkade zonder schakelaar voor leerlingen, ingesteld in Google Admin.'],
+          ['Qustodio', 'Een ouder wil AI blokkeren als deel van breder ouderlijk toezicht.'],
+          ['Ouderlijk toezicht van ChatGPT', 'Je tiener mag ChatGPT gebruiken, maar binnen grenzen. Alleen voor ChatGPT, met gekoppelde accounts.'],
+        ] },
+        { h: 'Wanneer iets anders beter past dan Mindveto', list: [
+          `Je gebruikt Firefox: daar werkt Mindveto vandaag niet. Gebruik ${a(U.firefox, 'AI Controls')} van Firefox voor de ingebouwde functies. Voor AI-invoervelden op websites noemt Nullgen een ${a(U.nullgen, 'gratis extensie')} voor Chrome, Edge, Firefox en Safari.`,
+          `Je beheert Chromebooks en wilt maar enkele sites blokkeren: in Google Admin kun je ${a(U.url, 'tot 1.000 webadressen blokkeren')}, zonder extra software.`,
+          `Je wilt één dashboard voor alle toestellen: Mindveto heeft nog geen centrale instellingen. Nullgen biedt dat in zijn ${a(U.nullgen, 'betaalde formules')}.`,
+          `Leerlingen mogen helemaal geen schakelaar zien: ${a(U.aiblock, 'AI Block')} zegt dat het geen venster en geen schakelaar heeft, en ook de AI-overzichten van Google verbergt. Dat laatste doet Mindveto niet.`,
+          `Je wilt een timer voor je eigen concentratie: ${a(U.noai, 'No AI')} zegt dat het chatbots meteen, met een timer of volgens een rooster blokkeert.`,
+          `Je wilt volledig ouderlijk toezicht: ${a(U.qustodio, 'Qustodio')} zegt dat het AI-apps en AI-sites als één categorie kan blokkeren.`,
+          `Je wilt ChatGPT beperken, niet blokkeren: OpenAI heeft ${a(U.openai, 'ouderlijk toezicht')} met tijdschema’s voor een gekoppeld tieneraccount.`,
+        ] },
+        { h: 'Wanneer Mindveto past', list: [
+          'Je wilt meer dan 100 AI-sites blokkeren met één schakelaar.',
+          'Je wilt een pincode en een rooster zonder een account te maken.',
+          'Een leraar wil <a href="/exam-button/">AI uitzetten tijdens een toets</a> met een klascode.',
+          'Je wilt een waarschuwing voordat privégegevens <a href="/paste-guard/">in een AI-chat geplakt</a> worden.',
+          'Je wilt ook <a href="/network/">gratis blokkeerlijsten voor je netwerk</a>.',
+        ], actions: [{ label: 'Mindveto gratis toevoegen aan Chrome', url: STORE, solid: true }, { label: 'Bekijk de prijzen', to: 'pricing' }] },
+        { h: 'Geen enkele blokker is volledig', p: ['Een browserextensie blijft binnen die browser. Een tweede telefoon, een ander netwerk of een beheerdersaccount omzeilt hem. Combineer bij een toets een blokkade op het toestel met een blokkade op het netwerk, en houd de klas in het oog. We tonen <a href="/bypass-tricks/">de bekende trucs</a> open en eerlijk.'] },
+      ],
+      faq: [
+        { q: 'Bestaat er een gratis AI-blokker?', a: 'Ja. Blokkeren met Mindveto is gratis, en AI Controls zit gewoon in Firefox. Andere tools hebben ook gratis delen; zie hun pagina’s.' },
+        { q: 'Welke AI-blokker werkt op een iPhone?', a: `Mindveto heeft geen iPhone-app. Nullgen noemt er een in zijn betaalde formules, en met ${a(U.apple, 'Schermtijd')} van Apple kun je websites blokkeren op de iPhone van een kind.` },
+        { q: 'Kan een kind een AI-blokker verwijderen?', a: 'Is het kind beheerder van het toestel, dan vaak wel. Gebruik een gewoon kinderaccount. Op beheerde schooltoestellen kan IT de extensie verplicht installeren.' },
+      ],
+      ...ART.compare,
+    },
+    chromebooks: {
+      title: 'ChatGPT en AI blokkeren op school-Chromebooks',
+      desc: 'ChatGPT en andere AI blokkeren op Chromebooks van school: de stappen in Google Admin, een gratis extensie met examenknop en de eerlijke grenzen.',
+      h1: 'ChatGPT en andere AI blokkeren op Chromebooks van school.',
+      lead: 'Blokkeer chatgpt.com en andere AI-adressen in de Google Admin-console, onder URL-blokkering. Wil je meer AI-sites afdekken en leraren een examenknop geven, installeer dan ook de gratis Mindveto-extensie verplicht. Zet daarna de incognitomodus uit en test met één leerlingaccount.',
+      actions: [{ label: 'Mindveto in de Chrome Web Store', url: STORE, solid: true }, { label: 'Mindveto voor scholen', to: 'schools' }],
+      blocks: [
+        { h: 'Stap 1: blokkeer de grootste AI-sites', steps: [
+          'Open in de Google Admin-console de Chrome-instellingen voor gebruikers en browsers.',
+          'Kies de organisatie-eenheid van je leerlingen.',
+          'Ga naar “Content” en klik op “URL-blokkering” (“URL Blocking”).',
+          `Voeg bij de geblokkeerde URL’s bijvoorbeeld toe: ${SITES}.`,
+          'Klik op “Opslaan”.',
+        ], note: 'Hiervoor is geen extra software nodig. Je kunt tot 1.000 adressen invoeren en houdt de lijst zelf bij. Namen in het menu kunnen verschillen per licentie, taal en versie.' },
+        { h: 'Stap 2: installeer Mindveto verplicht', steps: [
+          'Open in de console de Chrome-pagina “Apps en extensies” voor gebruikers en browsers.',
+          'Kies de organisatie-eenheid van je leerlingen.',
+          `Voeg de extensie toe uit de Chrome Web Store met deze ID: <code>${EXT_ID}</code>.`,
+          'Kies bij het installatiebeleid “Automatisch installeren” (“Force install”) en klik op “Opslaan”.',
+        ], p: [`Volgens Google kunnen gebruikers een verplicht geïnstalleerde extensie niet verwijderen (${a(U.force, 'stappen van Google')}). Stel ook een pincode in. De pincode en de klascode stel je per toestel in: Mindveto heeft nog geen centrale instellingen.`] },
+        { h: 'Stap 3: zet de incognitomodus uit', p: [`Een beheerder kan een extensie niet in de incognitomodus installeren, dus daar zouden leerlingen eromheen kunnen. Ga in de Chrome-instellingen naar “Beveiliging” en sta de incognitomodus niet toe (${a(U.incognito, 'uitleg van Google')}). Kijk ook de gastmodus na in de toestelinstellingen.`] },
+        { h: 'Stap 4: AI die in Chrome zit', p: ['Gemini in Chrome is geen website, dus sites blokkeren haalt het niet weg. De namen van de beleidsregels staan op <a href="/remove-ai-button/">de AI-knop verwijderen</a>.'] },
+        { h: 'Stap 5: test met één leerlingaccount', p: ['Meld je aan als testleerling en open <a href="/is-it-working/">Werkt Mindveto?</a> Probeer ook zelf twee of drie AI-sites. Begin met één klas voordat je het in de hele school uitrolt.'], note: 'Wij hebben Mindveto zelf nog niet getest op een beheerde Chromebook van een school. Laat ons weten wat je merkt: hello@mindveto.app.' },
+        { h: 'AI alleen tijdens een toets blokkeren', p: ['Met de <a href="/exam-button/">examenknop</a> maakt een leraar een klas en krijgt hij een klascode. Leerlingen typen die code in de extensie. Start de leraar de examenmodus, dan zijn AI-sites in die browsers geblokkeerd. Namen van leerlingen zijn niet nodig. Het is geen examenbrowser: andere websites blijven open.'] },
+        { h: 'Wat hier niet onder valt', list: [
+          'Telefoons. Gebruik voor telefoons op de wifi van school de <a href="/network/">netwerklijsten</a>. Mobiele data blijft open.',
+          'Android-apps op Chromebooks. Beheer die in de app-instellingen van de Admin-console.',
+          'Eigen laptops van leerlingen en toestellen thuis.',
+          'AI in een website die je toelaat, en nieuwe AI-diensten tot ze op de lijst staan.',
+        ] },
+        { h: 'Wat het kost', p: ['Blokkeren is gratis. De schoolformule kost €1 per leerling per jaar, met een minimum van €149. Zie <a href="/pricing/">prijzen</a>.'] },
+      ],
+      faq: [
+        { q: 'Kunnen leerlingen de blokkade uitzetten?', a: 'Dat wordt veel moeilijker als de extensie verplicht geïnstalleerd is, er een pincode op staat en de incognitomodus uit is. Geen enkele methode is volledig: met een telefoon op mobiele data kan het nog altijd.' },
+        { q: 'Ziet Mindveto wat leerlingen typen of bezoeken?', a: 'Nee. Het blokkeren gebeurt op het toestel. Een browser die aan een klas gekoppeld is, vraagt elke minuut aan onze server of er een examen loopt en stuurt alleen de klascode mee. Zie <a href="/privacy/">privacy</a>.' },
+        { q: 'Kunnen we één AI-tool toelaten?', a: 'Ja. De extensie heeft een lijst met goedgekeurde AI, per toestel in te stellen. Tijdens de examenmodus is ook goedgekeurde AI geblokkeerd.' },
+        { q: 'Blokkeert het ook AI in Google Zoeken?', a: 'Het blokkeert de pagina van de AI-modus in Google Zoeken. Het verbergt de AI-overzichten in de gewone resultaten niet.' },
+      ],
+      ...ART.chromebooks,
+    },
+  },
+};

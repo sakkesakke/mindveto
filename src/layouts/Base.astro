@@ -7,6 +7,7 @@ import { PRODUCT_NAMES } from '../i18n/products';
 import { COMPANY } from '../i18n/company';
 import { PROTECT } from '../i18n/protect';
 import { LINKABLE } from '../i18n/linkable';
+import { SEO } from '../i18n/seo';
 
 interface Props { lang: Lang; page: PageKey; title: string; desc: string; jsonld?: object[]; notFound?: boolean }
 const { lang, page, title, desc, jsonld = [], notFound = false } = Astro.props;
@@ -103,6 +104,9 @@ const fullTitle = page === 'home' || title.length > 48 || title.includes('Mindve
           <li><a href={href('offices', lang)}>{t.offices}</a></li>
           <li><a href={href('pricing', lang)}>{t.pricing}</a></li>
           <li><a href={href('guide', lang)}>{t.guide}</a></li>
+          <li><a href={href('killswitch', lang)}>{SEO[lang].nav.killswitch}</a></li>
+          <li><a href={href('compare', lang)}>{SEO[lang].nav.compare}</a></li>
+          <li><a href={href('chromebooks', lang)}>{SEO[lang].nav.chromebooks}</a></li>
           <li><a href={href('family', lang)}>{t.family}</a></li>
           <li><a href={href('bypass', lang)}>{t.bypass}</a></li>
           <li><a href={href('check', lang)}>{t.check}</a></li>

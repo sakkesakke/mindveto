@@ -1,0 +1,133 @@
+import { a, ART, EXT_ID, SITES, STORE, U, type Seo } from './shared';
+
+export const SEO: Seo = {
+  nav: { killswitch: 'AI Kill Switch', compare: 'KI-Blocker im Vergleich', chromebooks: 'KI auf Chromebooks sperren' },
+  pages: {
+    killswitch: {
+      title: 'AI Kill Switch: Bedeutung und wie Sie einen bekommen',
+      desc: 'Ein „AI Kill Switch“ kann ein US-Gesetzentwurf sein, ein Notstopp für KI-Agenten oder ein Schalter, der KI auf Ihren eigenen Geräten sperrt.',
+      h1: 'AI Kill Switch: drei Bedeutungen, und die eine, die Sie heute nutzen können.',
+      lead: 'Ein AI Kill Switch ist ein Weg, KI zu stoppen. Gemeint ist ein Gesetzentwurf, ein Notstopp für KI-Agenten oder ein Schalter, der KI auf dem eigenen Computer sperrt. Mindveto ist die dritte Art: Ein Schalter und eine PIN sperren mehr als 100 KI-Websites in Ihrem Browser. Ein KI-Modell abschalten kann Mindveto nicht.',
+      actions: [{ label: 'Kostenlos zu Chrome hinzufügen', url: STORE, solid: true }, { label: 'So funktioniert die Erweiterung', to: 'browser' }],
+      blocks: [
+        { h: 'Welchen AI Kill Switch suchen Sie?', facts: [
+          ['Das Gesetz verfolgen', 'Der AI Kill Switch Act in den USA, weiter unten erklärt.'],
+          ['Einen KI-Agenten im Betrieb stoppen', 'Eine Kontrolle in den Systemen Ihrer Firma. Das macht Mindveto nicht.'],
+          ['KI-Funktionen im Browser abschalten', 'Die Einstellungen des Browsers. Firefox hat dafür einen einzigen Schalter.'],
+          ['KI-Websites für sich, ein Kind oder eine Klasse sperren', 'Ein Blocker wie die <a href="/browser-extension/">Mindveto-Erweiterung</a>.'],
+        ] },
+        { h: 'Ein Schalter, der KI-Websites sperrt', p: ['Die <a href="/browser-extension/">Mindveto-Erweiterung</a> läuft in Chrome, Edge, Brave und Opera. Sperre, PIN und Zeitplan sind kostenlos, ohne Konto.'], steps: [
+          `Fügen Sie ${a(STORE, 'Mindveto aus dem Chrome Web Store')} hinzu.`,
+          'Schalten Sie den Schalter ein. ChatGPT, Gemini, Copilot, Claude und andere KI-Websites zeigen nun eine Sperrseite.',
+          'Legen Sie eine PIN fest, damit niemand die Sperre einfach ausschaltet.',
+          'Private Fenster: Aktivieren Sie auf der Seite „Details“ der Erweiterung „Im Inkognitomodus zulassen“.',
+          'Prüfen Sie es mit <a href="/is-it-working/">Funktioniert Mindveto?</a>',
+        ] },
+        { h: 'KI abschalten in Firefox, Chrome, Edge und Opera', list: [
+          `Firefox: Öffnen Sie die Einstellungen, dann „AI Controls“, und schalten Sie „Block AI enhancements“ ein (${a(U.firefox, 'Anleitung von Firefox, auf Englisch')}). In einem deutschen Firefox können die Namen anders lauten. Es geht um KI-Funktionen in Firefox, nicht um Websites wie chatgpt.com.`,
+          'Chrome, Edge und Opera: Jeder Browser hat eigene Einstellungen. Siehe <a href="/remove-ai-button/">KI-Button entfernen</a>.',
+        ], note: 'Eine Browser-Einstellung blendet aus, was im Browser steckt. Die Adresse einer KI-Website kann man weiterhin eintippen.' },
+        { h: 'Der AI Kill Switch Act (USA)', p: [
+          `Der ${a(U.bill, 'AI Kill Switch Act, H.R. 9917')}, wurde am 23. Juli 2026 von den Abgeordneten Lieu und Moran im US-Repräsentantenhaus eingebracht. Bestimmte Unternehmen müssten technisch in der Lage bleiben, ihre KI abzuschalten. Wir haben den eingebrachten Text gelesen; den aktuellen Stand zeigt congress.gov.`,
+          `Die Idee ist umstritten: Die Denkfabrik ITIF meint, dass ${a(U.itif, 'Kill Switches das Problem außer Kontrolle geratener KI nicht lösen')}. Mindveto hat mit diesem Entwurf nichts zu tun.`,
+        ] },
+        { h: 'Ein Kill Switch für KI-Agenten im Betrieb', p: ['Nutzt Ihre Firma KI-Agenten, bedeutet ein Kill Switch meist: den Zugang sperren, also Schlüssel, Daten und Werkzeuge. Das gehört in Ihre eigenen Systeme. Mindveto macht etwas anderes: Es begrenzt, welche KI-Websites Mitarbeitende öffnen, und der <a href="/paste-guard/">Einfüge-Schutz</a> warnt, bevor Konto- oder Kartennummern in einem KI-Chat landen. Siehe <a href="/offices/">Mindveto für Büros</a>.'] },
+        { h: 'Was unser Schalter nicht kann', list: [
+          'Er wirkt nur dort, wo Sie ihn installieren. Das Handy eines Freundes bleibt offen.',
+          'Wer den Computer verwaltet, kann die Erweiterung entfernen. Geben Sie Kindern ein normales Konto, kein Administratorkonto.',
+          'Andere Browser und Programme sind nicht erfasst. Siehe dafür <a href="/windows/">Windows</a>, <a href="/mac-linux/">Mac und Linux</a> oder <a href="/network/">ein ganzes Netzwerk</a>.',
+          'Er entfernt keine KI-Übersichten aus den Google-Ergebnissen.',
+          'Ständig erscheinen neue KI-Tools. Eines kann durchrutschen, bis es auf der Liste steht.',
+        ] },
+      ],
+      faq: [
+        { q: 'Was ist ein AI Kill Switch?', a: 'Ein Weg, KI zu stoppen. Je nachdem, wer spricht, ist es eine gesetzliche Pflicht für Entwickler, ein Notstopp für KI-Agenten oder ein Schalter, der KI auf einem Gerät sperrt.' },
+        { q: 'Gibt es einen Kill Switch für ChatGPT?', a: 'Wir kennen keinen, der ChatGPT für alle abschaltet. Auf Ihren eigenen Geräten können Sie es sperren: siehe <a href="/block-chatgpt/">ChatGPT blockieren</a>.' },
+        { q: 'Hat Chrome einen AI Kill Switch?', a: 'Wir haben in Chrome keinen einzelnen Schalter wie in Firefox gefunden. Sie können <a href="/remove-ai-button/">Gemini und den KI-Modus ausblenden</a> und KI-Websites mit einer Erweiterung sperren.' },
+        { q: 'Kann ich KI wieder einschalten?', a: 'Ja. Schalten Sie den Schalter aus und geben Sie Ihre PIN ein.' },
+      ],
+      ...ART.killswitch,
+    },
+    compare: {
+      title: 'KI-Blocker im Vergleich: Welcher passt? (2026)',
+      desc: 'Ein ehrlicher Vergleich, wie man KI sperrt: Browser, Mindveto, andere Erweiterungen, Google Admin und Kindersicherung, mit ihren Grenzen.',
+      h1: 'KI-Blocker im Vergleich: Welcher passt zu Ihnen?',
+      lead: 'Wir entwickeln Mindveto und sind daher nicht neutral. Deshalb steht hier auch, wann etwas anderes besser passt. Am 25. Dezember 2026 haben wir die Seiten der anderen Anbieter gelesen und verlinken sie. Getestet haben wir deren Produkte nicht, und vieles ändert sich: Prüfen Sie die Quelle.',
+      blocks: [
+        { h: 'Auf einen Blick', facts: [
+          ['Firefox AI Controls', 'Sie nutzen Firefox und möchten dessen KI-Funktionen abschalten. Um KI-Websites geht es dabei nicht.'],
+          ['URL-Sperre in Google Admin', 'Sie verwalten Chromebooks oder Chrome, und eine kurze Liste reicht. Sie pflegen die Liste selbst.'],
+          ['Mindveto', 'Sie möchten einen Schalter mit PIN, Zeitplan und Prüfungsknopf in Chrome, Edge, Brave oder Opera. Kein Firefox, keine iPhone-App, keine zentrale Verwaltung.'],
+          ['Nullgen', 'Sie nutzen Firefox oder Safari oder möchten eine Verwaltung für alle Geräte. Diese gehört zu den kostenpflichtigen Tarifen.'],
+          ['No AI', 'Sie möchten Chatbots für die eigene Konzentration sperren, auch mit Timer. Chrome-Erweiterung.'],
+          ['AI Block', 'Eine Schule möchte eine Sperre ohne Schalter für Schüler, eingerichtet in Google Admin.'],
+          ['Qustodio', 'Eltern möchten KI als Teil einer umfassenden Kindersicherung sperren.'],
+          ['Kindersicherung von ChatGPT', 'Ihr Teenager darf ChatGPT nutzen, aber mit Grenzen. Nur für ChatGPT, mit verknüpften Konten.'],
+        ] },
+        { h: 'Wann etwas anderes besser passt als Mindveto', list: [
+          `Sie nutzen Firefox: Dort läuft Mindveto derzeit nicht. Nehmen Sie ${a(U.firefox, 'AI Controls')} von Firefox für die eingebauten Funktionen. Für KI-Eingabefelder auf Websites nennt Nullgen eine ${a(U.nullgen, 'kostenlose Erweiterung')} für Chrome, Edge, Firefox und Safari.`,
+          `Sie verwalten Chromebooks und möchten nur wenige Seiten sperren: In Google Admin lassen sich ${a(U.url, 'bis zu 1.000 Webadressen sperren')}, ohne weitere Software.`,
+          `Sie möchten eine Verwaltung für alle Geräte: Mindveto hat noch keine zentralen Einstellungen. Nullgen bietet das in seinen ${a(U.nullgen, 'kostenpflichtigen Tarifen')}.`,
+          `Schüler sollen gar keinen Schalter sehen: ${a(U.aiblock, 'AI Block')} hat nach eigenen Angaben kein Fenster und keinen Schalter und blendet auch die KI-Übersichten von Google aus. Das macht Mindveto nicht.`,
+          `Sie möchten einen Timer für die eigene Konzentration: ${a(U.noai, 'No AI')} sperrt Chatbots nach eigenen Angaben sofort, mit Timer oder nach Zeitplan.`,
+          `Sie möchten eine vollständige Kindersicherung: ${a(U.qustodio, 'Qustodio')} kann KI-Apps und KI-Websites nach eigenen Angaben als eine Kategorie sperren.`,
+          `Sie möchten ChatGPT begrenzen statt sperren: OpenAI bietet eine ${a(U.openai, 'Kindersicherung')} mit Zeitplänen für ein verknüpftes Teenager-Konto.`,
+        ] },
+        { h: 'Wann Mindveto passt', list: [
+          'Sie möchten mehr als 100 KI-Websites mit einem Schalter sperren.',
+          'Sie möchten PIN und Zeitplan, ohne ein Konto anzulegen.',
+          'Eine Lehrkraft möchte <a href="/exam-button/">KI während einer Prüfung sperren</a>, mit einem Klassencode.',
+          'Sie möchten eine Warnung, bevor private Daten <a href="/paste-guard/">in einen KI-Chat eingefügt</a> werden.',
+          'Sie möchten auch <a href="/network/">kostenlose Sperrlisten für Ihr Netzwerk</a>.',
+        ], actions: [{ label: 'Mindveto kostenlos zu Chrome hinzufügen', url: STORE, solid: true }, { label: 'Preise ansehen', to: 'pricing' }] },
+        { h: 'Kein Blocker ist lückenlos', p: ['Eine Browser-Erweiterung bleibt in diesem Browser. Ein zweites Handy, ein anderes Netz oder ein Administratorkonto umgeht sie. Verbinden Sie bei Prüfungen eine Sperre auf dem Gerät mit einer Sperre im Netzwerk, und behalten Sie den Raum im Blick. <a href="/bypass-tricks/">Die bekannten Tricks</a> zeigen wir offen.'] },
+      ],
+      faq: [
+        { q: 'Gibt es einen kostenlosen KI-Blocker?', a: 'Ja. Das Sperren mit Mindveto ist kostenlos, und AI Controls gehört zu Firefox. Auch andere Tools haben kostenlose Teile; siehe deren Seiten.' },
+        { q: 'Welcher KI-Blocker läuft auf dem iPhone?', a: `Mindveto hat keine iPhone-App. Nullgen nennt eine in seinen kostenpflichtigen Tarifen, und die ${a(U.apple, 'Bildschirmzeit')} von Apple kann Websites auf dem iPhone eines Kindes sperren.` },
+        { q: 'Kann ein Kind einen KI-Blocker entfernen?', a: 'Ist das Kind Administrator des Geräts, oft ja. Nutzen Sie ein normales Kinderkonto. Auf verwalteten Schulgeräten kann die IT die Erweiterung erzwingen.' },
+      ],
+      ...ART.compare,
+    },
+    chromebooks: {
+      title: 'ChatGPT und KI auf Schul-Chromebooks sperren',
+      desc: 'ChatGPT und andere KI auf Schul-Chromebooks sperren: Schritte in Google Admin, kostenlose Erweiterung mit Prüfungsknopf und ehrliche Grenzen.',
+      h1: 'ChatGPT und andere KI auf Schul-Chromebooks sperren.',
+      lead: 'Sperren Sie chatgpt.com und andere KI-Adressen in der Google Admin-Konsole unter „URL-Blockierung“. Für mehr KI-Websites und einen Prüfungsknopf für Lehrkräfte installieren Sie zusätzlich die kostenlose Mindveto-Erweiterung per Richtlinie. Schalten Sie dann den Inkognitomodus ab und testen Sie mit einem Schülerkonto.',
+      actions: [{ label: 'Mindveto im Chrome Web Store', url: STORE, solid: true }, { label: 'Mindveto für Schulen', to: 'schools' }],
+      blocks: [
+        { h: 'Schritt 1: die wichtigsten KI-Websites sperren', steps: [
+          'Öffnen Sie in der Google Admin-Konsole die Chrome-Einstellungen für Nutzer und Browser.',
+          'Wählen Sie die Organisationseinheit Ihrer Schüler.',
+          'Gehen Sie zu „Inhalte“ und klicken Sie auf „URL-Blockierung“ („URL Blocking“).',
+          `Tragen Sie bei den blockierten URLs zum Beispiel ein: ${SITES}.`,
+          'Klicken Sie auf „Speichern“.',
+        ], note: 'Dafür brauchen Sie keine weitere Software. Sie können bis zu 1.000 Adressen eintragen und pflegen die Liste selbst. Menünamen können je nach Lizenz, Sprache und Version abweichen.' },
+        { h: 'Schritt 2: Mindveto automatisch installieren', steps: [
+          'Öffnen Sie in der Konsole die Chrome-Seite „Apps und Erweiterungen“ für Nutzer und Browser.',
+          'Wählen Sie die Organisationseinheit Ihrer Schüler.',
+          `Fügen Sie die Erweiterung aus dem Chrome Web Store mit dieser ID hinzu: <code>${EXT_ID}</code>.`,
+          'Wählen Sie als Installationsrichtlinie „Installation erzwingen“ („Force install“) und klicken Sie auf „Speichern“.',
+        ], p: [`Laut Google können Nutzer eine erzwungene Erweiterung nicht entfernen (${a(U.force, 'Anleitung von Google')}). Legen Sie auch eine PIN fest. PIN und Klassencode werden auf jedem Gerät eingestellt: Zentrale Einstellungen hat Mindveto noch nicht.`] },
+        { h: 'Schritt 3: Inkognitomodus abschalten', p: [`Administratoren können Erweiterungen nicht im Inkognitomodus installieren, Schüler könnten die Sperre dort also umgehen. Gehen Sie in den Chrome-Einstellungen zu „Sicherheit“ und lassen Sie den Inkognitomodus nicht zu (${a(U.incognito, 'Erklärung von Google')}). Prüfen Sie auch den Gastmodus in den Geräteeinstellungen.`] },
+        { h: 'Schritt 4: KI, die in Chrome steckt', p: ['Gemini in Chrome ist keine Website, eine Website-Sperre entfernt es also nicht. Die Namen der Richtlinien stehen auf <a href="/remove-ai-button/">KI-Button entfernen</a>.'] },
+        { h: 'Schritt 5: mit einem Schülerkonto testen', p: ['Melden Sie sich als Testschüler an und öffnen Sie <a href="/is-it-working/">Funktioniert Mindveto?</a> Probieren Sie auch zwei oder drei KI-Websites von Hand. Beginnen Sie mit einer Klasse, bevor die ganze Schule folgt.'], note: 'Wir haben Mindveto selbst noch nicht auf einem verwalteten Schul-Chromebook getestet. Sagen Sie uns, was Sie feststellen: hello@mindveto.app.' },
+        { h: 'KI nur während einer Prüfung sperren', p: ['Mit dem <a href="/exam-button/">Prüfungsknopf</a> legt eine Lehrkraft eine Klasse an und erhält einen Klassencode. Die Schüler tippen ihn in die Erweiterung. Startet die Lehrkraft den Prüfungsmodus, sind KI-Websites in diesen Browsern gesperrt. Namen von Schülern sind nicht nötig. Es ist kein abgeriegelter Prüfungsbrowser: Andere Websites bleiben offen.'] },
+        { h: 'Was das nicht abdeckt', list: [
+          'Handys. Für Handys im WLAN der Schule nutzen Sie die <a href="/network/">Netzwerklisten</a>. Mobile Daten bleiben offen.',
+          'Android-Apps auf Chromebooks. Verwalten Sie diese in den App-Einstellungen der Konsole.',
+          'Eigene Laptops der Schüler und Geräte zu Hause.',
+          'KI in einer Website, die Sie zulassen, und neue KI-Dienste, bis sie auf der Liste stehen.',
+        ] },
+        { h: 'Was es kostet', p: ['Das Sperren ist kostenlos. Der Schultarif kostet 1 € pro Schüler und Jahr, mindestens 149 €. Siehe <a href="/pricing/">Preise</a>.'] },
+      ],
+      faq: [
+        { q: 'Können Schüler die Sperre ausschalten?', a: 'Das wird viel schwerer, wenn die Erweiterung erzwungen ist, eine PIN gilt und der Inkognitomodus aus ist. Keine Methode ist lückenlos: Ein Handy mit mobilen Daten bleibt ein Ausweg.' },
+        { q: 'Sieht Mindveto, was Schüler tippen oder besuchen?', a: 'Nein. Die Sperre läuft auf dem Gerät. Ein Browser, der einer Klasse beigetreten ist, fragt unseren Server jede Minute, ob eine Prüfung läuft, und sendet dabei nur den Klassencode. Siehe <a href="/privacy/">Datenschutz</a>.' },
+        { q: 'Können wir ein KI-Tool erlauben?', a: 'Ja. Die Erweiterung hat eine Liste genehmigter KI, je Gerät einstellbar. Im Prüfungsmodus ist auch genehmigte KI gesperrt.' },
+        { q: 'Sperrt es KI in der Google-Suche?', a: 'Es sperrt die Seite des KI-Modus der Google-Suche. Die KI-Übersichten in den normalen Ergebnissen blendet es nicht aus.' },
+      ],
+      ...ART.chromebooks,
+    },
+  },
+};

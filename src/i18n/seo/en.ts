@@ -1,0 +1,133 @@
+import { a, ART, EXT_ID, SITES, STORE, U, type Seo } from './shared';
+
+export const SEO: Seo = {
+  nav: { killswitch: 'AI kill switch', compare: 'AI blockers compared', chromebooks: 'Block AI on Chromebooks' },
+  pages: {
+    killswitch: {
+      title: 'AI kill switch: what it means and how to get one',
+      desc: '“AI kill switch” can mean a US bill, a stop button for AI agents, or a switch that turns AI off on your own devices. Find the one you need.',
+      h1: 'AI kill switch: three meanings, and the one you can use today.',
+      lead: 'An AI kill switch is a way to stop AI. People use the words for a proposed law, for an emergency stop on AI agents, and for a switch that blocks AI on your own computer. Mindveto is the third kind: one switch and a PIN block more than 100 AI sites in your browser. It cannot shut down an AI model.',
+      actions: [{ label: 'Add to Chrome, free', url: STORE, solid: true }, { label: 'How the extension works', to: 'browser' }],
+      blocks: [
+        { h: 'Which AI kill switch are you looking for?', facts: [
+          ['Follow the law', 'The AI Kill Switch Act in the United States, explained below.'],
+          ['Stop an AI agent at work', 'A control inside your company’s own systems. Mindveto does not do this.'],
+          ['Turn off AI features in the browser', 'The browser’s own settings. Firefox has one switch for it.'],
+          ['Block AI websites for yourself, a child or a class', 'A blocker, such as the <a href="/browser-extension/">Mindveto extension</a>.'],
+        ] },
+        { h: 'A switch that blocks AI websites', p: ['The <a href="/browser-extension/">Mindveto extension</a> works in Chrome, Edge, Brave and Opera. Blocking, the PIN and the schedule are free, without an account.'], steps: [
+          `Add ${a(STORE, 'Mindveto from the Chrome Web Store')}.`,
+          'Turn the switch on. ChatGPT, Gemini, Copilot, Claude and other AI sites now show a blocked page.',
+          'Set a PIN, so that someone else cannot simply switch it off.',
+          'Private windows: on the extension’s “Details” page, turn on “Allow in Incognito”.',
+          'Check it with <a href="/is-it-working/">Is Mindveto working?</a>',
+        ] },
+        { h: 'The AI off switch in Firefox, Chrome, Edge and Opera', list: [
+          `Firefox: open Settings, then “AI Controls”, and turn on “Block AI enhancements” (${a(U.firefox, 'Firefox’s own steps')}). This is about AI features inside Firefox, not about websites such as chatgpt.com.`,
+          'Chrome, Edge and Opera: each has its own settings. See <a href="/remove-ai-button/">how to remove the AI button</a>.',
+        ], note: 'A browser setting hides what is built into the browser. Anyone can still type the address of an AI site.' },
+        { h: 'The AI Kill Switch Act (United States)', p: [
+          `The ${a(U.bill, 'AI Kill Switch Act, H.R. 9917')}, was introduced in the US House of Representatives on 23 July 2026 by Representatives Lieu and Moran. It would make certain companies keep the technical ability to shut down their AI. We read the text as introduced; check congress.gov for its current status.`,
+          `Not everyone agrees with the idea: the think tank ITIF argues that ${a(U.itif, 'kill switches will not solve the problem of rogue AI')}. Mindveto has nothing to do with this bill.`,
+        ] },
+        { h: 'A kill switch for AI agents at work', p: ['If your company runs AI agents, a kill switch usually means cutting off what the agent can reach: its keys, its data and its tools. That belongs in your own systems. Mindveto does something else: it limits which AI websites staff can open, and the <a href="/paste-guard/">paste guard</a> warns before bank or card numbers go into an AI chat. See <a href="/offices/">Mindveto for offices</a>.'] },
+        { h: 'What our switch cannot do', list: [
+          'It works only where you install it. A friend’s phone stays open.',
+          'Whoever manages the computer can remove the extension. Give children a normal account, not an administrator account.',
+          'It does not cover other browsers or desktop apps. For those, see <a href="/windows/">Windows</a>, <a href="/mac-linux/">Mac and Linux</a> or <a href="/network/">a whole network</a>.',
+          'It does not remove AI Overviews from Google’s results page.',
+          'New AI tools appear all the time. One can slip through until it is on the list.',
+        ] },
+      ],
+      faq: [
+        { q: 'What is an AI kill switch?', a: 'A way to stop AI. Depending on who is speaking, it is a legal duty for developers, a shutdown control for AI agents, or a switch that turns AI off on a device.' },
+        { q: 'Is there a kill switch for ChatGPT?', a: 'We know of none that shuts ChatGPT down for everyone. You can block it on your own devices: see <a href="/block-chatgpt/">how to block ChatGPT</a>.' },
+        { q: 'Does Chrome have an AI kill switch?', a: 'We found no single switch in Chrome like the one in Firefox. You can <a href="/remove-ai-button/">hide Gemini and AI Mode</a> in the settings, and block AI websites with an extension.' },
+        { q: 'Can I turn AI back on?', a: 'Yes. Turn the switch off and enter your PIN.' },
+      ],
+      ...ART.killswitch,
+    },
+    compare: {
+      title: 'AI blockers compared: which one fits you? (2026)',
+      desc: 'An honest comparison of ways to block AI: browser settings, Mindveto and other extensions, Google Admin and parental controls, with their limits.',
+      h1: 'AI blockers compared: which one fits you?',
+      lead: 'We make Mindveto, so we are not neutral. That is why this page also says when something else fits you better. We read the other makers’ own pages on 25 December 2026 and link to them. We did not test their products, and things change, so check the source.',
+      blocks: [
+        { h: 'At a glance', facts: [
+          ['Firefox AI Controls', 'You use Firefox and want its built-in AI features off. It is not about AI websites.'],
+          ['Google Admin URL blocking', 'You manage Chromebooks or Chrome, and a short list of sites is enough. You keep the list yourself.'],
+          ['Mindveto', 'You want one switch with a PIN, a schedule and an exam button in Chrome, Edge, Brave or Opera. No Firefox, no iPhone app, no central dashboard.'],
+          ['Nullgen', 'You use Firefox or Safari, or want one dashboard for all devices. The dashboard is in the paid plans.'],
+          ['No AI', 'You want to block chatbots for your own focus, also with a timer. Chrome extension.'],
+          ['AI Block', 'A school wants a block without any switch for pupils, set up in Google Admin.'],
+          ['Qustodio', 'A parent wants AI blocking as part of wider parental controls.'],
+          ['ChatGPT parental controls', 'Your teen may use ChatGPT, but within limits. Only for ChatGPT, with linked accounts.'],
+        ] },
+        { h: 'When something else fits better than Mindveto', list: [
+          `You use Firefox: Mindveto does not work there today. Use Firefox’s ${a(U.firefox, 'AI Controls')} for the built-in features. For AI prompts on websites, Nullgen lists a ${a(U.nullgen, 'free extension')} for Chrome, Edge, Firefox and Safari.`,
+          `You manage Chromebooks and need only a few sites blocked: Google lets admins ${a(U.url, 'block up to 1,000 web addresses')} without extra software.`,
+          `You want one dashboard for every device: Mindveto has no central settings yet. Nullgen offers this in its ${a(U.nullgen, 'paid plans')}.`,
+          `Pupils must see no switch at all: ${a(U.aiblock, 'AI Block')} says it has no popup and no switch, and that it also hides Google’s AI Overviews. Mindveto does not hide those.`,
+          `You want a timer for your own focus: ${a(U.noai, 'No AI')} says it blocks chatbots at once, on a timer or on a schedule.`,
+          `You want full parental controls: ${a(U.qustodio, 'Qustodio')} says it can block AI apps and AI websites as one category.`,
+          `You want to limit ChatGPT, not block it: OpenAI has ${a(U.openai, 'parental controls')} with schedules for a linked teen account.`,
+        ] },
+        { h: 'When Mindveto fits', list: [
+          'You want more than 100 AI sites blocked with one switch.',
+          'You want a PIN and a schedule without making an account.',
+          'A teacher wants to <a href="/exam-button/">turn AI off during a test</a> with a class code.',
+          'You want a warning before private data is <a href="/paste-guard/">pasted into an AI chat</a>.',
+          'You also want <a href="/network/">free block lists for your network</a>.',
+        ], actions: [{ label: 'Add Mindveto to Chrome, free', url: STORE, solid: true }, { label: 'See the prices', to: 'pricing' }] },
+        { h: 'No blocker is complete', p: ['A browser extension stays inside that browser. A second phone, another network or an administrator account gets around it. For a test, combine a block on the device with a block on the network, and keep an eye on the room. We list <a href="/bypass-tricks/">the known tricks</a> openly.'] },
+      ],
+      faq: [
+        { q: 'Is there a free AI blocker?', a: 'Yes. Blocking with Mindveto is free, and Firefox’s own AI Controls are part of Firefox. Other tools have free parts too; see their pages.' },
+        { q: 'Which AI blocker works on an iPhone?', a: `Mindveto has no iPhone app. Nullgen lists one in its paid plans, and Apple’s ${a(U.apple, 'Screen Time')} can block websites on a child’s iPhone.` },
+        { q: 'Can a child remove an AI blocker?', a: 'If the child is administrator of the device, often yes. Use a normal child account. On managed school devices, IT can force-install the extension.' },
+      ],
+      ...ART.compare,
+    },
+    chromebooks: {
+      title: 'Block ChatGPT and AI on school Chromebooks',
+      desc: 'Block ChatGPT and other AI on school Chromebooks: the Google Admin steps, a free extension with exam button, Incognito mode and the honest limits.',
+      h1: 'How to block ChatGPT and other AI on school Chromebooks.',
+      lead: 'In the Google Admin console, block chatgpt.com and other AI addresses under URL Blocking. To cover more AI sites and give teachers an exam button, also force-install the free Mindveto extension. Then turn off Incognito mode and test with one pupil account.',
+      actions: [{ label: 'Mindveto in the Chrome Web Store', url: STORE, solid: true }, { label: 'Mindveto for schools', to: 'schools' }],
+      blocks: [
+        { h: 'Step 1: block the main AI sites', steps: [
+          'In the Google Admin console, open the Chrome settings for users and browsers.',
+          'Choose the organisational unit of your pupils.',
+          'Go to “Content” and click “URL Blocking”.',
+          `Under “Blocked URLs”, add for example: ${SITES}.`,
+          'Click “Save”.',
+        ], note: 'This needs no extra software. You can enter up to 1,000 addresses, and you keep the list up to date yourself. Menu names can differ by licence and version.' },
+        { h: 'Step 2: force-install Mindveto', steps: [
+          'In the console, open the Chrome page “Apps & extensions” for users and browsers.',
+          'Choose the organisational unit of your pupils.',
+          `Add the extension from the Chrome Web Store with this ID: <code>${EXT_ID}</code>.`,
+          'Under “Installation policy”, choose “Force install” and click “Save”.',
+        ], p: [`Google says users cannot remove a force-installed extension (${a(U.force, 'Google’s steps')}). Set a PIN in the extension too. The PIN and the class code are set on each device: Mindveto has no central settings yet.`] },
+        { h: 'Step 3: turn off Incognito mode', p: [`An admin cannot install an extension in Incognito mode, so pupils could get around it there. In the Chrome settings, go to “Security” and choose “Disallow incognito mode” (${a(U.incognito, 'Google’s explanation')}). Check guest mode in your device settings as well.`] },
+        { h: 'Step 4: AI built into Chrome', p: ['Gemini inside Chrome is not a website, so blocking sites does not remove it. The policy names are on <a href="/remove-ai-button/">remove the AI button</a>.'] },
+        { h: 'Step 5: test with one pupil account', p: ['Sign in as a test pupil and open <a href="/is-it-working/">Is Mindveto working?</a> Try two or three AI sites by hand. Start with one class before you roll it out to the whole school.'], note: 'We have not yet tested Mindveto on a managed school Chromebook ourselves. Tell us what you find: hello@mindveto.app.' },
+        { h: 'Block AI only during a test', p: ['With the <a href="/exam-button/">exam button</a>, a teacher makes a class and gets a class code. Pupils type that code in the extension. When the teacher starts exam mode, AI sites are blocked in those browsers. No pupil names are needed. It is not a lockdown browser: other websites stay open.'] },
+        { h: 'What this does not cover', list: [
+          'Phones. For phones on the school Wi-Fi, use the <a href="/network/">network lists</a>. Mobile data stays open.',
+          'Android apps on Chromebooks. Manage those in the app settings of the Admin console.',
+          'Pupils’ own laptops and devices at home.',
+          'AI inside a website that you allow, and new AI services until they are on the list.',
+        ] },
+        { h: 'What it costs', p: ['Blocking is free. The school plan costs €1 per pupil per year, with a minimum of €149. See <a href="/pricing/">pricing</a>.'] },
+      ],
+      faq: [
+        { q: 'Can pupils turn the block off?', a: 'It becomes much harder when the extension is force-installed, a PIN is set and Incognito mode is off. No method is complete: a phone on mobile data is still a way around it.' },
+        { q: 'Does Mindveto see what pupils type or visit?', a: 'No. Blocking happens on the device. A browser that has joined a class asks our server every minute whether an exam is running, and sends only the class code. See <a href="/privacy/">privacy</a>.' },
+        { q: 'Can we allow one AI tool?', a: 'Yes. The extension has a list of approved AI, set on each device. During exam mode, approved AI is blocked too.' },
+        { q: 'Does it block AI in Google Search?', a: 'It blocks the AI Mode page of Google Search. It does not hide AI Overviews in the normal results.' },
+      ],
+      ...ART.chromebooks,
+    },
+  },
+};

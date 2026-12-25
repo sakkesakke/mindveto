@@ -38,6 +38,9 @@ export const ROUTES = {
   aibutton: { en: 'remove-ai-button/', nl: 'nl/ai-knop-verwijderen/', fr: 'fr/supprimer-bouton-ia/', es: 'es/quitar-boton-ia/', de: 'de/ki-button-entfernen/', pt: 'pt/remover-botao-ia/', it: 'it/rimuovere-pulsante-ia/', ar: 'ar/remove-ai-button/' },
   vision: { en: 'vision/', nl: 'nl/visie/', fr: 'fr/vision/', es: 'es/vision/', de: 'de/vision/', pt: 'pt/visao/', it: 'it/visione/', ar: 'ar/vision/' },
   gdpr: { en: 'blog/chatgpt-customer-data-gdpr/', nl: 'nl/blog/chatgpt-klantgegevens-avg/', fr: 'fr/blog/chatgpt-donnees-clients-rgpd/', es: 'es/blog/chatgpt-datos-clientes-rgpd/', de: 'de/blog/chatgpt-kundendaten-dsgvo/', pt: 'pt/blog/chatgpt-dados-clientes-rgpd/', it: 'it/blog/chatgpt-dati-clienti-gdpr/', ar: 'ar/blog/chatgpt-customer-data-gdpr/' },
+  killswitch: { en: 'ai-kill-switch/', nl: 'nl/ai-kill-switch/', fr: 'fr/ai-kill-switch/', es: 'es/ai-kill-switch/', de: 'de/ai-kill-switch/', pt: 'pt/ai-kill-switch/', it: 'it/ai-kill-switch/', ar: 'ar/ai-kill-switch/' },
+  compare: { en: 'ai-blockers-compared/', nl: 'nl/ai-blokkers-vergeleken/', fr: 'fr/bloqueurs-ia-compares/', es: 'es/bloqueadores-ia-comparados/', de: 'de/ki-blocker-vergleich/', pt: 'pt/bloqueadores-ia-comparados/', it: 'it/blocchi-ia-a-confronto/', ar: 'ar/ai-blockers-compared/' },
+  chromebooks: { en: 'block-ai-on-chromebooks/', nl: 'nl/ai-blokkeren-chromebooks/', fr: 'fr/bloquer-ia-chromebook/', es: 'es/bloquear-ia-chromebooks/', de: 'de/ki-sperren-chromebooks/', pt: 'pt/bloquear-ia-chromebooks/', it: 'it/bloccare-ia-chromebook/', ar: 'ar/block-ai-on-chromebooks/' },
 } as const;
 
 export type PageKey = keyof typeof ROUTES;

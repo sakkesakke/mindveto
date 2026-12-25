@@ -9,7 +9,10 @@ const MAP = (lang: Lang) => {
 };
 
 export function localize<T>(value: T, lang: Lang): T {
-  if (['en', 'nl', 'fr'].includes(lang)) return value;
+  return ['en', 'nl', 'fr'].includes(lang) ? value : relink(value, lang);
+}
+
+export function relink<T>(value: T, lang: Lang): T {
   const m = MAP(lang);
   const fix = (s: string) => s.replace(/href="(\/[^"#?]*)"/g, (all, p) => (m.has(p) ? `href="${m.get(p)}"` : all));
   const walk = (v: any): any =>

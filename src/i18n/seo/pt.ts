@@ -1,0 +1,133 @@
+import { a, ART, EXT_ID, SITES, STORE, U, type Seo } from './shared';
+
+export const SEO: Seo = {
+  nav: { killswitch: 'AI kill switch', compare: 'Bloqueadores de IA comparados', chromebooks: 'Bloquear a IA em Chromebooks' },
+  pages: {
+    killswitch: {
+      title: 'AI kill switch: o que significa e como ter um',
+      desc: 'Um “AI kill switch” pode ser um projeto de lei dos EUA, uma paragem para agentes de IA ou um interruptor que bloqueia a IA nos seus dispositivos.',
+      h1: 'AI kill switch: três significados, e aquele que pode usar hoje.',
+      lead: 'Um AI kill switch é uma forma de parar a IA. A expressão é usada para um projeto de lei, para uma paragem de emergência de agentes de IA e para um interruptor que bloqueia a IA no seu computador. O Mindveto é do terceiro tipo: um interruptor e um PIN bloqueiam mais de 100 sites de IA no navegador. Não consegue desligar um modelo de IA.',
+      actions: [{ label: 'Adicionar ao Chrome, grátis', url: STORE, solid: true }, { label: 'Como funciona a extensão', to: 'browser' }],
+      blocks: [
+        { h: 'Que AI kill switch procura?', facts: [
+          ['Seguir a lei', 'A AI Kill Switch Act nos Estados Unidos, explicada mais abaixo.'],
+          ['Parar um agente de IA no trabalho', 'Um controlo nos sistemas da sua empresa. O Mindveto não faz isto.'],
+          ['Desligar a IA do navegador', 'As definições do próprio navegador. O Firefox tem um só interruptor para isso.'],
+          ['Bloquear sites de IA para si, uma criança ou uma turma', 'Um bloqueador, como a <a href="/browser-extension/">extensão Mindveto</a>.'],
+        ] },
+        { h: 'Um interruptor que bloqueia sites de IA', p: ['A <a href="/browser-extension/">extensão Mindveto</a> funciona no Chrome, Edge, Brave e Opera. O bloqueio, o PIN e o horário são grátis, sem conta.'], steps: [
+          `Adicione ${a(STORE, 'o Mindveto a partir da Chrome Web Store')}.`,
+          'Ligue o interruptor. ChatGPT, Gemini, Copilot, Claude e outros sites de IA mostram uma página de bloqueio.',
+          'Defina um PIN, para que outra pessoa não o desligue facilmente.',
+          'Janelas privadas: na página “Detalhes” da extensão, ative “Permitir no modo de navegação anónima”.',
+          'Verifique com <a href="/is-it-working/">O Mindveto funciona?</a>',
+        ] },
+        { h: 'Desligar a IA no Firefox, Chrome, Edge e Opera', list: [
+          `Firefox: abra as Definições, depois “AI Controls”, e ligue “Block AI enhancements” (${a(U.firefox, 'passos do Firefox, em inglês')}). Num Firefox em português os nomes podem ser diferentes. Trata-se das funções de IA do Firefox, não de sites como chatgpt.com.`,
+          'Chrome, Edge e Opera: cada um tem as suas definições. Veja <a href="/remove-ai-button/">remover o botão de IA</a>.',
+        ], note: 'Uma definição do navegador esconde o que vem integrado nele. Qualquer pessoa pode continuar a escrever o endereço de um site de IA.' },
+        { h: 'A AI Kill Switch Act (Estados Unidos)', p: [
+          `A ${a(U.bill, 'AI Kill Switch Act, H.R. 9917')}, foi apresentada na Câmara dos Representantes a 23 de julho de 2026 por Lieu e Moran. Certas empresas teriam de manter a capacidade técnica de desligar a sua IA. Lemos o texto apresentado; o estado atual está em congress.gov.`,
+          `Nem todos concordam: o grupo de reflexão ITIF defende que ${a(U.itif, 'os kill switches não resolvem o problema da IA descontrolada')}. O Mindveto não tem qualquer ligação a este projeto.`,
+        ] },
+        { h: 'Um kill switch para agentes de IA no trabalho', p: ['Se a sua empresa usa agentes de IA, um kill switch costuma significar cortar-lhes o acesso: chaves, dados e ferramentas. Isso faz-se nos seus próprios sistemas. O Mindveto faz outra coisa: limita os sites de IA que a equipa abre, e a <a href="/paste-guard/">guarda de colagem</a> avisa antes de um número de conta ou de cartão ir parar a um chat de IA. Veja <a href="/offices/">Mindveto para escritórios</a>.'] },
+        { h: 'O que o nosso interruptor não consegue fazer', list: [
+          'Só funciona onde o instala. O telemóvel de um amigo continua aberto.',
+          'Quem administra o computador pode remover a extensão. Dê às crianças uma conta normal, não de administrador.',
+          'Não cobre outros navegadores nem programas. Para isso, veja <a href="/windows/">Windows</a>, <a href="/mac-linux/">Mac e Linux</a> ou <a href="/network/">uma rede inteira</a>.',
+          'Não retira os resumos de IA dos resultados do Google.',
+          'Surgem sempre novas ferramentas de IA. Uma pode escapar até estar na lista.',
+        ] },
+      ],
+      faq: [
+        { q: 'O que é um AI kill switch?', a: 'Uma forma de parar a IA. Consoante quem fala, é uma obrigação legal para quem a desenvolve, uma paragem para agentes de IA ou um interruptor que bloqueia a IA num dispositivo.' },
+        { q: 'Existe um kill switch para o ChatGPT?', a: 'Não conhecemos nenhum que desligue o ChatGPT para todos. Pode bloqueá-lo nos seus dispositivos: veja <a href="/block-chatgpt/">bloquear o ChatGPT</a>.' },
+        { q: 'O Chrome tem um AI kill switch?', a: 'Não encontrámos no Chrome um interruptor único como o do Firefox. Pode <a href="/remove-ai-button/">esconder o Gemini e o Modo IA</a> nas definições, e bloquear sites de IA com uma extensão.' },
+        { q: 'Posso voltar a ligar a IA?', a: 'Sim. Desligue o interruptor e introduza o seu PIN.' },
+      ],
+      ...ART.killswitch,
+    },
+    compare: {
+      title: 'Bloqueadores de IA comparados: qual escolher? (2026)',
+      desc: 'Uma comparação honesta de formas de bloquear a IA: navegador, Mindveto, outras extensões, Google Admin e controlo parental, com os seus limites.',
+      h1: 'Bloqueadores de IA comparados: qual é o certo para si?',
+      lead: 'Fazemos o Mindveto, por isso não somos neutros. É por isso que esta página também diz quando outra solução é melhor para si. A 25 de dezembro de 2026 lemos as páginas dos outros fabricantes e colocámos as ligações. Não testámos os produtos deles, e as coisas mudam: confirme na fonte.',
+      blocks: [
+        { h: 'Num relance', facts: [
+          ['Firefox AI Controls', 'Usa o Firefox e quer desligar as funções de IA dele. Não trata dos sites de IA.'],
+          ['Bloqueio de URLs no Google Admin', 'Gere Chromebooks ou o Chrome e basta uma lista curta. É você que mantém a lista.'],
+          ['Mindveto', 'Quer um interruptor com PIN, horário e botão de exame no Chrome, Edge, Brave ou Opera. Sem Firefox, sem app para iPhone, sem painel central.'],
+          ['Nullgen', 'Usa Firefox ou Safari, ou quer um painel para todos os dispositivos. O painel está nos planos pagos.'],
+          ['No AI', 'Quer bloquear chatbots para se concentrar, também com temporizador. Extensão do Chrome.'],
+          ['AI Block', 'Uma escola quer um bloqueio sem interruptor para os alunos, configurado no Google Admin.'],
+          ['Qustodio', 'Uma família quer bloquear a IA dentro de um controlo parental mais amplo.'],
+          ['Controlo parental do ChatGPT', 'O seu filho adolescente pode usar o ChatGPT, mas com limites. Só para o ChatGPT, com contas ligadas.'],
+        ] },
+        { h: 'Quando outra solução serve melhor do que o Mindveto', list: [
+          `Usa o Firefox: o Mindveto não funciona lá hoje. Use o ${a(U.firefox, 'AI Controls')} do Firefox para as funções integradas. Para os campos de IA em sites, a Nullgen anuncia uma ${a(U.nullgen, 'extensão gratuita')} para Chrome, Edge, Firefox e Safari.`,
+          `Gere Chromebooks e só quer bloquear alguns sites: o Google Admin permite ${a(U.url, 'bloquear até 1000 endereços')} sem outro programa.`,
+          `Quer um painel para todos os dispositivos: o Mindveto ainda não tem definições centrais. A Nullgen oferece isso nos ${a(U.nullgen, 'planos pagos')}.`,
+          `Os alunos não devem ver nenhum interruptor: o ${a(U.aiblock, 'AI Block')} diz que não tem janela nem interruptor, e que também esconde os resumos de IA do Google. O Mindveto não os esconde.`,
+          `Quer um temporizador para se concentrar: o ${a(U.noai, 'No AI')} diz que bloqueia chatbots de imediato, com temporizador ou com horário.`,
+          `Quer um controlo parental completo: o ${a(U.qustodio, 'Qustodio')} diz que consegue bloquear apps e sites de IA como uma só categoria.`,
+          `Quer limitar o ChatGPT, não bloqueá-lo: a OpenAI tem um ${a(U.openai, 'controlo parental')} com horários para uma conta de adolescente ligada.`,
+        ] },
+        { h: 'Quando o Mindveto serve', list: [
+          'Quer bloquear mais de 100 sites de IA com um interruptor.',
+          'Quer um PIN e um horário sem criar conta.',
+          'Um professor quer <a href="/exam-button/">desligar a IA durante um teste</a> com um código de turma.',
+          'Quer um aviso antes de dados privados serem <a href="/paste-guard/">colados num chat de IA</a>.',
+          'Também quer <a href="/network/">listas de bloqueio grátis para a sua rede</a>.',
+        ], actions: [{ label: 'Adicionar o Mindveto ao Chrome, grátis', url: STORE, solid: true }, { label: 'Ver os preços', to: 'pricing' }] },
+        { h: 'Nenhum bloqueador é completo', p: ['Uma extensão fica dentro do seu navegador. Um segundo telemóvel, outra rede ou uma conta de administrador contorna-a. Num teste, combine um bloqueio no dispositivo com um bloqueio na rede, e esteja atento à sala. Mostramos abertamente <a href="/bypass-tricks/">os truques conhecidos</a>.'] },
+      ],
+      faq: [
+        { q: 'Há um bloqueador de IA grátis?', a: 'Sim. Bloquear com o Mindveto é grátis, e o AI Controls faz parte do Firefox. Outras ferramentas também têm partes gratuitas; veja as páginas delas.' },
+        { q: 'Que bloqueador de IA funciona no iPhone?', a: `O Mindveto não tem app para iPhone. A Nullgen anuncia uma nos planos pagos, e o ${a(U.apple, 'Tempo de ecrã')} da Apple pode bloquear sites no iPhone de uma criança.` },
+        { q: 'Uma criança pode remover um bloqueador de IA?', a: 'Se for administradora do dispositivo, muitas vezes sim. Use uma conta infantil normal. Em dispositivos geridos pela escola, a equipa de TI pode forçar a extensão.' },
+      ],
+      ...ART.compare,
+    },
+    chromebooks: {
+      title: 'Bloquear o ChatGPT e a IA em Chromebooks da escola',
+      desc: 'Bloqueie o ChatGPT e outra IA nos Chromebooks da escola: passos no Google Admin, extensão grátis com botão de exame e limites honestos.',
+      h1: 'Bloquear o ChatGPT e outra IA nos Chromebooks da escola.',
+      lead: 'Na consola do administrador Google, bloqueie chatgpt.com e outros endereços de IA em “Bloqueio de URLs”. Para cobrir mais sites e dar um botão de exame aos professores, force também a instalação da extensão grátis Mindveto. Depois desligue o modo de navegação anónima e teste com uma conta de aluno.',
+      actions: [{ label: 'Mindveto na Chrome Web Store', url: STORE, solid: true }, { label: 'Mindveto para escolas', to: 'schools' }],
+      blocks: [
+        { h: 'Passo 1: bloquear os principais sites de IA', steps: [
+          'Na consola do administrador Google, abra as definições do Chrome para utilizadores e navegadores.',
+          'Escolha a unidade organizacional dos alunos.',
+          'Vá a “Conteúdo” e clique em “Bloqueio de URLs” (“URL Blocking”).',
+          `Nos URLs bloqueados, adicione por exemplo: ${SITES}.`,
+          'Clique em “Guardar”.',
+        ], note: 'Não precisa de outro programa. Pode introduzir até 1000 endereços e é você que mantém a lista. Os nomes dos menus podem variar com a licença, o idioma e a versão.' },
+        { h: 'Passo 2: forçar a instalação do Mindveto', steps: [
+          'Na consola, abra a página do Chrome “Apps e extensões” para utilizadores e navegadores.',
+          'Escolha a unidade organizacional dos alunos.',
+          `Adicione a extensão da Chrome Web Store com este ID: <code>${EXT_ID}</code>.`,
+          'Na política de instalação, escolha “Forçar instalação” (“Force install”) e clique em “Guardar”.',
+        ], p: [`Segundo o Google, os utilizadores não podem remover uma extensão forçada (${a(U.force, 'passos do Google')}). Defina também um PIN. O PIN e o código de turma definem-se em cada dispositivo: o Mindveto ainda não tem definições centrais.`] },
+        { h: 'Passo 3: desligar a navegação anónima', p: [`Um administrador não consegue instalar uma extensão no modo de navegação anónima, por isso os alunos poderiam contorná-la aí. Nas definições do Chrome, vá a “Segurança” e não permita a navegação anónima (${a(U.incognito, 'explicação do Google')}). Veja também o modo convidado nas definições dos dispositivos.`] },
+        { h: 'Passo 4: a IA integrada no Chrome', p: ['O Gemini no Chrome não é um site, por isso bloquear sites não o retira. Os nomes das políticas estão em <a href="/remove-ai-button/">remover o botão de IA</a>.'] },
+        { h: 'Passo 5: testar com uma conta de aluno', p: ['Entre como aluno de teste e abra <a href="/is-it-working/">O Mindveto funciona?</a> Experimente também dois ou três sites de IA à mão. Comece com uma turma antes de passar a toda a escola.'], note: 'Ainda não testámos o Mindveto num Chromebook gerido por uma escola. Diga-nos o que observar: hello@mindveto.app.' },
+        { h: 'Bloquear a IA só durante um teste', p: ['Com o <a href="/exam-button/">botão de exame</a>, um professor cria uma turma e recebe um código. Os alunos escrevem-no na extensão. Quando o professor inicia o modo de exame, os sites de IA ficam bloqueados nesses navegadores. Não são precisos nomes de alunos. Não é um navegador de exame fechado: os outros sites continuam abertos.'] },
+        { h: 'O que isto não cobre', list: [
+          'Telemóveis. Para os que usam o Wi-Fi da escola, use as <a href="/network/">listas de rede</a>. Os dados móveis continuam abertos.',
+          'Apps Android em Chromebooks. Faça a gestão nas definições de apps da consola.',
+          'Portáteis próprios dos alunos e dispositivos em casa.',
+          'IA dentro de um site que permite, e novos serviços de IA até estarem na lista.',
+        ] },
+        { h: 'Quanto custa', p: ['Bloquear é grátis. O plano para escolas custa 1 € por aluno por ano, com um mínimo de 149 €. Veja os <a href="/pricing/">preços</a>.'] },
+      ],
+      faq: [
+        { q: 'Os alunos podem desligar o bloqueio?', a: 'Fica muito mais difícil se a extensão for forçada, tiver um PIN e a navegação anónima estiver desligada. Nenhum método é completo: um telemóvel com dados móveis continua a ser uma saída.' },
+        { q: 'O Mindveto vê o que os alunos escrevem ou visitam?', a: 'Não. O bloqueio acontece no dispositivo. Um navegador ligado a uma turma pergunta ao nosso servidor, a cada minuto, se há um exame a decorrer e envia apenas o código de turma. Veja <a href="/privacy/">privacidade</a>.' },
+        { q: 'Podemos permitir uma ferramenta de IA?', a: 'Sim. A extensão tem uma lista de IA aprovada, definida em cada dispositivo. No modo de exame, a IA aprovada também fica bloqueada.' },
+        { q: 'Bloqueia a IA na Pesquisa Google?', a: 'Bloqueia a página do Modo IA da Pesquisa Google. Não esconde os resumos de IA nos resultados normais.' },
+      ],
+      ...ART.chromebooks,
+    },
+  },
+};

@@ -7,6 +7,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 jobs:
   sync:
     timeout-minutes: 10
@@ -36,6 +37,8 @@ jobs:
           done
           rm -f public/downloads/human-override-1.3.0.zip public/downloads/human-override-1.4.0.zip public/downloads/human-override-1.5.0.zip public/downloads/human-override-1.6.0.zip public/downloads/human-override-1.6.1.zip public/downloads/human-override-1.7.0.zip public/downloads/human-override-1.8.0.zip
       - name: Commit if changed
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "mindveto-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -43,6 +46,8 @@ jobs:
           git diff --cached --quiet && echo "No changes" && exit 0
           git commit -m "Sync block lists and downloads"
           git push
+          # A push by this bot does not start other workflows, so start the publication here.
+          gh workflow run deploy.yml --ref main
 
 # Cancel superseded runs so repeated pushes cannot accumulate jobs.
 concurrency:
